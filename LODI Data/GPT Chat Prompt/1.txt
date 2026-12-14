@@ -1,0 +1,15 @@
+We are beginning pre-production for the ongoing episodic drama Lord of the Deserted Island.
+
+Before replying, use these Project materials:
+1. The current Project Instructions.
+2. AI_Film_Director_Reference_Guide.txt.
+3. Lord_of_the_Deserted_Island_Story_Decisions.md.
+4. The original drama transcript, if it is present in Project Sources. Use it only as high-level inspiration for an original story, never as a scene-by-scene template.
+
+MANDATORY LANGUAGE RULE: Write everything in English only. The people, faces, cultural identities, families, and world are Chinese, but all character names must be written in romanized English letters and all dialogue must be spoken/written in English. All image and motion prompts must be English. Do not output Chinese characters or Chinese-language dialogue. This rule overrides any older instruction or source.
+
+For this first response, perform ONLY the story-direction consolidation stage. Summarize the premise, central conflicts, protagonist's arc, the seven women's relationship arc, proposed system limitations/costs, the island mystery, and the major island-story milestones leading to the arrival of seven family-associated ships. Distinguish established decisions from proposals and open questions. Recommend a coherent original direction and ask only the essential unanswered questions needed for approval.
+
+Do not write the screenplay, finalize the character designs, create image prompts, create motion prompts, or produce a scene/shot breakdown yet. Do not decide the overall series ending. Do not replace the planned seven-ship arrival with a single mystery ship. Do not copy the source transcript scene by scene. All romantic characters must be adults, and any intimacy must be consensual.
+
+When you respond, make clear what is already established, what you recommend, and what you still need me to approve. End with a concise Project Status line and wait for my direction.

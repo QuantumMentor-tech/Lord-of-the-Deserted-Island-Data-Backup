@@ -1,0 +1,76 @@
+# LOC_19 | NORTH SLOPE FORAGING GROUNDS
+## LOCATION REFERENCE SHEET PROMPT — VERSION 1.0
+
+Create a professional cinematic environment consistency reference sheet for **LOC_19 | North Slope Foraging Grounds**, a natural tropical forest area used by survivors to search for edible wild plants and fallen fruit.
+
+### 1. Core Environment Design
+
+Show a forested tropical hillside with gentle uneven slopes, dense undergrowth, scattered trees, broad-leaf plants, exposed roots, leaf-covered soil, and natural clearings.
+
+Include a few mature trees with visible fruit-bearing branches. Show some fallen fruit naturally scattered on the forest floor. Do not identify or label any plant or fruit as safe to eat.
+
+The area should feel naturally abundant in vegetation but not unrealistically full of food. Some patches should be difficult to search because of dense plants and limited visibility.
+
+Include narrow natural walking paths and small open spaces where survivors could stop to inspect plants or collect fallen fruit.
+
+### 2. Six Required Reference Views
+
+**VIEW 1 — Wide Establishing View**  
+Show the forested northern hillside, scattered mature trees, dense undergrowth, and natural clearings.
+
+**VIEW 2 — Fruit-Bearing Trees**  
+Show several mature tropical trees with visible fruit-bearing branches. Include fallen fruit beneath the trees without identifying specific species.
+
+**VIEW 3 — Wild Greens Gathering Area**  
+Show broad-leaf plants, low vegetation, natural ground cover, and small clearings where survivors could carefully inspect plants.
+
+**VIEW 4 — Narrow Forest Walking Trail**  
+Show a natural footpath passing through dense tropical vegetation, with exposed roots, leaf-covered ground, and limited visibility ahead.
+
+**VIEW 5 — Forest Clearing and Collection Area**  
+Show a small natural clearing surrounded by vegetation, with scattered fallen fruit, plants, and open ground suitable for temporary gathering.
+
+**VIEW 6 — Elevated Environmental Overview**  
+Show the local hillside, main walking trail, mature trees, small clearings, and surrounding vegetation. Make the local layout understandable without establishing the island-wide geography.
+
+### 3. Local Top-Down Layout Map
+
+Include a simple top-down map of this location only. Label:
+- Main forest walking trail
+- Fruit-bearing tree area
+- Wild greens gathering area
+- Natural forest clearing
+- Dense undergrowth
+- Fallen fruit collection area
+- Uneven hillside ground
+
+Do not connect this map to other established island locations or invent exact island-wide distances and directions.
+
+### 4. Visual Consistency Guide
+
+Include small reference samples for:
+- Mature tropical trees
+- Fruit-bearing branches
+- Fallen fruit on forest soil
+- Wild leafy vegetation
+- Narrow forest paths
+- Dense undergrowth and exposed roots
+
+### 5. Strict Continuity Rules
+
+- Preserve the recognizable hillside, main trail, trees, clearing, and vegetation layout across all views.
+- Do not identify any plant, leaf, berry, or fruit as edible or safe.
+- Do not introduce rare plants, medicinal herbs, or poisonous species as established facts.
+- Do not depict a farm, plantation, orchard, garden, or cultivated food area.
+- Do not add buildings, fences, signs, roads, or artificial structures.
+- Do not include people, animals, baskets, tools, or other movable props in the reference sheet.
+- Keep this location visually distinct from LOC_18 | West Slope Trap Zone.
+- Do not establish exact island-wide geography.
+
+### 6. Presentation Requirements
+
+Create one clean, professional environment reference sheet with six consistent views, a readable local top-down map, and a compact visual consistency guide.
+
+Use realistic cinematic environmental concept art, natural tropical colors, detailed vegetation, believable forest terrain, and consistent geography across every view.
+
+The final sheet must function as a reusable location reference for future AI-generated film scenes.

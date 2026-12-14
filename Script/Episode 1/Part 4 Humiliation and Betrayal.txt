@@ -1,0 +1,223 @@
+Scene 10: The Room Turns Against Him
+09:00–09:50 | 50 seconds | VIP Event Area, LOC_SHIP_02
+
+Characters present: 10
+- CHAR_01 Lin Feng
+- CHAR_02 Shen Yuxi
+- CHAR_03 Gu Qinglan
+- CHAR_04 Jiang Ruoxi
+- CHAR_05 Xu Mingyue
+- CHAR_06 Tang Xinyi
+- CHAR_07 Zhou Yiran
+- CHAR_08 Qin Wanqing
+- ANT_01 He Qiming
+- ANT_03 Security Assistant 1
+09:00–09:10
+
+The VIP area has fallen almost completely silent.
+
+Lin Feng stands between He Qiming and Security Assistant 1. His arm is still being held. His black canvas bag sits on the nearby worktable.
+
+Several employees watch from a distance. A few quietly whisper to one another.
+
+Lin Feng slowly raises his head.
+
+LIN FENG: "You have your necklace. You have your footage. What else do you want from me?"
+
+09:10–09:20
+
+He Qiming adjusts his jacket and steps forward, speaking in a controlled, professional tone.
+
+HE QIMING: "Nobody wants to make this worse. Cooperate, admit your mistake, and let the company handle the rest."
+
+Lin Feng stares at him.
+
+LIN FENG: "Admit something I didn't do?"
+
+09:20–09:30
+
+Jiang Ruoxi steps forward, visibly irritated.
+
+JIANG RUXI: "You are still arguing? Do you have any idea how much trouble you've caused?"
+
+Lin Feng turns toward her.
+
+LIN FENG: "You didn't even ask me what happened."
+
+Jiang Ruoxi looks away impatiently.
+
+09:30–09:40
+
+Shen Yuxi steps between the argument and the watching employees.
+
+SHEN YUXI: "Enough. This event is over for you. Security will take you somewhere quiet while the company reviews the incident."
+
+Lin Feng looks directly at her.
+
+LIN FENG: "Somewhere quiet? You mean somewhere nobody can hear me?"
+
+09:40–09:50
+
+Shen Yuxi does not answer.
+
+He Qiming gestures to Security Assistant 1.
+
+The assistant releases Lin Feng's arm, then motions toward the exit.
+
+Lin Feng picks up nothing. His bag remains on the table.
+
+He walks away without another word.
+
+Scene 11: Seven Silent Witnesses
+09:50–10:40 | 50 seconds | VIP Event Area, LOC_SHIP_02
+
+Characters present: 9
+- CHAR_01 Lin Feng
+- CHAR_02 Shen Yuxi
+- CHAR_03 Gu Qinglan
+- CHAR_04 Jiang Ruoxi
+- CHAR_05 Xu Mingyue
+- CHAR_06 Tang Xinyi
+- CHAR_07 Zhou Yiran
+- CHAR_08 Qin Wanqing
+- ANT_01 He Qiming
+09:50–10:00
+
+As Lin Feng approaches the exit, he stops.
+
+He looks back at the seven women.
+
+His eyes move from one face to another, waiting for even one person to speak.
+
+Nobody moves.
+
+10:00–10:10
+
+Close on Gu Qinglan.
+
+Her expression remains controlled. Her eyes briefly move toward the security footage screen, then toward He Qiming.
+
+She says nothing.
+
+10:10–10:20
+
+Close on Xu Mingyue.
+
+She looks uncomfortable. Her fingers tighten around her bracelet.
+
+She lowers her eyes instead of confronting anyone.
+
+10:20–10:30
+
+Tang Xinyi looks as if she wants to say something. Her lips part slightly.
+
+But she sees the others remain silent. She hesitates and lowers her gaze.
+
+Qin Wanqing watches He Qiming carefully, her expression difficult to read.
+
+10:30–10:40
+
+Zhou Yiran stands with her arms lowered after helping restrain Lin Feng.
+
+Jiang Ruoxi looks away with an irritated expression.
+
+Shen Yuxi turns toward the event staff, ending the confrontation.
+
+Lin Feng watches them for one final moment.
+
+Then he leaves.
+
+Scene 12: The Distance Between Them
+10:40–11:30 | 50 seconds | Staff Service Corridor, LOC_SHIP_03
+
+Characters present: 3
+- CHAR_01 Lin Feng
+- ANT_01 He Qiming
+- ANT_03 Security Assistant 1
+10:40–10:50
+
+Lin Feng walks through the narrow service corridor.
+
+Security Assistant 1 follows a few steps behind him. He Qiming walks beside the assistant.
+
+The distant celebration music is still audible, but it sounds muffled from here.
+
+Lin Feng stops near a closed service door.
+
+LIN FENG: "I want my bag."
+
+10:50–11:00
+
+He Qiming looks at him.
+
+HE QIMING: "It will remain with security until the review is finished."
+
+LIN FENG: "My belongings are not company property."
+
+HE QIMING: "Neither is the necklace."
+
+He Qiming gives him a cold smile.
+
+11:00–11:10
+
+Lin Feng looks at He Qiming for several seconds.
+
+His expression changes. The anger is still there, but he no longer expects an honest answer.
+
+LIN FENG: "You planned this."
+
+He Qiming's smile disappears briefly.
+
+HE QIMING: "Be careful what you accuse people of."
+
+11:10–11:20
+
+Lin Feng looks toward the corridor leading back to the event area.
+
+LIN FENG: "I used to think working hard was enough. Do your job, stay honest, and people will treat you fairly."
+
+He looks down at his empty hands.
+
+LIN FENG: "I was wrong."
+
+11:20–11:30
+
+A deep metallic vibration suddenly travels through the ship.
+
+The corridor lights flicker once.
+
+All three men look around.
+
+A second, heavier vibration shakes a nearby metal cabinet.
+
+From somewhere deeper inside the vessel, a faint warning tone sounds.
+
+He Qiming's expression changes.
+
+CUT TO BLACK.
+
+END OF PART 4
+
+Part 4 continuity and story controls
+Element	Required continuity
+Lin Feng's condition	Emotionally shaken, angry, humiliated; no new physical injury
+Lin Feng's clothing	Approved original office outfit
+Necklace	Still recovered and identified as Shen Yuxi's
+Black canvas bag	Remains with security, not returned to Lin Feng
+He Qiming	Continues controlling the accusation and withholding the bag
+Shen Yuxi	Ends the confrontation and does not defend Lin Feng
+Gu Qinglan	Notices the footage situation but does not intervene
+Jiang Ruoxi	Remains hostile after striking Lin Feng in Part 3
+Xu Mingyue	Uncomfortable but silent
+Tang Xinyi	Hesitates but does not clearly correct the accusation
+Zhou Yiran	Does not apologize or reverse her earlier restraint
+Qin Wanqing	Watches He Qiming suspiciously but remains silent
+Ship	First noticeable abnormal vibration occurs at the end
+
+Important production decisions:
+1. No second beating. The physical assault remains the single strike by Jiang Ruoxi in Part 3.
+2. Do not show Lin Feng being imprisoned or physically dragged away.
+3. Do not make any of the women suddenly defend him or apologize.
+4. Do not reveal He Qiming's full conspiracy yet.
+5. The final ship vibration is the transition into Part 5. It does not yet reveal the sabotage method or saboteur.
+6. The Survival Adaptation System does not activate aboard the ship.

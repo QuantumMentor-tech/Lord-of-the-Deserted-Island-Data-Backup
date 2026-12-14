@@ -1,0 +1,112 @@
+# LOC_12 | NATURAL STORM SHELTER / ROCK OVERHANG
+**Location Reference Prompt — Version 1.0**
+
+Create a professional cinematic location reference sheet and consistency sheet for **LOC_12 | Natural Storm Shelter / Rock Overhang** in *Lord of the Deserted Island*.
+
+## 1. Core Location Concept
+
+A large natural rock overhang in a rugged, forested part of a remote tropical island.
+
+The formation creates a partially sheltered space beneath a broad projecting rock face. It offers some protection from heavy rain and wind, but it is not completely safe.
+
+Rainwater runs down the surrounding rock surfaces. The ground is uneven and can become slippery. Natural drainage channels carry water away from the sheltered area.
+
+The environment should feel realistic, rugged, isolated, and suitable for survival-drama storytelling.
+
+This is a natural geological formation, not a constructed shelter.
+
+## 2. Required Six Reference Views
+
+**VIEW 1 — Wide Establishing View**
+
+Show the complete rock overhang within its tropical environment. Include the surrounding vegetation, rugged terrain, and natural approach.
+
+**VIEW 2 — Main Sheltered Area**
+
+Show the open space beneath the overhang. Clearly establish its usable ground area, rock ceiling, natural boundaries, and partial protection from rain.
+
+**VIEW 3 — Rocky Entrance and Approach**
+
+Show the natural approach leading to the shelter, including uneven stones, exposed roots, vegetation, and the entrance's recognizable rock formations.
+
+**VIEW 4 — Interior Ground and Natural Drainage**
+
+Show the ground beneath the overhang, including natural drainage channels, damp soil, small stones, and areas where rainwater may collect.
+
+**VIEW 5 — Surrounding Cliffs and Vegetation**
+
+Show the nearby rock faces, tropical plants, trees, and natural terrain surrounding the shelter.
+
+**VIEW 6 — Elevated Overview**
+
+Show the entire local formation from above, including the overhang, sheltered ground, approach, surrounding vegetation, and drainage direction.
+
+## 3. Visual Design
+
+- Large natural rock overhang.
+- Irregular weathered stone surfaces.
+- Broad projecting rock ceiling.
+- Uneven natural ground.
+- Damp soil and scattered stones.
+- Visible natural rainwater drainage.
+- Tropical vegetation around the rock formation.
+- Exposed roots and natural obstacles.
+- Realistic signs of rain and moisture.
+- Cinematic natural daylight and believable shadows.
+
+The formation must look geologically natural and physically believable.
+
+## 4. Top-Down Location Map
+
+Include a clearly labeled local layout showing:
+
+- Main rock overhang.
+- Sheltered ground area.
+- Natural entrance and approach.
+- Surrounding rock formations.
+- Vegetation boundaries.
+- Natural drainage channels.
+- Nearby uneven terrain.
+
+The map must match the six reference views.
+
+Do not establish exact distances or directions relative to other island locations.
+
+## 5. Compact Consistency Guide
+
+Include:
+- Overall rock formation shape.
+- Rock ceiling and sheltered area dimensions.
+- Main entrance and approach.
+- Ground condition and drainage direction.
+- Recognizable surrounding rocks and vegetation.
+- Natural lighting and weather atmosphere.
+- Top-down local layout.
+- Strict continuity rules.
+
+## 6. Strict Continuity Rules
+
+1. Preserve the same overall rock formation in every view.
+2. Keep the sheltered area beneath the same projecting rock ceiling.
+3. Maintain the same entrance and natural approach.
+4. Preserve recognizable rock formations and vegetation landmarks.
+5. Keep drainage channels in consistent positions and directions.
+6. Maintain believable ground conditions and geological details.
+7. Do not add artificial roofs, walls, doors, platforms, or constructed shelters.
+8. Do not add characters, animals, vehicles, fires, or story-event props.
+9. Do not introduce unexplained technology or connect the shelter to the island mystery.
+10. Do not turn this location into a permanent camp.
+11. Keep all six views visually consistent.
+
+## 7. Image Quality and Presentation
+
+Create one professional, high-resolution cinematic reference sheet containing six clearly numbered views, a top-down local map, and a compact consistency guide.
+
+Use photorealistic tropical environments, detailed geological textures, realistic damp surfaces, natural lighting, and strong visual continuity.
+
+**Production purpose:** This location will support future severe-weather survival challenges, temporary shelter, resource protection, leadership disagreements, and character development.
+
+**Asset ID:** LOC_12  
+**Asset Name:** Natural Storm Shelter / Rock Overhang  
+**Version:** 1.0  
+**Status:** Proposed reference prompt, awaiting approval

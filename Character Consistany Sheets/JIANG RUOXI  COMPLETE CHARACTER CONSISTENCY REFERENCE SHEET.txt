@@ -1,0 +1,318 @@
+# JIANG RUOXI | COMPLETE CHARACTER CONSISTENCY REFERENCE SHEET
+
+## PRODUCTION IDENTIFICATION
+
+**Character ID:** CHAR_04  
+**Character Name:** Jiang Ruoxi  
+**Age:** 26  
+**Family:** Jiang Family  
+**Company:** Jiang Dynamics  
+**Role:** One of the seven adult Chinese female leads in Lord of the Deserted Island  
+**Voice ID:** VOICE_04 (provisional registry assignment; voice profile not yet finalized)  
+**Asset Type:** Multi-view character turnaround, portrait references, facial expression studies, costume and material details, and color palette  
+**Asset Status:** PROPOSED PROMPT, AWAITING CREATOR APPROVAL  
+**Intended Use:** Character identity and costume consistency reference for AI-generated film and video production, including Google Flow.
+
+## 1. CORE CHARACTER IDENTITY
+
+Create a premium, photorealistic character reference board featuring Jiang Ruoxi, a 26-year-old adult Chinese woman from the influential Jiang Family, associated with Jiang Dynamics.
+
+Her established personality is competitive, bold, and impatient with weakness. Her approved visual direction emphasizes athletic elegance, confidence, determination, and a strong competitive presence.
+
+She should look like a woman accustomed to pursuing difficult goals and refusing to be intimidated. Her confidence should come from her direct gaze, upright posture, purposeful body language, and energetic physical presence.
+
+She is attractive, feminine, and sophisticated, with realistic adult features and natural body proportions. Her appearance should communicate strength without sacrificing elegance.
+
+Jiang Ruoxi must be visually distinct from the other established female leads:
+
+- **Shen Yuxi:** Sleek black low bun, fitted black dress, restrained silver accents, controlled authority.
+- **Gu Qinglan:** Long loose black hair, fitted burgundy dress, minimal gold accessories, calculating composure.
+- **Jiang Ruoxi:** High black ponytail, fitted crimson-red dress, minimal silver accents, athletic confidence.
+
+Preserve these differences across every reference and future production asset.
+
+## 2. FACIAL DESIGN
+
+Give Jiang Ruoxi a refined oval face with subtly defined cheekbones, a naturally structured jawline, and balanced adult facial proportions.
+
+Her eyes are dark brown, alert, and expressive. Her gaze should communicate confidence, competitive focus, and a readiness to challenge opposition. Her eyebrows are naturally defined and expressive without appearing artificially sculpted.
+
+Her nose should be proportionate and realistic, with naturally shaped lips and believable facial anatomy.
+
+Her skin should retain realistic texture, subtle natural variation, and soft studio highlights. Preserve slight natural facial asymmetry to help establish a recognizable identity.
+
+Her beauty should be striking but believable, with restrained makeup that enhances her features rather than transforming them.
+
+**Defining facial impression:** Bold, alert, self-assured, energetic, and difficult to intimidate.
+
+Keep her face, eye shape, nose, jawline, skin tone, age, and recognizable proportions consistent across every panel.
+
+Do not copy Shen Yuxi's or Gu Qinglan's face. Jiang Ruoxi must have a distinct, identifiable appearance.
+
+## 3. HAIRSTYLE
+
+Jiang Ruoxi has naturally black hair styled in a high ponytail.
+
+The ponytail is secured high at the back of the head, with a clean, polished crown and realistic hair strands. Its length should be sufficient to establish a distinctive silhouette, with natural volume and believable movement.
+
+Her hairline and ponytail placement must remain consistent across the turnaround and portrait panels.
+
+A few subtle face-framing strands may appear naturally, but the hairstyle must remain clearly recognizable as a high ponytail.
+
+The back view must show where the ponytail is secured and how the hair falls behind her head and shoulders.
+
+Do not change her hairstyle to a low bun, loose hairstyle, short haircut, elaborate braided updo, or dramatically different ponytail between views.
+
+Avoid artificial shine, impossible hair volume, floating strands, and inconsistent hair length.
+
+## 4. BODY TYPE AND POSTURE
+
+Jiang Ruoxi is an adult Chinese woman with a fit, graceful, naturally athletic build.
+
+Her physique should suggest energy, coordination, and physical confidence without exaggerated muscularity or unrealistic proportions.
+
+Her posture is upright and assertive. Her shoulders are naturally aligned, her stance is balanced, and her movements appear purposeful.
+
+For the main front view, she stands confidently with her arms relaxed at her sides and her weight distributed naturally. Her pose should communicate readiness and self-assurance without becoming aggressive or theatrical.
+
+Maintain consistent height, body proportions, shoulder width, limb length, and overall silhouette across all full-body views.
+
+Avoid distorted anatomy, exaggerated curves, implausible muscle definition, extreme poses, and unnatural spinal curvature.
+
+## 5. APPROVED STARTING WARDROBE DIRECTION
+
+Jiang Ruoxi wears a fitted crimson-red dress with refined tailoring and a tasteful neckline. The outfit is feminine, attractive, sophisticated, and subtly sensual while remaining believable for a wealthy modern Chinese heiress.
+
+The dress should have a clean, confident silhouette that complements her athletic elegance. Its tailoring should look premium, with realistic fabric tension, stitching, seams, and natural folds.
+
+Use a rich crimson-red as the dominant color. The dress must remain clearly crimson across all panels rather than drifting toward burgundy, bright scarlet, pink, purple, or black.
+
+**Wardrobe requirements:**
+- Fitted crimson-red dress with a tasteful neckline.
+- Elegant, feminine silhouette with refined tailoring.
+- Realistic fabric texture, stitching, seams, and folds.
+- Elegant dark heels.
+- Minimal silver accessories, such as small refined earrings and a delicate bracelet.
+- Restrained makeup that preserves her natural features.
+
+Her wardrobe should communicate bold confidence and athletic elegance, not a corporate uniform, standard business suit, fantasy costume, or exaggerated nightclub outfit.
+
+**Do not add:** A business blazer, trouser suit, necktie, visible luxury logos, excessive jewelry, large handbag, phone, weapons, or unrelated props.
+
+Keep the dress design coherent across the full-body turnaround and all costume-detail panels. Its neckline, straps or sleeves, waist construction, skirt length, hem, and any slit must remain consistent.
+
+If a garment feature is not established in the main design, do not invent a different version of it in a detail panel.
+
+This is her starting reference outfit. Her shipboard celebration wardrobe, other mainland outfits, and practical island survival clothing will be designed separately when the screenplay requires them.
+
+## 6. COLOR PALETTE
+
+Use a controlled color palette that reinforces Jiang Ruoxi's bold visual identity.
+
+**Primary color:** Crimson red.
+
+**Secondary colors:** Black and dark charcoal.
+
+**Accent color:** Restrained silver.
+
+**Natural color:** Realistic skin tones.
+
+Crimson red must dominate the dress. Black and charcoal may appear in the footwear or small supporting details. Silver should remain understated.
+
+Display clear color swatches for the principal colors. Preserve the same color relationships across all panels.
+
+Do not allow the crimson dress to become burgundy like Gu Qinglan's outfit or black like Shen Yuxi's outfit.
+
+## 7. REQUIRED FIVE-VIEW FULL-BODY TURNAROUND
+
+Create five clearly separated full-body views of the exact same Jiang Ruoxi. Use consistent studio lighting, camera height, approximate subject scale, and neutral background throughout.
+
+### VIEW 1: FULL-BODY FRONT
+
+Jiang Ruoxi stands upright and faces directly toward the camera.
+
+Her posture is confident and balanced, with her arms resting naturally at her sides and her hands anatomically correct.
+
+Show her complete hairstyle, face, dress, legs, and footwear. Do not crop the top of her head or the heels.
+
+Her expression should be alert and self-assured. The crimson dress must be clearly visible and accurately colored.
+
+### VIEW 2: FULL-BODY THREE-QUARTER FRONT
+
+Turn her body approximately 45 degrees toward the camera.
+
+Show the depth of her facial features, ponytail silhouette, shoulder proportions, dress construction, and natural athletic physique.
+
+Her stance should appear energetic but controlled. Preserve her facial identity, hairline, ponytail placement, and costume details.
+
+### VIEW 3: FULL-BODY LEFT PROFILE
+
+Show a true 90-degree left-facing profile.
+
+Clearly establish her forehead, nose, lips, chin, ear, hairline, high ponytail placement, and the side silhouette of the dress.
+
+Show how the ponytail extends behind her head and how the dress fits her natural profile.
+
+This must be a genuine side view rather than a three-quarter view mislabeled as a profile.
+
+### VIEW 4: FULL-BODY RIGHT PROFILE
+
+Show a true 90-degree right-facing profile oriented in the opposite direction from the left-profile panel.
+
+Preserve the same face, ponytail, body proportions, dress design, accessories, and footwear.
+
+The face must point in the opposite direction from View 3. Do not duplicate the same profile pose or merely change the label.
+
+### VIEW 5: FULL-BODY BACK
+
+Show Jiang Ruoxi facing away from the camera.
+
+Clearly establish the back of her head, the high ponytail attachment point, ponytail length, hair texture, shoulder proportions, back construction of the dress, seams, hem, and footwear.
+
+The ponytail must remain secured in the same high position. Do not transform it into loose hair or an updo.
+
+Keep all five figures fully visible, including the heels, with consistent framing and natural anatomy.
+
+## 8. REQUIRED PORTRAIT REFERENCES
+
+Include two close-up portrait panels.
+
+### VIEW 6: FRONT HEAD-AND-SHOULDERS PORTRAIT
+
+A straight-on portrait with a neutral, confident expression.
+
+Clearly show her facial proportions, dark brown eyes, eyebrows, nose, lips, jawline, realistic skin texture, makeup, hairline, and high ponytail silhouette.
+
+Her gaze should be direct and alert, suggesting competitive confidence.
+
+### VIEW 7: THREE-QUARTER HEAD-AND-SHOULDERS PORTRAIT
+
+A matching close-up with her face turned approximately 45 degrees.
+
+Show facial depth, cheek contours, nose shape, jawline, hair texture, and the way the high ponytail sits behind her head.
+
+Both portraits must clearly depict the same woman with consistent age, face, hairstyle, skin tone, and makeup.
+
+## 9. FACIAL EXPRESSION REFERENCE PANEL
+
+Include a clean, organized expression panel showing the same Jiang Ruoxi in these eight expressions:
+
+1. **Neutral confidence:** Composed, alert, and self-assured.
+2. **Competitive smile:** A confident smile suggesting she enjoys a challenge.
+3. **Bold determination:** Focused and ready to act.
+4. **Impatience:** Controlled frustration when progress is too slow.
+5. **Defiance:** A direct, challenging gaze when confronted.
+6. **Anger:** Strong displeasure expressed without theatrical exaggeration.
+7. **Surprise:** A believable reaction to an unexpected development.
+8. **Hurt and reflection:** A restrained emotional response that reveals vulnerability beneath her competitive exterior.
+
+Every expression must preserve the same facial identity, age, hairline, high ponytail, skin tone, and makeup.
+
+Avoid cartoonish expressions, grotesque facial distortion, or exaggerated villainous anger.
+
+Her expression range should support a bold woman who initially dislikes weakness but can eventually learn humility, cooperation, and acceptance of her limitations.
+
+## 10. COSTUME AND MATERIAL DETAIL PANEL
+
+Include a dedicated section of close-up costume and accessory references.
+
+Show:
+
+- The crimson dress neckline and upper construction.
+- Fabric texture and the richness of the crimson color.
+- Stitching, seams, tailoring, and realistic fabric folds.
+- Waist construction and fitted silhouette.
+- The back of the dress and its closure or seam details.
+- The skirt, hem, and any established slit or opening.
+- Elegant dark heels, including shape and material.
+- Minimal silver earrings and a delicate bracelet.
+- Small color and material samples representing crimson, black, charcoal, and silver.
+
+All details must match the main outfit shown in the turnaround.
+
+Do not introduce a different neckline, sleeve design, back opening, belt, jewelry set, or footwear design in the detail panel.
+
+If a specific garment feature is not established in the primary outfit, use a simple, coherent design rather than creating unnecessary variation.
+
+## 11. CHARACTER INFORMATION PANEL
+
+Include a clean, professional information panel containing:
+
+**Character ID:** CHAR_04
+
+**Name:** Jiang Ruoxi
+
+**Age:** 26
+
+**Family:** Jiang Family
+
+**Company:** Jiang Dynamics
+
+**Personality:** Competitive, bold, impatient with weakness.
+
+**Visual emphasis:** Athletic elegance, competitive confidence, determination, and bold feminine styling.
+
+**Defining features:** Refined oval face, alert dark brown eyes, high black ponytail, fit natural proportions, fitted crimson dress, dark heels, and minimal silver accessories.
+
+**Visual identity:** Energetic, confident, assertive, competitive, and difficult to intimidate.
+
+**Voice ID:** VOICE_04 (provisional assignment; voice profile not yet finalized).
+
+**Asset status:** Awaiting visual generation and creator review.
+
+Use clean typography, accurate spelling, and clearly divided information fields. If the image generator cannot render text reliably, keep the information panel simple and uncluttered rather than filling it with distorted lettering.
+
+## 12. BACKGROUND, LIGHTING, AND BOARD LAYOUT
+
+Use a plain, neutral light-gray studio background with clean white or light-gray separators between the reference panels.
+
+Use soft, even, neutral studio lighting. Preserve realistic skin tones, detailed black hair, the true crimson dress color, and clear costume construction.
+
+The crimson dress must remain distinguishable from the background. Avoid lighting that changes its color to burgundy, bright scarlet, pink, purple, or black.
+
+Use consistent camera perspective and subject scale across the five full-body views. Avoid wide-angle distortion, dramatic colored lighting, excessive shadows, motion blur, and decorative effects that interfere with the reference.
+
+Arrange the board in a professional production-reference layout:
+
+- Main section: five full-body turnaround views.
+- Portrait section: front and three-quarter portraits.
+- Expression section: eight labeled facial expressions.
+- Costume section: garment construction, material, footwear, and accessory details.
+- Information section: character identity and color palette.
+
+Keep every panel clearly separated and sufficiently large to inspect. The final board should resemble professional photorealistic film-production documentation rather than a fashion advertisement, promotional poster, or collection of unrelated photographs.
+
+## 13. STRICT CHARACTER CONSISTENCY RULES
+
+1. Depict one identical adult Chinese woman throughout the entire sheet.
+2. Preserve her age of 26, facial structure, dark brown eyes, nose, jawline, skin tone, and recognizable identity.
+3. Preserve the high black ponytail, its attachment point, hairline, and overall hairstyle.
+4. Preserve her fit, graceful, naturally athletic body proportions.
+5. Preserve the fitted crimson dress design, neckline, construction, tailoring, and color.
+6. Preserve the dark heels and minimal silver accessories.
+7. Ensure the left- and right-profile views face in opposite directions.
+8. Keep the front, three-quarter, profile, and back views anatomically coherent.
+9. Keep all facial expression panels recognizable as the same woman.
+10. Keep costume-detail panels consistent with the main dress design.
+11. Do not add unrequested props, logos, accessories, weapons, or costume elements.
+12. Do not replace the crimson dress with a black or burgundy dress.
+13. Do not replace the high ponytail with a low bun or loose hairstyle.
+14. Avoid distorted hands, malformed fingers, inconsistent facial features, unnatural anatomy, duplicated views, and warped clothing.
+15. Maintain a realistic contemporary Chinese identity and modern styling.
+16. Do not introduce island survival clothing, injuries, dirt, wetness, tears, or garment damage into this clean starting-costume reference.
+17. Do not copy Shen Yuxi's low bun and black-dress design or Gu Qinglan's long loose hair and burgundy-dress design.
+18. Prioritize identity and continuity over decorative complexity.
+
+## 14. FINAL OUTPUT OBJECTIVE
+
+Produce a detailed, premium-quality, photorealistic character consistency reference board for CHAR_04 Jiang Ruoxi.
+
+The sheet must establish her recognizable face, high black ponytail, natural athletic physique, fitted crimson-red dress, dark heels, minimal silver accessories, competitive expression range, costume construction, and defining color palette.
+
+Her appearance should communicate a confident, competitive woman with athletic elegance and a bold presence, while retaining believable human anatomy and realistic facial features.
+
+The reference must be clear enough to support repeated use in AI-generated film and video production.
+
+**Identity, ponytail consistency, and crimson wardrobe consistency take priority over decorative complexity.**
+
+This sheet establishes Jiang Ruoxi's approved starting appearance only after the creator reviews and approves the generated result. Future costume changes and physical-condition changes must be created as separate, story-appropriate assets when required.

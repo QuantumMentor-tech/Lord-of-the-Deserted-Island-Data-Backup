@@ -1,0 +1,144 @@
+Master map approved
+Route network proposed
+
+1. Route design rules
+ESTABLISHED
+- The island has an irregular shape.
+- A central ridge runs north to south.
+- The island is large enough for full-day expeditions.
+- All 22 locations have approved placements.
+- The initial survival camp is near the southern beach.
+- The island contains forests, rocky slopes, coastal areas, wetlands, and unexplained ruins.
+PROPOSED
+- Create a connected network of main trails and smaller expedition paths.
+- Use natural landmarks to help characters navigate.
+- Make some paths difficult or dangerous because of terrain.
+- Allow weather, injuries, darkness, and supplies to affect travel.
+- Avoid making every location easy to reach from the initial camp.
+No exact distances or travel times will be assigned yet.
+2. Proposed main routes
+These are the primary routes that will connect the island's major regions.
+ROUTE_01 | Shipwreck Shore to Initial Camp
+Easy
+Southern coastal route
+
+LOC_01 → LOC_02
+
+The first route survivors use after reaching the island. Connects the wreck area to their initial shelter.
+
+
+ROUTE_02 | Initial Camp to Freshwater Source
+Moderate
+Western forest route
+
+LOC_02 → LOC_04 → LOC_03
+
+A regular water-collection route through the coastal forest toward the freshwater source.
+
+
+ROUTE_03 | Initial Camp to Fishing Point
+Easy to moderate
+Southern-western coast
+
+LOC_02 → LOC_04 → LOC_05
+
+A coastal route for fishing, collecting useful materials, and observing the sea.
+
+
+ROUTE_04 | Initial Camp to High Ground
+Hard
+Southern forest to central ridge
+
+LOC_02 → LOC_04 → LOC_09 → LOC_06
+
+The main uphill expedition route to the signal point and its broad ocean view.
+
+
+ROUTE_05 | High Ground to Restricted Ruins
+Very hard
+Central interior
+
+LOC_09 → LOC_08
+
+A difficult branch toward the unexplained ruins. The route should feel isolated and uncertain.
+
+
+ROUTE_06 | Initial Camp to Rival Camp
+Moderate to hard
+Northern-central forest
+
+LOC_02 → LOC_09 → LOC_07
+
+A route used for trading, negotiations, scouting, and encounters with the rival survivor group.
+
+
+3. Proposed regional routes
+These secondary routes connect the remaining locations and create more choices during expeditions.
+Route ID	Connection	Proposed purpose
+ROUTE_07	LOC_02 → LOC_18	Western slope tracking and trapping
+ROUTE_08	LOC_02 → LOC_19	Northern slope foraging expedition
+ROUTE_09	LOC_09 → LOC_18	Access to western hillside terrain
+ROUTE_10	LOC_09 → LOC_14	Climb toward the rugged highland pass
+ROUTE_11	LOC_14 → LOC_19	Access to northern foraging grounds
+ROUTE_12	LOC_09 → LOC_21	Access to eastern rocky woodland
+ROUTE_13	LOC_21 → LOC_15	Eastern forest and wild boar territory
+ROUTE_14	LOC_15 → LOC_13	Eastern coastal exploration
+ROUTE_15	LOC_13 → LOC_20	Climb toward the East Bay Lookout
+ROUTE_16	LOC_21 → LOC_16	Timber and saltworks supply route
+ROUTE_17	LOC_03 → LOC_12	Access to the natural storm shelter
+ROUTE_18	LOC_03 → LOC_17	Access to the storm runoff stream
+ROUTE_19	LOC_03 → LOC_10	Western coastal cave expedition
+ROUTE_20	LOC_07 → LOC_22	Access to the creek mouth meeting point
+ROUTE_21	LOC_22 → LOC_11	Access to the northeastern mangrove wetlands
+
+These are proposed connections, not established canon.
+4. How the route network would work
+Here is the intended navigation structure:
+Southern region
+LOC_01 · Shipwreck Shore
+
+LOC_02 · Initial Survival Camp
+
+LOC_04 · Coastal Forest
+
+LOC_05 · Fishing Point
+
+LOC_09 · Inland Route
+
+LOC_06 · High Ground
+
+
+
+Central and northern region
+LOC_14 · Rugged Highland Pass
+LOC_08 · Restricted Ruins
+LOC_12 · Storm Shelter
+LOC_17 · Runoff Stream
+
+LOC_07 · Rival Camp
+LOC_22 · Creek Mouth
+LOC_11 · Mangrove Inlet
+
+
+
+Eastern region
+LOC_21 · East Slope Woodland
+
+LOC_15 · Wild Boar Territory
+LOC_13 · Sheltered Cove
+LOC_20 · East Bay Lookout
+
+LOC_16 · Coastal Saltworks
+Eastern coastline
+
+
+Conceptual connection diagram only. It is not a geographical drawing or a distance-accurate map.
+5. Important continuity rules
+I recommend locking these rules once you approve the network:
+1. No teleporting: Characters must travel along established routes or explicitly described new paths.
+2. Terrain matters: A short-looking route can still be difficult because of steep ground, mud, vegetation, or rocks.
+3. Weather matters: Heavy rain can make slopes, streams, and forest paths more dangerous.
+4. Night travel matters: Darkness reduces visibility and increases the risk of getting lost or injured.
+5. Route knowledge matters: A character cannot automatically know every route just because another character does.
+6. New discoveries need approval: A newly discovered shortcut or passage must be recorded before becoming a permanent route.
+7. The island mystery remains unresolved: Access to LOC_08 does not automatically reveal the origin or purpose of the ruins.

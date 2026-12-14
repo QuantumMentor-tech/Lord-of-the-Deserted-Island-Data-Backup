@@ -1,0 +1,73 @@
+# LOC_17 | STORM RUNOFF STREAM
+## LOCATION REFERENCE SHEET PROMPT — VERSION 1.0
+
+Create a professional cinematic environment consistency reference sheet for **LOC_17 | Storm Runoff Stream**, a natural tropical island stream that becomes muddy and unsafe during heavy rainfall.
+
+### 1. Core Environment Design
+
+Show a natural freshwater stream running through dense tropical island forest. The stream has uneven muddy banks, exposed tree roots, scattered rocks, wet soil, fallen leaves, and thick tropical vegetation.
+
+The water should look natural and changeable. During heavy rain, it becomes brown, cloudy, and visibly disturbed by runoff. Include small streams of rainwater flowing down the surrounding ground and joining the main channel.
+
+The location must feel remote, humid, rugged, and naturally formed. It must not look like a landscaped park, a constructed water facility, or a village.
+
+### 2. Six Required Reference Views
+
+**VIEW 1 — Wide Establishing View**  
+Show the full stream section passing through dense tropical forest. Establish the surrounding vegetation, muddy banks, rocks, and natural terrain.
+
+**VIEW 2 — Main Stream Channel**  
+Show the stream from a low camera position near the water. Clearly establish its width, muddy water, visible current, stones, and irregular banks.
+
+**VIEW 3 — Muddy Stream Bend**  
+Show a natural bend in the stream with disturbed brown water, wet soil, exposed roots, and a few partially submerged rocks.
+
+**VIEW 4 — Rainwater Runoff Channels**  
+Show several small natural runoff channels carrying rainwater down the forest floor toward the main stream. Include wet leaves, muddy ground, and small flowing rivulets.
+
+**VIEW 5 — Stream Bank and Crossing Area**  
+Show an uneven section of the bank where survivors could carefully approach the water. Include natural stepping stones, roots, mud, and slippery terrain. Do not add a constructed bridge.
+
+**VIEW 6 — Elevated Environmental Overview**  
+Show the stream winding through the surrounding tropical vegetation. Make the overall local layout understandable without suggesting the exact geography of the entire island.
+
+### 3. Local Top-Down Layout Map
+
+Include a simple top-down map of this location only. Label:
+- Main stream channel
+- Muddy stream bend
+- Uneven stream banks
+- Natural runoff channels
+- Rocky crossing area
+- Dense tropical vegetation
+
+The map must represent only this local environment. Do not connect it to other established island locations or invent exact island-wide distances and directions.
+
+### 4. Visual Consistency Guide
+
+Show a compact guide for:
+- Stream width and natural shape
+- Muddy bank appearance
+- Water color during heavy rainfall
+- Rock and exposed-root placement
+- Surrounding vegetation
+- Natural runoff channel appearance
+
+### 5. Strict Continuity Rules
+
+- Keep the stream's natural shape and recognizable bends consistent across all views.
+- Preserve the relationship between the main channel, muddy banks, rocks, roots, and runoff channels.
+- During heavy rain, the water must appear cloudy, brown, and disturbed.
+- Do not depict this location as the clean freshwater spring or waterfall from LOC_03.
+- Do not add waterfalls, artificial dams, pipes, wells, bridges, buildings, or permanent water-collection equipment.
+- Rainwater containers may appear in later story scenes, but they are movable props and are not permanent parts of this location.
+- Do not introduce people, animals, boats, signs, or unexplained objects into the reference sheet.
+- Do not establish an exact island-wide position.
+
+### 6. Presentation Requirements
+
+Create one clean, professional environment reference sheet with all six views, a readable local top-down map, and a compact visual consistency guide.
+
+Use realistic cinematic environmental concept art, natural tropical colors, believable wet surfaces, detailed terrain, and consistent geography across every view.
+
+The final result must function as a reusable location reference for future AI-generated film scenes.

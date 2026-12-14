@@ -1,0 +1,92 @@
+# SYS_01 — SURVIVAL SYSTEM INTERFACE REFERENCE PROMPT
+Version 1.0 | Status: PROPOSED, NOT APPROVED
+
+Create a professional, high-detail visual reference sheet for the fictional survival system used by Lin Feng in the ongoing survival drama *Lord of the Deserted Island*.
+
+## CORE DESIGN CONCEPT
+
+Design a mysterious, advanced, minimalist holographic survival interface that appears to Lin Feng during his struggle to survive on a remote island. The system should feel intelligent, unfamiliar, restrained, and potentially dangerous rather than playful or magical.
+
+The interface must suit a cinematic, photorealistic modern Chinese survival drama. Use a dark, translucent interface with restrained cool cyan-blue and white luminous elements, subtle glass-like layers, precise lines, clean typography, and soft controlled illumination. Use small amber warning accents only when a warning or penalty is being illustrated.
+
+The interface must remain visually legible against both dark and bright environments. Keep its glow controlled so that it does not obscure the character, environment, or important information.
+
+## REFERENCE SHEET LAYOUT
+
+Present a clean design board on a neutral, very dark background. Arrange six clearly separated interface examples with consistent borders, spacing, typography, icon design, and color treatment.
+
+PANEL 1 — INITIAL SYSTEM NOTIFICATION
+A compact floating notification indicating that the survival system has activated. Show a short heading, a brief status message, and one restrained confirmation indicator. Do not invent a dramatic backstory or explain the system's origin.
+
+PANEL 2 — MAIN SYSTEM DASHBOARD
+A compact status interface with clearly labeled sections for:
+- Survival status
+- Current main task
+- Task progress
+- Available system resources, if any
+- Active warnings
+- A small, unobtrusive access indicator
+
+Use placeholder labels where actual system mechanics have not yet been approved. Do not invent specific statistics, currencies, abilities, or resource quantities.
+
+PANEL 3 — MAIN TASK DETAILS
+Show one active task in a readable card with fields for:
+- Task title
+- Objective
+- Completion conditions
+- Progress indicator
+- Time limit, only if that task has an approved time limit
+- Reward, only when an approved reward exists
+- Failure consequence, only when an approved penalty exists
+
+The design must support a long-term structure of exactly 20 main tasks across 20 episodes. Tasks 1–5 are intended to be easier, while tasks 6–20 become more difficult. Do not display all 20 invented task names. Use neutral placeholders until the task list is approved.
+
+PANEL 4 — TASK COMPLETION NOTICE
+Show a restrained completion notification. Provide spaces for task status, verified outcome, and an optional reward notice. The interface must not suggest that every task automatically grants a reward.
+
+PANEL 5 — WARNING OR FAILURE NOTICE
+Show a serious but visually restrained warning state. Use limited amber accents, clear typography, and a concise status label. Leave the actual penalty unspecified until the system rules are approved. Do not imply that failure always causes injury, death, or an automatic punishment.
+
+PANEL 6 — OPTIONAL COMEDY TASK NOTIFICATION
+Show a separate, slightly unexpected task notification that can create dry comedy by irritating Lin Feng. Keep the same fundamental interface identity, but allow a small contrast in notification wording or timing. Do not make the system look childish, silly, or like a cartoon.
+
+These comedy tasks are separate from the 20 main tasks and are assigned to Lin Feng alone. They must not involve any of the seven female leads before their return to the mainland.
+
+## SHAPE, DEPTH, AND MOTION-READY DESIGN
+
+Use simple rectangular or softly rounded panels, thin luminous borders, clear alignment, restrained depth, subtle transparency, and generous spacing. Use small, consistent icons only where their meaning is obvious.
+
+The interface should appear to float in space without requiring a physical screen, wrist device, phone, or wearable. Its exact activation method and physical presentation remain unapproved.
+
+Design the panels so that they can later be recreated as individual overlays or simplified interface elements for video production. Do not depict elaborate animation in this static reference sheet.
+
+## TEXT AND TYPOGRAPHY
+
+Use English only. Keep all labels short, correctly spelled, and high contrast. Prioritize visual clarity over decorative typography.
+
+Do not include Chinese characters, logos, watermarks, decorative paragraphs, unreadable pseudo-text, fabricated numerical attributes, or unnecessary interface clutter.
+
+Use placeholders such as [CURRENT TASK], [PROGRESS], [STATUS], [REWARD IF APPROVED], and [CONSEQUENCE IF APPROVED] wherever story rules are not finalized. If the image generator cannot reproduce exact text reliably, preserve clean text areas for later editing.
+
+## CONTINUITY REQUIREMENTS
+
+All six panels must clearly belong to the same system. Keep consistent:
+- Main colors and warning color
+- Typography and text hierarchy
+- Panel geometry and border treatment
+- Icon style
+- Glow intensity and transparency
+- Spacing and alignment
+- Overall visual sophistication
+
+The interface must not provide unlimited supplies, instant solutions, perfect knowledge, guaranteed rescue, or the ability to eliminate every danger. It is a limited survival aid, not an all-powerful assistant.
+
+Do not reveal the system's origin, creator, ultimate purpose, or connection to the island mystery. Those story decisions remain open.
+
+## PRESENTATION QUALITY
+
+Create a polished professional interface reference board with six clearly separated panels, a clean grid, readable headings, consistent visual rules, sharp details, restrained lighting, and a cinematic science-fiction finish.
+
+This is a DESIGN REFERENCE SHEET, not a scene from an episode. Do not include Lin Feng, other characters, an island landscape, a ship, or unrelated props.
+
+Final result: one coherent, reusable survival-system visual design that can be reviewed and approved before any production sheet or episode scene is created.

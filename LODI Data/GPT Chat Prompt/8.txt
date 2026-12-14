@@ -1,0 +1,1 @@
+Revise the Lin Feng multi-view character consistency reference prompt. Facial design choice: approve proposed youthful, clean-shaven face. Shirt color: faded pale gray-blue. Haircut: neat short office haircut with subtle side part. Additional changes: none. Return the revised copy-ready prompt for review; do not generate the image yet.

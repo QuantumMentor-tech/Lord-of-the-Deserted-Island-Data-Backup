@@ -1,0 +1,475 @@
+2. Scene and clip breakdown
+Scene 10: The Room Turns Against Him
+09:00–09:50 | 5 clips | VIP Event Area, LOC_SHIP_02
+
+
+
+
+
+
+
+
+
+
+Clip 01 | 09:00–09:10
+
+Purpose: Establish the emotional aftermath.
+
+Characters: Lin Feng, He Qiming, Security Assistant 1.
+
+Action: Lin Feng stands restrained between the two men. His black canvas bag remains on the nearby worktable. Distant employees watch.
+
+Camera: Medium-wide shot, slow push toward Lin Feng.
+
+
+IMAGE PROMPT
+Cinematic photorealistic frame inside the approved modern luxury passenger ship VIP event area, evening. Lin Feng, a 27-year-old Chinese man with a lean build, neat short black hair, wearing his established pale gray-blue button-up shirt and dark charcoal trousers, stands between He Qiming and a uniformed security assistant. His expression is exhausted, humiliated, and quietly angry. His black canvas work bag rests on a nearby worktable. Modern VIP interior, large ship windows, restrained navy and muted-gold design, realistic cinematic lighting, natural human anatomy, 16:9 composition. Preserve all approved character reference appearances.
+
+
+MOTION PROMPT
+10-second cinematic shot. Begin with all three men standing in the established positions. Lin Feng slowly raises his head and looks toward He Qiming. The security assistant maintains a controlled stance. He Qiming watches Lin Feng without showing concern. Distant employees remain in the background. Camera slowly pushes toward Lin Feng. Lin Feng says: "You have your necklace. You have your footage. What else do you want from me?" Natural English lip synchronization and restrained emotional acting. End on Lin Feng's face.
+
+
+
+
+
+
+
+
+
+
+
+
+
+Clip 02 | 09:10–09:20
+
+Purpose: He Qiming pressures Lin Feng to admit guilt.
+
+Characters: Lin Feng, He Qiming, Security Assistant 1.
+
+Action: He Qiming adjusts his jacket and steps forward. Lin Feng refuses to accept the accusation.
+
+Camera: Medium two-shot, slight low angle on He Qiming.
+
+
+IMAGE PROMPT
+Photorealistic cinematic medium two-shot inside the same luxury ship VIP event area. He Qiming, an adult Chinese male security manager in his established business attire, adjusts his jacket and stands facing Lin Feng. Lin Feng remains visibly exhausted but maintains eye contact. The security assistant stands slightly behind Lin Feng. The black canvas work bag remains on the worktable in the background. Warm event lighting contrasts with the tense expressions. Preserve character references and screen positions.
+
+
+MOTION PROMPT
+10-second shot. He Qiming calmly adjusts his jacket and takes one measured step toward Lin Feng. He says: "Nobody wants to make this worse. Cooperate, admit your mistake, and let the company handle the rest." Lin Feng stares at him and answers: "Admit something I didn't do?" Keep the confrontation controlled, without physical contact. Camera holds a steady medium two-shot with a subtle push toward Lin Feng at the end.
+
+
+
+
+
+
+
+
+
+
+
+
+
+Clip 03 | 09:20–09:30
+
+Purpose: Reinforce Jiang Ruoxi's hostility.
+
+Characters: Lin Feng, Jiang Ruoxi.
+
+Action: Jiang Ruoxi steps forward. Lin Feng challenges her silence.
+
+Camera: Over-the-shoulder from behind Lin Feng, then close-up on Jiang Ruoxi.
+
+
+IMAGE PROMPT
+Cinematic photorealistic over-the-shoulder composition from behind Lin Feng, facing Jiang Ruoxi inside the established ship VIP event area. Jiang Ruoxi is a 26-year-old Chinese woman with a high black ponytail, wearing her approved fitted crimson-red dress and minimal silver accessories. Her expression is impatient and judgmental. Lin Feng's shoulder is visible in the foreground. Preserve the approved faces, clothing, hairstyles, and room geography.
+
+
+MOTION PROMPT
+10-second dramatic exchange. Jiang Ruoxi steps forward with visible irritation and says: "You are still arguing? Do you have any idea how much trouble you've caused?" Lin Feng turns toward her and replies: "You didn't even ask me what happened." Jiang Ruoxi looks away impatiently. Camera shifts focus from Jiang Ruoxi to Lin Feng. No touching, pushing, or striking.
+
+
+
+
+
+
+
+
+
+
+
+
+
+Clip 04 | 09:30–09:40
+
+Purpose: Show Shen Yuxi using her authority to end the confrontation.
+
+Characters: Lin Feng, Shen Yuxi, He Qiming.
+
+Action: Shen Yuxi steps forward and orders security to move Lin Feng away.
+
+Camera: Medium frontal shot, subtle low angle on Shen Yuxi.
+
+
+IMAGE PROMPT
+Cinematic medium frontal shot in the approved ship VIP event area. Shen Yuxi, a 28-year-old Chinese heiress with sleek black hair in a low bun, wears her approved fitted black dress and restrained silver accessories. She steps forward with controlled authority, facing Lin Feng. Lin Feng faces her with a hurt, disbelieving expression. He Qiming stands slightly behind her. Maintain approved appearances, costume, room layout, and lighting.
+
+
+MOTION PROMPT
+10-second shot. Shen Yuxi steps between the confrontation and the watching employees. With a firm controlled voice she says: "Enough. This event is over for you. Security will take you somewhere quiet while the company reviews the incident." Lin Feng looks directly at her and replies: "Somewhere quiet? You mean somewhere nobody can hear me?" Shen Yuxi does not answer. Camera remains steady, emphasizing the distance between them.
+
+
+
+
+
+
+
+
+
+
+
+
+
+Clip 05 | 09:40–09:50
+
+Purpose: End Scene 10 with Lin Feng leaving.
+
+Characters: Lin Feng, He Qiming, Security Assistant 1.
+
+Action: The assistant releases Lin Feng's arm and gestures toward the exit. Lin Feng walks away, leaving his bag behind.
+
+Camera: Rear tracking shot, slow and deliberate.
+
+
+IMAGE PROMPT
+Cinematic rear three-quarter shot of Lin Feng in his established pale gray-blue shirt and charcoal trousers standing near the exit of the same VIP event area. A uniformed security assistant has just released his arm and gestures toward the exit. He Qiming stands nearby. Lin Feng's black canvas bag remains clearly visible on the worktable behind him. He looks emotionally defeated but composed. Preserve ship architecture and all character designs.
+
+
+MOTION PROMPT
+10-second shot. The security assistant releases Lin Feng's arm and gestures toward the exit. Lin Feng does not retrieve his bag. He turns and walks away at a measured pace without speaking. He Qiming remains near the worktable. Camera follows Lin Feng from behind with a slow tracking movement. End as Lin Feng approaches the doorway, leaving the bag behind in the frame.
+
+
+
+Scene 11: Seven Silent Witnesses
+09:50–10:40 | 5 clips | VIP Event Area, LOC_SHIP_02
+
+
+
+
+
+
+
+
+
+
+Clip 06 | 09:50–10:00
+
+Characters: Lin Feng and all seven women.
+
+Action: Lin Feng stops near the exit and looks back at the women, waiting for someone to speak.
+
+Camera: Wide composition with Lin Feng foreground and women in background.
+
+
+IMAGE PROMPT
+Photorealistic cinematic wide composition inside the approved luxury ship VIP event area. Lin Feng stands near the exit in the foreground, turned back toward seven adult Chinese women arranged in the background. All seven women wear their approved individual formal outfits and preserve their approved faces and hairstyles. Lin Feng's expression shows hurt and disbelief. The women remain silent and still. Elegant ship interior, evening lighting, emotionally tense composition, realistic proportions, 16:9.
+
+
+MOTION PROMPT
+10-second emotional shot. Lin Feng reaches the exit, stops, and slowly turns his head and shoulders toward the seven women. His eyes move across their faces as if waiting for one person to speak. None of the women steps forward or answers. Camera holds the wide composition, then slowly pushes toward Lin Feng. No dialogue. End with Lin Feng still looking back.
+
+
+
+
+
+
+
+
+
+
+
+
+
+Clip 07 | 10:00–10:10
+
+Character: Gu Qinglan.
+
+Action: She notices the footage screen and looks toward He Qiming, but remains silent.
+
+Camera: Close-up, subtle rack focus toward the screen.
+
+
+IMAGE PROMPT
+Cinematic close-up of Gu Qinglan, a 27-year-old Chinese woman with long loose black hair, wearing her approved fitted burgundy dress and minimal gold accessories. Her refined angular oval face is controlled and analytical. She looks briefly toward a security playback screen outside the frame, then toward He Qiming. Luxury ship VIP interior softly blurred behind her. Preserve approved face and outfit.
+
+
+MOTION PROMPT
+10-second close-up. Gu Qinglan keeps her expression controlled. Her eyes shift briefly toward the security playback screen, then toward He Qiming. A small crease appears between her brows. She does not speak or move forward. Camera performs a subtle rack focus from her eyes toward the distant screen and back. End on her restrained, suspicious expression.
+
+
+
+
+
+
+
+
+
+
+
+
+
+Clip 08 | 10:10–10:20
+
+Character: Xu Mingyue.
+
+Action: She tightens her fingers around her bracelet and lowers her eyes.
+
+Camera: Intimate close-up, shallow depth of field.
+
+
+IMAGE PROMPT
+Cinematic intimate close-up of Xu Mingyue, a 27-year-old Chinese woman with long black half-up hair and soft bangs, wearing her approved ivory shirt, champagne skirt, and silver bracelet. Her expression is uneasy and conflicted. One hand rests near her bracelet. Warm ship lounge light, shallow depth of field, realistic skin texture. Preserve her approved reference appearance.
+
+
+MOTION PROMPT
+10-second close-up. Xu Mingyue looks toward the exit, visibly uncomfortable. Her fingers slowly tighten around her bracelet. After a brief hesitation, she lowers her eyes. She does not speak or intervene. Camera makes a very subtle push toward her face. End with her gaze lowered.
+
+
+
+
+
+
+
+
+
+
+
+
+
+Clip 09 | 10:20–10:30
+
+Characters: Tang Xinyi and Qin Wanqing.
+
+Action: Tang Xinyi nearly speaks but hesitates. Qin Wanqing watches He Qiming.
+
+Camera: Two-person composition, controlled focus transition.
+
+
+IMAGE PROMPT
+Cinematic two-person composition in the approved VIP event area. Tang Xinyi, an 18-year-old adult Chinese woman with long black half-up hair, soft bangs, ivory feminine shirt, champagne tailored trousers, and minimal silver jewelry, looks troubled and hesitant. Beside her, Qin Wanqing, a 27-year-old Chinese woman with long straight black hair and an approved elegant dark-plum dress, watches He Qiming with quiet suspicion. Both retain their approved adult appearances. Natural cinematic lighting.
+
+
+MOTION PROMPT
+10-second shot. Tang Xinyi slightly parts her lips as if preparing to speak, hesitates, then lowers her gaze without saying anything. The camera gently shifts focus to Qin Wanqing, who watches He Qiming carefully. Neither woman moves toward Lin Feng. No dialogue. End with Qin Wanqing's observant expression in focus.
+
+
+
+
+
+
+
+
+
+
+
+
+
+Clip 10 | 10:30–10:40
+
+Characters: Zhou Yiran, Jiang Ruoxi, Shen Yuxi.
+
+Action: Zhou remains still, Jiang looks away, Shen turns toward staff to end the confrontation.
+
+Camera: Medium group shot, slow lateral movement.
+
+
+IMAGE PROMPT
+Cinematic medium group shot of three adult Chinese women inside the established ship VIP event area. Zhou Yiran, with her approved sleek high black ponytail and deep-teal fitted dress, stands with arms lowered. Jiang Ruoxi, with her approved high ponytail and crimson-red dress, looks away impatiently. Shen Yuxi, with her low black bun and fitted black dress, turns slightly toward event staff. All three retain approved faces, clothing, and proportions. Tense silent atmosphere.
+
+
+MOTION PROMPT
+10-second shot. Zhou Yiran remains still with her arms lowered. Jiang Ruoxi turns her face away, showing irritation. Shen Yuxi turns toward the event staff, signaling that the confrontation is over. The camera moves slowly laterally across the three women. None speaks or approaches Lin Feng. End as Shen Yuxi turns away from the exit.
+
+
+
+Scene 12: The Distance Between Them
+10:40–11:30 | 5 clips | Staff Service Corridor, LOC_SHIP_03
+
+
+
+
+
+
+
+
+
+
+Clip 11 | 10:40–10:50
+
+Characters: Lin Feng, He Qiming, Security Assistant 1.
+
+Action: Lin Feng walks through the corridor, stops near a closed service door, and asks for his bag.
+
+Camera: Rear tracking shot changing to a medium side angle.
+
+
+IMAGE PROMPT
+Photorealistic cinematic frame in the approved modern passenger ship staff service corridor, with clean metallic walls, practical overhead lights, and a closed service door. Lin Feng, wearing his established pale gray-blue shirt and charcoal trousers, stands near the door. He Qiming walks beside him in established business attire, while Security Assistant 1 follows several steps behind. Lin Feng looks tired and emotionally wounded. Preserve the same ship architecture and character references.
+
+
+MOTION PROMPT
+10-second shot. Lin Feng walks down the narrow service corridor, with He Qiming beside him and Security Assistant 1 several steps behind. Lin Feng stops near a closed service door and turns toward He Qiming. He says: "I want my bag." Camera follows from behind, then settles into a medium side angle. End with He Qiming facing Lin Feng.
+
+
+
+
+
+
+
+
+
+
+
+
+
+Clip 12 | 10:50–11:00
+
+Characters: Lin Feng, He Qiming.
+
+Action: He Qiming refuses to return the bag. Lin Feng challenges his authority.
+
+Camera: Alternating medium close-ups, eye-level.
+
+
+IMAGE PROMPT
+Cinematic eye-level medium two-shot in the same ship service corridor. Lin Feng faces He Qiming. Lin Feng wears his approved pale gray-blue shirt and charcoal trousers. He Qiming wears his established business attire. Both have serious expressions. Security Assistant 1 remains in the distant background. Metallic corridor walls and practical overhead lighting remain consistent. Preserve exact character appearances.
+
+
+MOTION PROMPT
+10-second dialogue exchange. He Qiming replies calmly: "It will remain with security until the review is finished." Lin Feng answers: "My belongings are not company property." He Qiming responds: "Neither is the necklace." He Qiming gives a cold smile. Use restrained facial movements and natural English lip synchronization. Camera alternates between steady eye-level medium close-ups. End on He Qiming's smile.
+
+
+
+
+
+
+
+
+
+
+
+
+
+Clip 13 | 11:00–11:10
+
+Characters: Lin Feng, He Qiming.
+
+Action: Lin Feng realizes He Qiming planned the accusation. He Qiming briefly loses his composure.
+
+Camera: Close-up on Lin Feng, reverse close-up on He Qiming.
+
+
+IMAGE PROMPT
+Cinematic close-up of Lin Feng in the same ship corridor. His lean youthful Chinese face, neat short black hair, and established pale gray-blue shirt remain consistent. He looks directly at He Qiming with a newly focused, quiet suspicion. He Qiming is partially visible opposite him. Cool practical corridor lighting, realistic skin texture, restrained emotional intensity.
+
+
+MOTION PROMPT
+10-second close-up exchange. Lin Feng studies He Qiming and says quietly: "You planned this." He Qiming's cold smile disappears for a brief moment before he answers: "Be careful what you accuse people of." Lin Feng does not step forward or touch him. Camera holds on Lin Feng, then cuts to He Qiming's brief loss of composure. End on Lin Feng's steady gaze.
+
+
+
+
+
+
+
+
+
+
+
+
+
+Clip 14 | 11:10–11:20
+
+Character: Lin Feng.
+
+Action: He reflects on his old belief in honesty and fairness.
+
+Camera: Medium close-up, slow push-in.
+
+
+IMAGE PROMPT
+Cinematic medium close-up of Lin Feng standing in the modern passenger ship service corridor. He wears the same pale gray-blue button-up shirt and charcoal trousers. He looks down at his empty hands, his face showing quiet disappointment and emotional exhaustion. The corridor behind him is softly out of focus. He Qiming is not the visual focus. Restrained dramatic lighting, photorealistic.
+
+
+MOTION PROMPT
+10-second emotional shot. Lin Feng looks toward the distant corridor leading back to the event area, then lowers his eyes to his empty hands. He says: "I used to think working hard was enough. Do your job, stay honest, and people will treat you fairly." He pauses and adds: "I was wrong." Camera slowly pushes closer. Keep the delivery quiet and sincere, not melodramatic. End with his gaze lowered.
+
+
+
+
+
+
+
+
+
+
+
+
+
+Clip 15 | 11:20–11:30
+
+Characters: Lin Feng, He Qiming, Security Assistant 1.
+
+Action: Ship vibration, first light flicker, second heavier vibration, warning tone. All three look around.
+
+Camera: Medium-wide shot, slight handheld shake at the second vibration.
+
+
+IMAGE PROMPT
+Photorealistic cinematic medium-wide frame in the same approved ship service corridor. Lin Feng, He Qiming, and Security Assistant 1 stand near a closed service door. A metal cabinet is visible against the wall. Overhead corridor lights are on. All three men have just noticed something unusual and are beginning to look around. The ship interior remains structurally intact. No visible damage, smoke, fire, water, or explosion. Tense atmosphere, 16:9 cinematic composition.
+
+
+MOTION PROMPT
+10-second suspense shot. Begin with the three men standing in the established positions. A deep metallic vibration passes through the corridor. The overhead lights flicker once. All three look around. A second, heavier vibration shakes the nearby metal cabinet. A faint warning tone sounds from deeper inside the ship. The camera introduces a brief subtle handheld shake only during the second vibration. Do not show an explosion, visible structural damage, smoke, or flooding. End with all three men looking toward the source of the disturbance. Cut to black.
+
+
+
+3. Audio and sound design
+Clip range	Sound direction
+01–05	Distant celebration music gradually muffles; quiet room tone, restrained low cinematic tension
+06–10	Music almost disappears; subtle room ambience and carefully controlled silence
+11–14	Low ship engine hum, corridor ventilation, footsteps, intimate dialogue
+15	Deep metallic vibration, brief light electrical buzz, cabinet rattle, distant warning tone
+
+Music prompt
+Create an original cinematic suspense underscore, instrumental only. Begin with a restrained low-frequency atmospheric drone and sparse muted piano textures. Gradually introduce subtle sustained strings as the emotional isolation deepens. Keep dialogue clearly audible. Avoid heroic melodies, excessive percussion, recognizable existing music, and dramatic orchestral explosions. At the final ship vibration, reduce the music and let the metallic ship sound and warning tone dominate. End with a sudden clean cut to silence.
+
+
+Dialogue and voice direction
+- Lin Feng: adult male English voice, controlled, tired, increasingly disillusioned. Avoid shouting.
+- He Qiming: adult male English voice, calm, managerial, quietly threatening.
+- Shen Yuxi: adult female English voice, firm and authoritative.
+- Jiang Ruoxi: adult female English voice, sharp and impatient.
+- Other women: no dialogue in this part.
+- Security Assistant 1: no dialogue.
+4. Editing and continuity handoff
+Clip order: 01 → 02 → 03 → 04 → 05 → 06 → 07 → 08 → 09 → 10 → 11 → 12 → 13 → 14 → 15.
+- Use clean cinematic cuts between dialogue shots.
+- Let silence breathe during Clips 06–10. Do not rush the women's reactions.
+- Avoid exaggerated facial animation. Small eye movements and restrained gestures carry this sequence.
+- Maintain screen direction through the corridor transition.
+- The bag must remain in the VIP Event Area after Lin Feng leaves. Do not show it reappearing in the corridor.
+- The necklace remains in security custody.
+- No character changes clothes or hairstyle during Part 4.
+- The ship is still intact at the end. Only vibrations and a warning tone have occurred.
+Continuity handoff to Part 5
+End state at 11:30
+- Lin Feng is in the staff service corridor with He Qiming and Security Assistant 1.
+- Lin Feng has lost trust in the seven women.
+- His black canvas bag remains in the VIP Event Area under security control.
+- He Qiming's conspiracy remains concealed.
+- The ship has experienced two abnormal vibrations.
+- A warning tone has sounded.
+- No confirmed explanation for the ship disturbance has been revealed.
+- The shipwreck and emergency response are still ahead.

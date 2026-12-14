@@ -1,0 +1,92 @@
+# LOC_15 | WILD BOAR TERRITORY
+## Location Reference Image Prompt | Version 1.0
+### Project: Lord of the Deserted Island
+
+Create a professional cinematic location reference sheet for a realistic tropical survival drama.
+
+**LOCATION ID:** LOC_15  
+**LOCATION NAME:** Wild Boar Territory  
+**LOCATION TYPE:** Dense tropical forest wildlife habitat  
+**VISUAL STYLE:** Photorealistic cinematic environment, natural daylight, realistic textures, grounded survival-drama atmosphere.
+
+### 1. Overall Environment
+
+Depict a dense tropical forest area used by a wild-boar herd as a natural feeding and movement territory.
+
+The environment must include:
+- Thick tropical vegetation and dense undergrowth.
+- Uneven muddy soil with realistic animal tracks.
+- A natural feeding clearing with disturbed plants and exposed earth.
+- Fallen branches, exposed tree roots, and scattered rocks.
+- A narrow animal trail leading through dense vegetation.
+- Broken branches and trampled plants indicating repeated animal movement.
+- Natural forest shadows and filtered sunlight.
+
+The location should feel isolated, difficult to navigate, and potentially dangerous. It must look like a real wild habitat, not a designed hunting arena.
+
+### 2. Required Six Reference Views
+
+Create six clearly labeled visual panels:
+
+**VIEW 1: WIDE ESTABLISHING VIEW**  
+Show the overall dense forest habitat, natural feeding clearing, surrounding vegetation, and forest depth.
+
+**VIEW 2: ANIMAL TRACKING GROUND**  
+Show realistic hoofprints in muddy soil, disturbed earth, exposed roots, and broken vegetation. Tracks should be visible without becoming exaggerated.
+
+**VIEW 3: NATURAL FEEDING CLEARING**  
+Show a small irregular clearing surrounded by thick tropical vegetation, with disturbed plants and natural ground cover.
+
+**VIEW 4: NARROW ANIMAL TRAIL**  
+Show a winding trail through dense undergrowth, fallen branches, tree roots, and limited visibility.
+
+**VIEW 5: HERD MOVEMENT AREA**  
+Show a wider section of forest with multiple signs of animal movement, trampled vegetation, and natural openings between trees. The environment should suggest that several animals may pass through this area.
+
+**VIEW 6: ELEVATED ENVIRONMENT OVERVIEW**  
+Show the habitat from a natural elevated viewpoint, revealing the relationship between the feeding clearing, narrow trail, dense vegetation, and surrounding forest.
+
+### 3. Local Top-Down Location Map
+
+Include a compact top-down map of LOC_15.
+
+Clearly identify:
+- Natural feeding clearing.
+- Main animal trail.
+- Muddy tracking ground.
+- Dense vegetation zones.
+- Fallen-branch area.
+- Natural observation position.
+
+The map must describe only the local layout of LOC_15. Do not assign compass directions, distances, or connections to other island locations.
+
+### 4. Consistency Reference Details
+
+Include a compact visual consistency guide identifying:
+
+**Ground:** Uneven muddy tropical soil, exposed roots, natural leaf litter.
+
+**Vegetation:** Dense tropical plants, thick undergrowth, trees, and natural forest cover.
+
+**Landmarks:** Feeding clearing, recognizable fallen branches, exposed roots, and the main narrow animal trail.
+
+**Atmosphere:** Humid tropical forest, filtered daylight, natural shadows, realistic wildlife habitat.
+
+### 5. Strict Continuity Rules
+
+- Preserve the same feeding-clearing shape and surrounding vegetation.
+- Keep the main animal trail recognizable.
+- Maintain the same major fallen branches and exposed-root landmarks.
+- Preserve the muddy tracking ground and natural terrain.
+- Keep the habitat dense, irregular, and naturally formed.
+- Do not transform the location into a mountain pass, open grassland, or artificial hunting ground.
+- Do not add buildings, fences, shelters, roads, machinery, or permanent human structures.
+- Do not establish a permanent animal den unless separately approved.
+- Do not invent a specific herd size or fixed animal population.
+- Do not establish the precise location of LOC_15 on the island.
+
+### 6. Image Quality
+
+Use realistic cinematic environmental photography, detailed tropical vegetation, natural lighting, physically believable terrain, consistent geography across all six views, and clear professional reference-sheet labeling.
+
+The final output must be one complete location reference sheet, not six unrelated images.

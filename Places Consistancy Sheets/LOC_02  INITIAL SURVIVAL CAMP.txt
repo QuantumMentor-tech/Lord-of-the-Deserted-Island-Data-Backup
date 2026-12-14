@@ -1,0 +1,95 @@
+# LOC_02 | INITIAL SURVIVAL CAMP
+## Location Reference Image and Consistency Sheet
+
+**Project:** Lord of the Deserted Island  
+**Asset ID:** LOC_02  
+**Version:** 1.0  
+**Status:** PROPOSED PROMPT, AWAITING APPROVAL  
+**Connected Location:** LOC_01 | Shipwreck Shore
+
+### 1. MAIN LOCATION DESIGN
+
+Create a professional cinematic location reference sheet for a temporary survival camp on a remote tropical island.
+
+The camp is located in a natural clearing just beyond the forest boundary of LOC_01 | Shipwreck Shore. It must feel geographically connected to the previously established tropical coastline.
+
+The clearing should include:
+
+- A naturally uneven sandy-earth ground surface.
+- Dense tropical vegetation surrounding the clearing.
+- Tall tropical trees providing partial shade.
+- Natural roots, fallen leaves, small stones, and scattered branches.
+- Enough open space for a group of survivors to gather.
+- A simple central campfire area surrounded by natural stones.
+- A small number of temporary primitive shelters made from wooden branches, palm leaves, and other available natural materials.
+- A designated area for organizing collected survival supplies.
+
+The camp should look improvised, practical, vulnerable, and believable. It is an early survival settlement, not an established village.
+
+### 2. REFERENCE VIEWS
+
+Present several consistent views of the same physical camp:
+
+**View 1: Wide Establishing View**
+Show the complete clearing, surrounding tropical forest, temporary shelters, and central gathering area.
+
+**View 2: Main Gathering Area**
+Show the open ground where survivors can sit, stand, discuss decisions, and organize their activities.
+
+**View 3: Shelter Area**
+Show the primitive temporary shelters, their construction materials, arrangement, and relationship to the clearing.
+
+**View 4: Campfire Area**
+Show the central fire location, surrounding stones, and nearby ground details.
+
+**View 5: Forest Entrance**
+Show the natural path leading from the clearing into the surrounding tropical vegetation.
+
+**View 6: Beachward Approach**
+Show the route and environmental transition connecting the camp toward LOC_01 | Shipwreck Shore.
+
+Every view must depict the same location, with consistent shelter placement, vegetation, ground layout, and recognizable landmarks.
+
+### 3. LOCATION CONSISTENCY SHEET
+
+Include a compact visual guide documenting:
+
+- Overall clearing shape and approximate scale.
+- Ground material, color, and texture.
+- Surrounding vegetation and tree arrangement.
+- Shelter positions, construction, and appearance.
+- Central campfire position.
+- Main gathering area.
+- Forest entrance and beachward approach.
+- Recognizable environmental landmarks.
+
+Include a simple top-down layout diagram of the camp to help maintain spatial continuity.
+
+### 4. VISUAL STYLE
+
+- Photorealistic cinematic environment.
+- Natural tropical daylight.
+- Realistic vegetation, soil, wood, and palm-leaf textures.
+- Believable primitive survival construction.
+- Natural environmental color grading.
+- Professional survival-drama production design.
+- Consistent visual quality with LOC_01 | Shipwreck Shore.
+
+### 5. STRICT CONSISTENCY RULES
+
+- All reference views must show the same camp.
+- Keep shelter positions and campfire placement consistent.
+- Preserve the shape and recognizable boundaries of the clearing.
+- Keep the forest entrance and beachward approach in consistent positions.
+- Do not introduce modern buildings, concrete structures, roads, electricity, or advanced equipment.
+- Do not turn the temporary camp into a large permanent settlement.
+- Do not include people, characters, animals, vehicles, or unrelated props.
+- Do not introduce unexplained technology or reveal the island's central mystery.
+- Do not change the established tropical island environment into a different biome.
+- Do not add unnecessary text, logos, or decorative elements.
+
+### FINAL OUTPUT
+
+Create one professional location reference sheet containing the main establishing view, five supporting environmental views, and a compact location consistency guide.
+
+The result must be suitable for recurring use in future scenes of Lord of the Deserted Island.

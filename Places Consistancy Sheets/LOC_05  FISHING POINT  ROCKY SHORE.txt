@@ -1,0 +1,107 @@
+# LOC_05 | FISHING POINT / ROCKY SHORE
+## Location Reference Image and Consistency Sheet
+
+**Project:** Lord of the Deserted Island  
+**Asset ID:** LOC_05  
+**Version:** 1.0  
+**Status:** PROPOSED PROMPT, AWAITING APPROVAL  
+**Related Locations:** LOC_01 | Shipwreck Shore; LOC_02 | Initial Survival Camp; LOC_04 | Coastal Forest
+
+### 1. MAIN LOCATION DESIGN
+
+Create a professional cinematic location reference sheet for a natural rocky fishing point on a remote tropical island.
+
+This location must be visually distinct from LOC_01 | Shipwreck Shore. It is a separate coastal area used for fishing, gathering seafood, and other survival activities.
+
+The environment should include:
+
+- A rugged tropical island coastline with large naturally weathered dark rocks.
+- Smaller coastal stones scattered around the shoreline.
+- Clear blue and turquoise seawater.
+- Visible underwater rocks in shallow coastal water.
+- Natural tide pools between the larger rock formations.
+- A relatively accessible rocky platform near the water where fishing activities can take place.
+- A distinctive large rock formation serving as the primary visual landmark.
+- A slightly elevated rocky viewpoint overlooking the ocean.
+- Natural waves reaching the rocks and creating realistic sea spray.
+- Wet and dry rock surfaces with realistic coastal textures.
+- A natural connection to the surrounding tropical vegetation.
+
+The location must feel isolated, rugged, and suitable for a realistic survival drama.
+
+### 2. REFERENCE VIEWS
+
+Present six consistent views of the same physical fishing location:
+
+**View 1: Wide Establishing View**
+
+Show the entire rocky coastline, ocean, main rock formation, fishing platform, and surrounding terrain.
+
+**View 2: Main Fishing Platform**
+
+Show the accessible rocky area closest to the water where survivors can stand and fish.
+
+**View 3: Tide Pool Area**
+
+Show natural pools between the coastal rocks, with clear shallow water and realistic underwater stones.
+
+**View 4: Main Rock Formation**
+
+Show the distinctive large coastal rock formation from a recognizable angle, including its shape, texture, and relationship to the shoreline.
+
+**View 5: Elevated Ocean Viewpoint**
+
+Show the slightly raised rocky viewpoint overlooking the sea and surrounding coastline.
+
+**View 6: Coastal Access Route**
+
+Show the natural approach from the nearby coastal terrain and vegetation toward the fishing platform.
+
+All six views must depict the same physical fishing location, with consistent rock formations, water boundaries, tide pools, and recognizable landmarks.
+
+### 3. LOCATION CONSISTENCY SHEET
+
+Include a compact visual reference guide documenting:
+
+- Overall rocky shoreline shape and approximate scale.
+- Main fishing platform position and appearance.
+- Primary large rock formation.
+- Smaller surrounding rock formations.
+- Tide pool positions and shapes.
+- Ocean water color and coastal wave characteristics.
+- Elevated ocean viewpoint.
+- Coastal access route.
+- Recognizable natural landmarks.
+
+Include a simple top-down location layout showing the main fishing platform, large rock formation, tide pools, ocean boundary, elevated viewpoint, and coastal access route.
+
+### 4. VISUAL STYLE
+
+- Photorealistic cinematic environment.
+- Detailed natural coastal rock textures.
+- Realistic ocean water, waves, reflections, and sea spray.
+- Natural tropical daylight.
+- Realistic coastal environmental scale.
+- Professional survival-drama production design.
+- Natural cinematic color grading.
+- Visual compatibility with LOC_01, LOC_02, LOC_03, and LOC_04.
+
+### 5. STRICT CONSISTENCY RULES
+
+- All reference views must depict the same physical fishing location.
+- Preserve the main rock formation's shape and position.
+- Keep the fishing platform, tide pools, and elevated viewpoint consistent.
+- Maintain the same coastline shape and recognizable landmarks.
+- Preserve the distinction between this rocky fishing location and LOC_01 | Shipwreck Shore.
+- Do not introduce docks, piers, buildings, boats, or artificial fishing facilities.
+- Do not add characters, animals, vehicles, or unrelated props.
+- Do not introduce unexplained technology or reveal the island's central mystery.
+- Do not turn the location into a sandy beach or a large harbor.
+- Do not change the tropical island environment into another biome.
+- Do not add unnecessary text, logos, or decorative elements.
+
+### FINAL OUTPUT
+
+Create one professional location reference sheet containing the main establishing view, five supporting environmental views, a top-down location layout, and a compact visual consistency guide.
+
+The result must be suitable for recurring use in future scenes of Lord of the Deserted Island.

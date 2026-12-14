@@ -1,0 +1,351 @@
+# LORD OF THE DESERTED ISLAND
+## EPISODE 1 — PART 3: THE ACCUSATION
+**Screenplay Draft v1.0 | Awaiting User Approval**
+
+**Target runtime:** 03:00  
+**Episode-global timecode:** 06:00–09:00  
+**Part-relative timecode:** 00:00–03:00  
+**Genre:** Corporate drama / Suspense / Character drama
+
+### Dramatic purpose
+
+- Reveal the planted necklace inside Lin Feng's work bag.
+- Let He Qiming use misleading security footage to strengthen the accusation.
+- Show the seven women's individual reactions and responsibilities.
+- Give Lin Feng an opportunity to defend himself.
+- End with Lin Feng publicly humiliated and physically restrained.
+
+---
+
+## SCENE 07 — THE DISCOVERY
+
+**Timecode:** 06:00–06:50  
+**Duration:** 00:50  
+**Location:** `LOC_SHIP_03` — Staff Service Corridor  
+**Characters present:** 4  
+- `CHAR_01` Lin Feng
+- `ANT_01` He Qiming
+- `ANT_03` Security Assistant 1
+- One event assistant
+
+**INT. STAFF SERVICE CORRIDOR — EVENING**
+
+Lin Feng remains beside the staff worktable, reviewing paperwork.
+
+His black canvas shoulder bag is still beneath the table.
+
+He Qiming approaches with Security Assistant 1.
+
+**HE QIMING**  
+Lin Feng, we need to check your belongings.
+
+Lin Feng looks up.
+
+**LIN FENG**  
+My belongings? Why?
+
+**HE QIMING**  
+A valuable necklace has disappeared from the VIP event area. We are checking everyone who had access to that section.
+
+Lin Feng slowly puts down his paperwork.
+
+**LIN FENG**  
+Then check the records. I already told you that I didn't touch anyone's belongings.
+
+He Qiming maintains a professional expression.
+
+**HE QIMING**  
+Of course. If there's nothing to hide, this should be simple.
+
+He gestures toward the bag.
+
+Security Assistant 1 bends down, retrieves the black canvas shoulder bag, and places it on the table.
+
+Lin Feng watches, visibly uncomfortable.
+
+**LIN FENG**  
+Be careful with that. It's my personal bag.
+
+The assistant opens it.
+
+He Qiming reaches inside and removes the small dark velvet jewelry pouch.
+
+He opens it.
+
+Shen Yuxi's family necklace is visible inside.
+
+A moment of silence.
+
+Lin Feng stares at the necklace.
+
+**LIN FENG**  
+What?
+
+He Qiming looks at him.
+
+**HE QIMING**  
+Then perhaps you can explain this.
+
+Lin Feng's expression changes from confusion to disbelief.
+
+**CUT.**
+
+---
+
+## SCENE 08 — THE EVIDENCE
+
+**Timecode:** 06:50–07:50  
+**Duration:** 01:00  
+**Location:** `LOC_SHIP_02` — VIP Event Area  
+**Characters present:** 10  
+- `CHAR_01` Lin Feng
+- `CHAR_02` Shen Yuxi
+- `CHAR_03` Gu Qinglan
+- `CHAR_04` Jiang Ruoxi
+- `CHAR_05` Xu Mingyue
+- `CHAR_06` Tang Xinyi
+- `CHAR_07` Zhou Yiran
+- `CHAR_08` Qin Wanqing
+- `ANT_01` He Qiming
+- `ANT_03` Security Assistant 1
+
+**INT. VIP EVENT AREA — EVENING**
+
+The necklace pouch is brought into the VIP area.
+
+The seven women stand together as He Qiming explains what was found.
+
+Shen Yuxi looks at the necklace.
+
+Her expression hardens.
+
+**SHEN YUXI**  
+That's mine.
+
+She looks directly at Lin Feng.
+
+**SHEN YUXI**  
+You told us you hadn't touched anyone's belongings.
+
+**LIN FENG**  
+Because I didn't.
+
+He Qiming steps forward and presents security footage on a company-issued playback device.
+
+The footage shows Lin Feng walking near the VIP corridor earlier that evening. It does not show him taking the necklace.
+
+**HE QIMING**  
+Our security footage also places him near the VIP area during the relevant period.
+
+Lin Feng looks at the screen.
+
+**LIN FENG**  
+Walking past a corridor doesn't mean I stole anything.
+
+Tang Xinyi looks uncomfortable.
+
+**HE QIMING**  
+Miss Tang, you saw him near that area, correct?
+
+Tang Xinyi hesitates.
+
+**TANG XINYI**  
+I... saw him passing near the VIP corridor.
+
+She looks at Lin Feng.
+
+**TANG XINYI**  
+But I didn't see him take anything.
+
+He Qiming gives a small nod, immediately redirecting attention toward the footage.
+
+Gu Qinglan studies the displayed timeline. Her eyes narrow slightly. The footage does not establish the actual theft, and something about the evidence sequence troubles her.
+
+She looks toward He Qiming, then toward Shen Yuxi.
+
+She says nothing.
+
+Xu Mingyue watches the security assistant handling the pouch. The response seems excessive to her, but she remains silent.
+
+Qin Wanqing notices that He Qiming controls the evidence and the explanation. She looks unsettled, but does not challenge him.
+
+Jiang Ruoxi crosses her arms.
+
+**JIANG RUOXI**  
+So you really thought you could steal from us?
+
+Lin Feng turns toward her.
+
+**LIN FENG**  
+I didn't steal anything.
+
+Shen Yuxi takes a breath.
+
+**SHEN YUXI**  
+We will not tolerate theft at this company event. Security will deal with this properly.
+
+**CUT.**
+
+---
+
+## SCENE 09 — NO ONE STANDS WITH HIM
+
+**Timecode:** 07:50–09:00  
+**Duration:** 01:10  
+**Location:** `LOC_SHIP_02` — VIP Event Area  
+**Characters present:** 10  
+- `CHAR_01` Lin Feng
+- `CHAR_02` Shen Yuxi
+- `CHAR_03` Gu Qinglan
+- `CHAR_04` Jiang Ruoxi
+- `CHAR_05` Xu Mingyue
+- `CHAR_06` Tang Xinyi
+- `CHAR_07` Zhou Yiran
+- `CHAR_08` Qin Wanqing
+- `ANT_01` He Qiming
+- `ANT_03` Security Assistant 1
+
+**INT. VIP EVENT AREA — CONTINUOUS**
+
+Lin Feng looks around the room.
+
+His eyes move from Shen Yuxi to the other women.
+
+**LIN FENG**  
+You know me. I've worked here. You know what kind of person I am.
+
+Nobody answers immediately.
+
+**LIN FENG**  
+Look at the records. Check the delivery list. Check who handled the necklace. That footage doesn't prove anything.
+
+He Qiming steps between Lin Feng and the women.
+
+**HE QIMING**  
+The evidence is already clear enough. Please cooperate and stop making this difficult.
+
+Lin Feng looks at him.
+
+**LIN FENG**  
+You were the one responsible for the event inventory. Why are you so eager to blame me?
+
+For a brief moment, He Qiming's expression tightens.
+
+He quickly regains his composure.
+
+**HE QIMING**  
+Watch your words.
+
+Lin Feng reaches toward the table, trying to retrieve his personal bag.
+
+Jiang Ruoxi steps forward.
+
+**JIANG RUOXI**  
+You still have the nerve to argue?
+
+She pushes him back.
+
+Lin Feng loses his balance and steps backward.
+
+**LIN FENG**  
+Don't touch me!
+
+Jiang Ruoxi strikes him.
+
+Lin Feng raises an arm to protect himself.
+
+**JIANG RUOXI**  
+Shameless thief!
+
+Security Assistant 1 moves in.
+
+Lin Feng tries to pull away as the assistant grabs his arm.
+
+Zhou Yiran steps forward and restrains Lin Feng, helping security hold him down.
+
+**LIN FENG**  
+Let go! I haven't done anything!
+
+Shen Yuxi watches with a rigid expression. She does not personally strike him or order a beating to continue, but she does not intervene to defend him.
+
+Xu Mingyue looks alarmed at how quickly the situation has become physical. She takes a small step forward, then stops.
+
+Tang Xinyi lowers her eyes.
+
+Gu Qinglan remains silent, her attention fixed on the evidence pouch.
+
+Qin Wanqing watches He Qiming rather than Lin Feng. Her expression suggests growing doubt, but she says nothing.
+
+Lin Feng struggles against the men holding him.
+
+He looks toward the seven women one last time.
+
+No one steps forward to defend him.
+
+His expression changes.
+
+The confusion disappears. In its place is humiliation, disbelief, and the beginning of deep resentment.
+
+**LIN FENG**  
+I understand.
+
+He stops struggling.
+
+**LIN FENG**  
+I finally understand.
+
+He looks down.
+
+**CUT TO BLACK.**
+
+**END OF PART 3.**
+
+---
+
+## CONTINUITY HANDOFF
+
+### Character knowledge and emotional state
+
+| Character | End-of-part state |
+|---|---|
+| Lin Feng | Publicly accused, struck, restrained, humiliated; beginning to lose trust in the women |
+| Shen Yuxi | Believes the accusation sufficiently to authorize the security response; does not know He Qiming planted the necklace |
+| Gu Qinglan | Notices that the evidence does not establish theft; suspects something is wrong but remains silent |
+| Jiang Ruoxi | Publicly calls Lin Feng a thief and physically strikes him |
+| Xu Mingyue | Recognizes the response is excessive and dangerous but does not intervene |
+| Tang Xinyi | Confirms seeing Lin Feng near the corridor but explicitly says she did not see him steal |
+| Zhou Yiran | Physically restrains Lin Feng and helps security hold him |
+| Qin Wanqing | Notices suspicious evidence handling and remains silent |
+| He Qiming | Has successfully made the planted necklace appear to implicate Lin Feng |
+| Security Assistant 1 | Has retrieved the bag and helped restrain Lin Feng |
+
+### Object continuity
+
+| Object ID | End state |
+|---|---|
+| `OBJ_06` | Shen Yuxi's necklace, recovered from the planted pouch |
+| `OBJ_07` | Velvet pouch, containing the necklace |
+| `OBJ_08` | Lin Feng's black canvas bag, searched by security |
+| `OBJ_09` | Proposed company-issued security playback device, displaying footage of Lin Feng near the VIP corridor |
+
+### Open story threads
+
+1. The security footage does not show the theft itself.
+2. Gu Qinglan has noticed an evidence problem but has not spoken up.
+3. Tang Xinyi's statement has been presented without proving theft.
+4. He Qiming's planting operation remains undiscovered.
+5. Lin Feng does not know why he has been targeted.
+6. The women have not yet confronted the consequences of their choices.
+7. The ship sabotage remains a separate, unresolved threat.
+
+### Part 4 setup
+
+The next part should continue directly from Lin Feng being restrained. The ship's normal evening operation is about to become a maritime emergency.
+
+The next dramatic movement is the ship's technical failure, the storm, and the catastrophic wreck. Do not resolve the sabotage mystery or introduce the island's full mystery prematurely.
+
+---
+
+**Runtime check:** Part 1 (03:00) + Part 2 (03:00) + Part 3 (03:00) = 09:00. Remaining Episode 1 runtime: 05:00.
+
+**Status:** SCREENPLAY DRAFT v1.0. Awaiting user approval.

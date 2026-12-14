@@ -1,0 +1,320 @@
+Episode 1, Part 5: The Shipwreck
+Production Package v1.0 | 15 clips | 2 minutes 30 seconds
+
+The package preserves the approved screenplay. It does not reveal the saboteur, explain the full sabotage mechanism, or decide what happens to the other survivors.
+
+Production structure
+Scene	Timecode	Clips	Duration
+13. The Warning	11:30–12:10	4	40 sec
+14. The Storm Breaks	12:10–13:00	5	50 sec
+15. The Last Shore	13:00–14:00	6	60 sec
+Total	11:30–14:00	15	2:30
+
+1. Locked references and generation rules
+- VEH_01: Use the approved passenger ship reference. Preserve its white upper structure, deep navy lower hull, muted-gold accents, panoramic windows, bridge, lifeboats, and deck layout.
+- LOC_SHIP_01: Main Event Deck.
+- LOC_SHIP_03: Staff Service Corridor.
+- LOC_SHIP_07: Lifeboat and Emergency Evacuation Deck.
+- LOC_01: Shipwreck Shore.
+- CHAR_01–CHAR_08: Use the approved character reference images.
+- ANT_01: He Qiming.
+- ANT_03: Security Assistant 1.
+Temporary asset: CREW_TEMP_01, an unnamed adult male crew member. This is a proposed one-scene supporting asset, not a newly approved recurring character. If no crew reference image exists, use a generic, consistent adult Chinese male crew appearance and do not assign him an invented character tag.
+
+Storm continuity: Weather worsens progressively. Do not begin with the ship already destroyed. The sequence moves from warning, to rough sea, to severe deck instability, to impact, to Lin Feng's arrival on shore.
+2. Scene 13: The Warning
+11:30–12:10 | 4 clips | LOC_SHIP_03 Staff Service Corridor
+Clip 01 | 11:30–11:40
+Characters: Lin Feng, He Qiming, Security Assistant 1, CREW_TEMP_01.
+
+Purpose: Introduce the emergency and crew's urgency.
+
+
+
+
+
+
+
+
+listmag.com
+
+
+IMAGE PROMPT
+Photorealistic cinematic starting frame inside the approved modern luxury passenger vessel staff service corridor. Preserve the established metallic corridor design, practical overhead lights, closed service doors, and metal storage cabinet. Lin Feng, a 27-year-old Chinese man with neat short black hair, wears his approved pale gray-blue button-up shirt, dark charcoal trousers, and dark shoes. He stands with He Qiming, an adult Chinese male security manager in his established business attire, and Security Assistant 1. An unnamed adult Chinese male ship crew member in a practical professional ship uniform rushes toward them holding a portable radio. All characters have realistic adult proportions and natural expressions. Ship remains structurally intact. No smoke, fire, flooding, or visible damage. Cinematic 16:9.
+
+
+MOTION PROMPT
+10-second cinematic shot. Begin with Lin Feng, He Qiming, and Security Assistant 1 standing in the corridor. An adult male crew member rushes past them holding a portable radio and urgently says: "Move away from the service doors! We have an emergency warning from the bridge!" He Qiming turns sharply and asks: "What kind of emergency?" The crew member keeps moving without stopping. Camera makes a controlled lateral tracking movement following the crew member briefly, then returns to He Qiming. Natural English dialogue and lip synchronization. End with He Qiming looking toward the crew member.
+
+
+Audio: Footsteps, portable radio static, low ship-engine hum, distant warning tone.
+Clip 02 | 11:40–11:50
+Characters: Lin Feng, Security Assistant 1, CREW_TEMP_01.
+
+Purpose: Show the ship's first strong physical disturbance.
+
+IMAGE PROMPT
+Photorealistic cinematic medium-wide starting frame in the same approved passenger ship service corridor. Lin Feng in his established pale gray-blue shirt and charcoal trousers stands near the metal wall railing. Security Assistant 1 is a short distance behind him. The unnamed crew member holds a portable radio. A metal storage shelf and secured cabinet are visible. The ship interior is intact, with practical ceiling lights and realistic industrial passenger-vessel details. Preserve the exact corridor layout and character appearances. No visible structural damage.
+
+
+MOTION PROMPT
+10-second shot. A sudden deep vibration passes through the ship. Lin Feng reaches for the metal railing to steady himself. Security Assistant 1 braces one hand against the wall. A small loose metallic object falls from the nearby shelf and strikes the floor. The crew member speaks urgently into his radio: "Bridge, confirm the steering response. We're getting another warning!" Radio static interrupts the transmission. Camera remains mostly stable with a brief subtle vibration synchronized to the ship movement. End with the crew member looking at the radio.
+
+
+Audio: Deep hull vibration, falling metal object, radio static, distant engine noise.
+Clip 03 | 11:50–12:00
+Characters: Lin Feng, He Qiming, Security Assistant 1.
+
+Purpose: Announce the emergency to passengers and show He Qiming's confidence breaking.
+
+IMAGE PROMPT
+Photorealistic cinematic medium shot inside the approved metallic ship service corridor. Lin Feng, He Qiming, and Security Assistant 1 stand near a closed service door. A small public-address speaker is mounted high on the corridor wall. Overhead lights remain functional. He Qiming looks toward the speaker with growing concern. Lin Feng is alert and tense. Security Assistant 1 looks toward the corridor exit. The ship is still intact. Preserve approved character appearances and corridor geometry.
+
+
+MOTION PROMPT
+10-second shot. The public-address speaker crackles. An announcement voice says: "Attention all passengers and crew. Please remain calm and follow crew instructions. An emergency condition has been reported. Prepare for further instructions." He Qiming turns toward the corridor exit. His confident expression disappears and becomes visibly concerned. Lin Feng watches him, then looks toward the exit. Camera slowly pushes toward He Qiming's changing expression. Do not add extra dialogue.
+
+
+Audio: PA speaker crackle, slightly distorted announcement voice, low suspense drone.
+Clip 04 | 12:00–12:10
+Characters: Lin Feng, He Qiming, Security Assistant 1, CREW_TEMP_01.
+
+Purpose: Move the characters toward the evacuation area and transition to the main deck.
+
+IMAGE PROMPT
+Photorealistic cinematic wide shot inside the same approved passenger ship service corridor. The unnamed adult male crew member stands urgently facing Lin Feng, He Qiming, and Security Assistant 1. The crew member holds his radio and gestures toward the corridor exit. Lin Feng stands alert in his pale gray-blue shirt and charcoal trousers. He Qiming and the security assistant are ready to move. Preserve the established ship interior, overhead lighting, and metallic architecture. No flooding or visible damage.
+
+
+MOTION PROMPT
+10-second shot. The crew member urgently says: "You need to get to the evacuation area. Now!" He Qiming moves first toward the corridor exit. Security Assistant 1 follows. Lin Feng looks briefly toward the direction of the VIP event area, then runs after them. Camera tracks backward in front of the moving group, keeping the corridor geography consistent. End with the group moving toward the exit. Cut to the main event deck.
+
+
+Audio: Running footsteps, warning tone, low ship rumble, rising storm ambience.
+
+3. Scene 14: The Storm Breaks
+12:10–13:00 | 5 clips | LOC_SHIP_01 Main Event Deck
+Clip 05 | 12:10–12:20
+Characters: Seven women.
+
+Purpose: Establish the sudden change in weather.
+
+
+
+
+
+
+
+
+thewalkingcruiser.com
+
+
+IMAGE PROMPT
+Photorealistic cinematic wide starting frame on the approved modern luxury passenger ship main event deck. Preserve the approved glass safety railings, white upper ship structure, panoramic windows, deck arrangement, and muted-gold design accents. Seven adult Chinese women stand together on the deck: Shen Yuxi in her fitted black dress, Gu Qinglan in burgundy, Jiang Ruoxi in crimson red, Xu Mingyue in ivory and champagne, Tang Xinyi in ivory and champagne, Zhou Yiran in deep teal, and Qin Wanqing in dark plum. Their approved faces, hairstyles, body proportions, and outfits must remain unchanged. Beyond the railing, dark storm clouds cover the sea. Strong wind moves their hair and clothing naturally. The ship is still intact. Cinematic 16:9.
+
+
+MOTION PROMPT
+10-second wide cinematic shot. The seven women stand on the main event deck as the weather worsens. Dark clouds cover the ocean beyond the glass railing. Strong wind begins sweeping across the deck, moving hair and clothing. Tang Xinyi looks toward the ocean and asks: "Why is the sea suddenly like this?" The camera slowly moves laterally across the group, ending with Tang Xinyi looking out toward the rough sea. Keep all seven women visually distinct and preserve their approved faces and costumes.
+
+
+Audio: Strong wind, rough ocean waves, loose fabric movement, distant warning tone.
+Clip 06 | 12:20–12:30
+Characters: Seven women, CREW_TEMP_01.
+
+Purpose: Crew directs the women toward evacuation.
+
+IMAGE PROMPT
+Photorealistic cinematic medium-wide shot on the approved main event deck. The seven adult Chinese women remain together in their established outfits and approved appearances. An unnamed adult male ship crew member approaches urgently in a practical ship uniform, gesturing toward the evacuation route. Shen Yuxi faces him with a controlled but concerned expression. Storm clouds and rough sea remain visible behind the glass safety railing. Preserve ship architecture and all character reference details.
+
+
+MOTION PROMPT
+10-second shot. The crew member approaches and urgently says: "Ladies, please move inside the evacuation route. Stay together and follow the crew!" Shen Yuxi turns toward him and asks: "What's happening to the ship?" The crew member answers: "We have a serious navigation emergency. Please move!" The camera shifts from the crew member to Shen Yuxi, then frames the group preparing to move. Natural English dialogue and lip synchronization.
+
+
+Audio: Wind, distant waves, urgent crew voice, PA ambience.
+Clip 07 | 12:30–12:40
+Characters: Seven women.
+
+Purpose: The first major wave destabilizes the deck.
+
+IMAGE PROMPT
+Photorealistic cinematic action starting frame on the approved luxury passenger ship main event deck. The seven women are positioned close together near the glass safety railing but at a safe distance from it. Jiang Ruoxi is close enough to catch Xu Mingyue. Gu Qinglan is near a sturdy structural support. Shen Yuxi, Tang Xinyi, Zhou Yiran, and Qin Wanqing are visible. Dark storm clouds and a large approaching wave appear beyond the ship. Preserve all approved character faces, hairstyles, and clothing. The ship remains intact at the start of the shot.
+
+
+MOTION PROMPT
+10-second action shot. A powerful wave strikes the side of the vessel. The deck tilts briefly. Passengers and the seven women lose their balance. Jiang Ruoxi catches Xu Mingyue's arm before she falls. Gu Qinglan steadies herself against a nearby support. Jiang Ruoxi shouts: "Everyone, hold on!" Use realistic balance recovery and natural body movement. Camera adds a controlled brief shake synchronized with the wave impact. No one falls overboard.
+
+
+Audio: Heavy wave impact, deck structure groan, footsteps sliding, brief shouts.
+Clip 08 | 12:40–12:50
+Characters: Seven women, background crew and passengers.
+
+Purpose: Escalate the emergency and show the group attempting to stay together.
+
+IMAGE PROMPT
+Photorealistic cinematic medium-wide frame on the approved main event deck during a severe storm. The seven adult Chinese women remain identifiable in their approved formal outfits, now visibly affected by wind and rain. Zhou Yiran is positioned beside Tang Xinyi, Qin Wanqing near Shen Yuxi, Jiang Ruoxi near Xu Mingyue, and Gu Qinglan within the group. A ship crew member urgently directs passengers toward the evacuation route. Deck lights flicker slightly. Preserve the approved ship architecture and character designs.
+
+
+MOTION PROMPT
+10-second shot. Another warning tone sounds. Deck lights flicker. A crew member shouts: "Keep moving! Do not stop here!" Zhou Yiran takes Tang Xinyi's hand and helps her move with the group. Qin Wanqing stays close to Shen Yuxi. Jiang Ruoxi keeps Xu Mingyue steady. Gu Qinglan moves with them. Camera tracks sideways with the group. Maintain natural movement and avoid additional dialogue.
+
+
+Audio: Warning tone, wind, crew shouting, rain beginning to strike the deck.
+Clip 09 | 12:50–13:00
+Characters: Seven women, background passengers.
+
+Purpose: End the scene with a violent ship lurch.
+
+IMAGE PROMPT
+Photorealistic cinematic wide shot of the approved passenger ship main event deck during a severe storm. The seven women are grouped together on the wet deck. A massive dark wave is rising beyond the glass railing. The vessel is beginning to tilt. Deck lights and reflections create a tense cinematic atmosphere. All seven women retain their approved appearances and formal clothing. No ship breakup, fire, explosion, or visible hull breach yet.
+
+
+MOTION PROMPT
+10-second suspense action shot. A huge wave crashes against the side of the ship. The vessel suddenly lurches. The seven women lose their balance as the deck tilts sharply. A distant metallic impact echoes through the ship. Camera introduces a brief, stronger handheld shake synchronized with the impact. Keep the action physically believable. End as the women struggle to regain their footing. Cut briefly to black for the impact beat.
+
+
+Audio: Huge wave crash, deep metallic impact, structural groan, abrupt music drop.
+
+4. Scene 15: The Last Shore
+13:00–14:00 | 6 clips | LOC_SHIP_07 and LOC_01
+Clip 10 | 13:00–13:10
+Characters: Lin Feng, background crew and passengers.
+
+Purpose: Show Lin Feng reaching the evacuation deck.
+
+IMAGE PROMPT
+Photorealistic cinematic action starting frame on the approved modern passenger ship evacuation deck. Lin Feng, a 27-year-old Chinese man with his approved face, neat short black hair, pale gray-blue button-up shirt, dark charcoal trousers, and dark shoes, has just emerged from an access route. His clothes are beginning to get wet from heavy rain. The deck is crowded with passengers moving toward emergency stations. Ship crew members in practical uniforms direct the evacuation. Preserve the approved ship's deck architecture, lifeboat positions, safety railings, and structural design. Severe storm outside, but the vessel remains intact at this moment. Cinematic 16:9.
+
+
+MOTION PROMPT
+10-second tracking shot. Lin Feng emerges onto the evacuation deck. Heavy rain and wind sweep across the area. Passengers move toward emergency stations under crew direction. Lin Feng looks around urgently, searching for the seven women. Camera tracks alongside him through the moving crowd. He remains upright and does not yet fall. End as he spots the women farther along the deck.
+
+
+Audio: Heavy rain, wind, crowded footsteps, crew instructions, ship warning tone.
+Clip 11 | 13:10–13:20
+Characters: Lin Feng, seven women.
+
+Purpose: Show Lin Feng spotting the women before the collision.
+
+IMAGE PROMPT
+Photorealistic cinematic medium-wide composition on the approved passenger ship evacuation deck. Lin Feng stands in the foreground, wet pale gray-blue shirt and dark charcoal trousers, looking toward the seven women farther along the deck. Shen Yuxi is trying to keep the group together. Zhou Yiran helps Tang Xinyi move forward. Jiang Ruoxi supports Xu Mingyue. Gu Qinglan and Qin Wanqing remain with the group. All eight principal characters preserve their approved faces, hairstyles, proportions, and original outfits, now wet from rain. Crew and passengers move in the background. Severe storm, realistic ship deck.
+
+
+MOTION PROMPT
+10-second shot. Lin Feng spots the seven women farther along the evacuation deck. Shen Yuxi attempts to keep the group together. Zhou Yiran helps Tang Xinyi move forward. Jiang Ruoxi supports Xu Mingyue. Lin Feng takes a step toward them. Before he can reach them, another powerful impact shakes the ship. The camera briefly shifts with Lin Feng's movement, then reacts to the sudden impact. End as the deck begins to tilt.
+
+
+Audio: Rain, wind, ship vibration increasing, heavy impact at the end.
+Clip 12 | 13:20–13:30
+Characters: Lin Feng, seven women, background crew and passengers.
+
+Purpose: Show the ship striking an underwater obstacle.
+
+IMAGE PROMPT
+Photorealistic cinematic wide action frame on the approved passenger ship evacuation deck. The vessel has begun tilting sharply after striking an underwater obstacle. Lin Feng is visible near a railing. The seven women are farther along the deck. Passengers and crew struggle to maintain balance. A section of unsecured deck equipment is positioned nearby. Heavy rain, dark ocean, spray, and storm conditions. Preserve the approved ship architecture and character designs. Do not depict the ship breaking apart or exploding.
+
+
+MOTION PROMPT
+10-second high-intensity action shot. The vessel strikes something beneath the water. A violent metallic crash reverberates through the ship. The deck tilts sharply. People lose their footing. A section of loose equipment breaks free and slides across the wet surface. Crew members shout: "Hold on! Stay away from the edge!" Camera uses controlled handheld movement to communicate the impact and instability. No visible underwater object, no explosion, and no confirmed cause of collision. End with the deck still tilted.
+
+
+Audio: Deep metallic collision, ship hull groan, equipment scraping across deck, crew shouting, crashing waves.
+Clip 13 | 13:30–13:40
+Characters: Lin Feng, seven women partially visible through rain and spray.
+
+Purpose: Separate Lin Feng from the group visually and emotionally.
+
+IMAGE PROMPT
+Photorealistic cinematic close-medium action frame on the approved ship evacuation deck. Lin Feng, wearing his established pale gray-blue shirt and charcoal trousers, is thrown against a sturdy railing by the ship's sudden movement. His hands reach toward the railing. His clothes are soaked by rain and seawater. In the far background, the seven women are barely visible through heavy rain and ocean spray. Preserve Lin Feng's approved facial appearance and body proportions. Ship structure remains recognizable.
+
+
+MOTION PROMPT
+10-second dramatic action shot. A huge wave sweeps across the evacuation deck. Lin Feng loses his footing and is thrown against the railing. He grabs it with both hands. He looks toward the distant women, but heavy rain, spray, and moving passengers obscure his view. Lin Feng shouts: "Hey! Hold on!" His voice is nearly drowned out by the storm. Camera moves with his struggle but keeps his face and gripping hands visible. End with Lin Feng holding the railing as another wave approaches.
+
+
+Audio: Wave surge, water rushing across deck, railing strain, Lin Feng's shouted line, storm roar.
+Clip 14 | 13:40–13:50
+Character: Lin Feng.
+
+Purpose: Show Lin Feng being swept into the sea.
+
+IMAGE PROMPT
+Photorealistic cinematic action starting frame on the approved passenger ship evacuation deck during a violent storm. Lin Feng, a 27-year-old Chinese man with his approved face and neat short black hair, wears his soaked pale gray-blue shirt and dark charcoal trousers. He grips a sturdy metal railing with both hands. A large wave is sweeping across the deck. The ship is tilted. His expression shows fear and physical strain. Preserve realistic ship architecture and human anatomy. No visible fatal injury, no blood, no explosion.
+
+
+MOTION PROMPT
+10-second cinematic action sequence. A second powerful wave crashes across the deck. Water sweeps over Lin Feng. He struggles to maintain his grip on the railing, then loses it and disappears beneath the water. The camera follows the water movement briefly, then becomes submerged. Sound transitions from violent storm noise to muffled underwater rumbling. Do not show drowning injury, blood, or death. End underwater with a few bubbles rising into darkness.
+
+
+Audio: Violent wave impact, railing strain, rushing water, sudden muffled underwater sound, low-frequency rumble.
+Clip 15 | 13:50–14:00
+Character: Lin Feng.
+
+Location: LOC_01 Shipwreck Shore.
+
+Purpose: End Episode 1 with Lin Feng washed ashore.
+
+
+
+
+
+
+
+
+cotingasdraketours.com
+
+
+IMAGE PROMPT
+Photorealistic cinematic wide starting frame on the approved remote island Shipwreck Shore, LOC_01. Lin Feng, a 27-year-old Chinese man with the exact approved face, neat short black hair, lean build, pale gray-blue button-up shirt, dark charcoal trousers, and dark shoes, lies unconscious on wet sand near the waterline. His clothing is soaked, dirty, and slightly disheveled but not torn beyond recognition. He is breathing. A small wave reaches near his hand. Beyond him is a remote coastline with dense tropical coastal forest and unfamiliar vegetation. The storm is easing but the sky remains overcast. No other survivor is clearly visible. No shipwreck wreckage is visible unless later approved by the screenplay. Cinematic wide composition, realistic environment and human anatomy, 16:9.
+
+
+MOTION PROMPT
+10-second cinematic ending shot. Begin with Lin Feng lying unconscious on the wet sand near the waterline. A small wave slowly reaches his hand and retreats. His chest rises subtly, showing that he is breathing. The camera slowly pulls backward, revealing more of the remote shoreline and dense coastal forest beyond it. No other survivor appears clearly. No dialogue. Let the ocean ambience dominate. End on a wide view of Lin Feng alone on the unfamiliar shore. Cut to black.
+
+
+Audio: Gentle receding wave, distant wind, fading storm, low atmospheric ending tone. No dialogue.
+5. Music and sound design
+The soundtrack should move through four distinct stages:
+Timecode	Audio direction
+11:30–12:10	Low ship-engine rumble, warning tones, radio static, metallic vibration
+12:10–12:30	Strong wind, rough waves, tense low strings
+12:30–13:20	Heavy wave impacts, structural groans, restrained orchestral tension
+13:20–13:50	Powerful storm effects, metallic collision, rushing water, underwater muffling
+13:50–14:00	Quiet ocean ambience, gentle emotional ending
+
+Original background music prompt
+Create an original cinematic disaster-survival score for a dramatic shipwreck sequence.
+
+Begin with a deep atmospheric drone, subtle low strings, and restrained rhythmic pulses. Gradually build tension using layered orchestral strings, low brass, and carefully controlled cinematic percussion.
+
+As the storm intensifies, introduce stronger percussion and rising orchestral textures. During the ship collision, use a brief powerful musical impact followed by a sudden reduction in music so the sound of metal, water, and human movement dominates.
+
+During the underwater sequence, remove most high frequencies and create a muffled, disoriented atmosphere.
+
+For the final island shoreline shot, transition into sparse emotional piano and soft atmospheric strings. The music should communicate isolation and uncertainty, not victory or safety.
+
+No vocals, no recognizable existing melodies, no copyrighted soundtrack imitation.
+
+
+Important audio rule: Dialogue must remain understandable. Do not let music overpower crew announcements, character dialogue, or the ship's warning sounds.
+6. Editing and transition plan
+Edit point	Direction
+Clip 04 → 05	Cut from service corridor movement to stormy event deck
+Clip 05 → 06	Clean cut during crew approach
+Clip 06 → 07	Continue the same deck geography
+Clip 07 → 08	Cut after the first wave impact
+Clip 08 → 09	Increase tension, maintain group positions
+Clip 09 → 10	Brief black impact beat, then evacuation deck
+Clip 10 → 11	Match Lin Feng's movement toward the women
+Clip 11 → 12	Sudden cut with the collision
+Clip 12 → 13	Continue the same tilted deck and worsening storm
+Clip 13 → 14	Maintain Lin Feng's railing position
+Clip 14 → 15	Underwater darkness transitions to shoreline
+Clip 15 ending	Slow pullback, ocean ambience, cut to black
+
+Editing precautions
+- Do not use a random ship interior in the evacuation sequence. The approved vessel design is the reference.
+- Do not show the same wave or collision from impossible camera positions.
+- Avoid changing the weather suddenly between clips.
+- Keep the women identifiable despite rain, movement, and distance.
+- Use the underwater transition to hide the exact moment and location where Lin Feng reaches the island. Do not invent a visible rescue or transport event.
+- Do not insert a system activation screen or voice in the final shot.

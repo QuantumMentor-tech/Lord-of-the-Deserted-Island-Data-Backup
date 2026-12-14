@@ -1,0 +1,92 @@
+# LOC_16 | COASTAL SALTWORKS
+## Environment Reference and Consistency Sheet Prompt
+**Asset ID:** LOC_16  
+**Asset Name:** Coastal Saltworks  
+**Prompt Version:** 1.0  
+**Status:** Concept approved | Prompt awaiting approval
+
+Create a professional, photorealistic cinematic environment reference sheet for LOC_16, Coastal Saltworks, a primitive salt-production area on a remote tropical island.
+
+### 1. ENVIRONMENT DESIGN
+
+Show a practical coastal saltworks built by stranded survivors using simple natural materials and limited tools.
+
+The location must contain:
+
+- Several shallow, handmade seawater evaporation beds arranged across a broad rocky coastal working area.
+- Low natural-stone borders around the evaporation beds.
+- A seawater collection area connected to the nearby coast.
+- A simple working surface where survivors can collect and handle salt.
+- A small, basic storage area made from natural materials, protected from direct seawater and rain.
+- A rough footpath connecting the working area to the surrounding coastal terrain.
+- Natural rocks, sparse tropical vegetation, weathered surfaces, and visible signs of repeated human activity.
+
+The evaporation beds must look handmade, uneven, practical, and appropriate for survivors with limited resources. Avoid modern industrial equipment or professionally constructed commercial salt pans.
+
+### 2. SIX REQUIRED REFERENCE VIEWS
+
+Generate one organized reference sheet containing six clearly labeled views of the exact same location:
+
+**VIEW 1 — WIDE ESTABLISHING VIEW**  
+Show the complete saltworks from a wide cinematic angle, including the coastal setting, evaporation beds, rocky ground, and surrounding vegetation.
+
+**VIEW 2 — EVAPORATION BED AREA**  
+Show the shallow seawater evaporation beds, their low stone borders, surface materials, and arrangement.
+
+**VIEW 3 — SEAWATER COLLECTION POINT**  
+Show the natural coastal access point where seawater can be collected and carried toward the evaporation beds.
+
+**VIEW 4 — SALT HANDLING AREA**  
+Show the practical working surface where collected salt can be gathered, handled, and prepared for storage.
+
+**VIEW 5 — STORAGE AREA AND ACCESS PATH**  
+Show the simple protected storage area and the rough path connecting it to the main working area.
+
+**VIEW 6 — ELEVATED OVERVIEW**  
+Show the complete local layout from an elevated viewpoint, making the relationships between the coast, collection point, evaporation beds, working area, storage area, and access path easy to understand.
+
+### 3. LOCAL TOP-DOWN MAP
+
+Include a clear top-down map of LOC_16 showing:
+
+- Seawater collection point
+- Evaporation beds
+- Salt handling area
+- Storage area
+- Main working path
+- Rocky coastal boundary
+- Natural vegetation and terrain landmarks
+
+The map must represent only the local saltworks. Do not invent its exact position on the entire island or its distance from other approved locations.
+
+### 4. VISUAL CONSISTENCY GUIDE
+
+Include a compact consistency guide showing:
+
+- The overall rocky coastal environment.
+- The shape and arrangement of the evaporation beds.
+- The appearance of their stone borders.
+- The seawater collection point.
+- The salt handling and storage areas.
+- The main path and recognizable natural landmarks.
+
+All six views must depict the same physical location. Preserve the same layout, structures, materials, and environmental features across every view.
+
+### 5. VISUAL STYLE
+
+Photorealistic cinematic environment design, realistic tropical island geography, natural daylight, detailed weathered stone, believable seawater, handmade primitive construction, realistic surface textures, professional film-location reference photography.
+
+Use natural colors and realistic environmental lighting. Make the location visually clear and useful for future AI film production.
+
+### 6. STRICT CONTINUITY RULES
+
+- Do not add modern machinery, industrial salt-processing equipment, electricity, or modern buildings.
+- Do not add large factories, docks, boats, or permanent infrastructure.
+- Do not turn the location into a modern commercial salt farm.
+- Do not add characters unless needed for scale, and do not make any character part of the permanent reference design.
+- Do not change the evaporation-bed arrangement between views.
+- Do not invent connections to the island ruins, hidden cave, survival system, or island mystery.
+- Do not establish exact island-wide geography.
+- Keep the environment practical, primitive, and believable for a stranded survivor community.
+
+**FINAL OUTPUT:** One professional six-view environment consistency reference sheet, with a local top-down layout map and compact visual consistency guide for LOC_16 | Coastal Saltworks.

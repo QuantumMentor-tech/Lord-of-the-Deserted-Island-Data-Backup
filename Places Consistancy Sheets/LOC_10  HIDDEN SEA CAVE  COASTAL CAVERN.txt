@@ -1,0 +1,103 @@
+# LOC_10 | HIDDEN SEA CAVE / COASTAL CAVERN
+**Location Reference Prompt — Version 1.0**
+
+Create a professional cinematic location reference sheet and consistency sheet for **LOC_10 | Hidden Sea Cave / Coastal Cavern** in *Lord of the Deserted Island*.
+
+## 1. Core Location Concept
+
+A secluded natural sea cave hidden among rugged coastal rock formations on a remote tropical island.
+
+The cave has a large ocean-facing opening, a rocky entrance area, and a darker interior extending deeper into the rock.
+
+Ocean water enters part of the cave, creating shallow pools, wet stone surfaces, and reflections of natural daylight.
+
+The atmosphere should feel isolated, beautiful, dangerous, and mysterious.
+
+This is a natural geological formation. Do not imply that it was built or modified by people.
+
+## 2. Required Six Reference Views
+
+**VIEW 1 — Wide Coastal Establishing View**  
+Show the rugged coastline and the partially concealed entrance to the sea cave, surrounded by tropical vegetation and rock formations.
+
+**VIEW 2 — Main Cave Entrance**  
+A closer view of the large natural opening, showing its irregular rock edges, surrounding stones, and ocean-facing entrance.
+
+**VIEW 3 — Shallow Water Chamber**  
+Show the section where seawater enters the cave, with shallow pools, wet rocks, and natural reflections.
+
+**VIEW 4 — Inner Dark Cavern**  
+Show a deeper section of the cave with uneven stone walls, limited natural light, and an uncertain continuation into darkness.
+
+**VIEW 5 — Rocky Interior Details**  
+Show detailed natural rock formations, mineral textures, small pools, fallen stones, and wet surfaces.
+
+**VIEW 6 — Elevated Coastal Overview**  
+Show the cave entrance, nearby coastline, surrounding rock formations, and natural vegetation from an elevated viewpoint.
+
+## 3. Visual Design
+
+- Natural coastal rock formations.
+- Irregular cave walls and ceiling.
+- Large ocean-facing entrance.
+- Shallow seawater pools.
+- Wet reflective stone surfaces.
+- Darker interior beyond natural daylight.
+- Tropical vegetation near the entrance.
+- Natural ocean waves and coastal atmosphere.
+- Realistic cinematic environmental detail.
+
+Use believable geological shapes and natural materials. Avoid fantasy cave architecture.
+
+## 4. Top-Down Location Map
+
+Include a clearly labeled local map showing:
+- Main cave entrance.
+- Outer rocky approach.
+- Shallow water chamber.
+- Inner dark cavern.
+- Natural rock formations.
+- Nearby coastline and ocean.
+- Visible natural access route.
+
+The map should match the six reference views.
+
+Do not establish its exact distance or direction relative to other island locations.
+
+## 5. Compact Consistency Guide
+
+Include:
+- Main cave shape.
+- Entrance dimensions and recognizable rock edges.
+- Interior chamber layout.
+- Water coverage.
+- Important rock formations.
+- Lighting and environmental atmosphere.
+- Top-down location map.
+- Strict continuity rules.
+
+## 6. Strict Continuity Rules
+
+1. Preserve the same natural cave entrance and overall shape.
+2. Keep the shallow water chamber in the same location.
+3. Maintain the same inner cavern layout.
+4. Preserve recognizable rock formations and geological details.
+5. Keep the entrance connected to the same coastal environment.
+6. Maintain realistic water levels and wet surfaces.
+7. Do not add artificial lights, doors, machinery, buildings, or modern equipment.
+8. Do not add characters, creatures, vehicles, or story-event props.
+9. Do not introduce unexplained technology or reveal the island mystery.
+10. Keep all six views visually consistent.
+
+## 7. Image Quality and Presentation
+
+Create one professional, high-resolution cinematic reference sheet containing six clearly numbered views, a top-down location map, and a compact consistency guide.
+
+Use photorealistic coastal environments, natural lighting, detailed rock textures, realistic seawater, and consistent geological architecture.
+
+**Production purpose:** This location will support coastal exploration, suspense, survival challenges, and future discoveries.
+
+**Asset ID:** LOC_10  
+**Asset Name:** Hidden Sea Cave / Coastal Cavern  
+**Version:** 1.0  
+**Status:** Proposed reference prompt, awaiting approval

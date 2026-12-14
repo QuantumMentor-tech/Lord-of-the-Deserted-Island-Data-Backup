@@ -1,0 +1,62 @@
+# LOC_22 | Creek Mouth Meeting Point
+## Location Reference Image Prompt | Version 1.0
+
+Create a professional cinematic location reference sheet for a realistic tropical survival drama.
+
+**LOCATION ID:** LOC_22  
+**LOCATION NAME:** Creek Mouth Meeting Point  
+**STATUS:** Proposed design, awaiting approval  
+**VISUAL STYLE:** Photorealistic, natural tropical environment, cinematic realism.
+
+### 1. Main Environment
+
+A natural creek mouth in a remote tropical island environment. A small freshwater creek flows through dense tropical vegetation and opens into a wider, shallow natural water area.
+
+The meeting area has uneven muddy ground, exposed tree roots, scattered rocks, damp soil, natural vegetation, and a few open spaces where several people can stand and speak comfortably.
+
+The location should feel isolated, practical, and naturally formed. It must look like a real place that survivors could reach on foot.
+
+### 2. Required Six Views
+
+1. **Wide Establishing View:** Show the full creek mouth and its surrounding tropical environment.
+2. **Creek Entrance:** Show the narrow freshwater channel approaching the meeting area.
+3. **Main Meeting Ground:** Show the natural open ground beside the water where groups can gather.
+4. **Water's Edge:** Show shallow water, muddy banks, rocks, and exposed roots.
+5. **Vegetation and Access Path:** Show the natural footpath leading through tropical vegetation toward the meeting area.
+6. **Elevated Environmental Overview:** Show the creek mouth, surrounding vegetation, water channels, and nearby natural terrain from above.
+
+### 3. Local Top-Down Layout Map
+
+Include a clear local map showing:
+- Main creek channel
+- Creek mouth
+- Main meeting ground
+- Muddy water edge
+- Natural vegetation boundary
+- Rocky bank
+- Forest access path
+
+This map represents only the immediate location. Do not establish its exact position relative to other island locations.
+
+### 4. Visual Consistency Guide
+
+Include close-up reference images of:
+- Natural muddy creek bank
+- Shallow flowing freshwater
+- Exposed tree roots
+- Tropical vegetation
+- Scattered creekside rocks
+- Uneven damp meeting ground
+
+### 5. Strict Continuity Rules
+
+- Preserve the creek mouth's overall shape and water-channel layout.
+- Keep the meeting ground recognizable across camera angles.
+- Maintain the same natural bank, rocks, roots, and vegetation.
+- Keep the location distinct from LOC_03 | Freshwater Source and LOC_17 | Storm Runoff Stream.
+- Do not add buildings, bridges, docks, boats, fences, signs, or artificial structures.
+- Do not add people, animals, tools, or temporary meeting objects to the reference sheet.
+- Do not invent a connection to the island mystery.
+- Do not establish exact island-wide distances or directions.
+
+**OUTPUT:** One detailed location reference sheet containing six environmental views, one local top-down layout map, and one visual consistency guide.

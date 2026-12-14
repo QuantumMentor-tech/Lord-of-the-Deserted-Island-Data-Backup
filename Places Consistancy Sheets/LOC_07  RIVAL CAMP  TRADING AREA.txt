@@ -1,0 +1,107 @@
+# LOC_07 | RIVAL CAMP / TRADING AREA
+## Location Reference Image and Consistency Sheet
+
+**Project:** Lord of the Deserted Island  
+**Asset ID:** LOC_07  
+**Version:** 1.0  
+**Status:** PROPOSED PROMPT, AWAITING APPROVAL  
+**Related Locations:** LOC_02 | Initial Survival Camp; LOC_04 | Coastal Forest
+
+### 1. MAIN LOCATION DESIGN
+
+Create a professional cinematic location reference sheet for a more organized survivor settlement on a remote tropical island.
+
+This location is a separate camp occupied by a competing group of survivors. It contains a central open trading area and several primitive shelters.
+
+The camp should look more developed and organized than the initial survival camp, but it must remain a believable temporary island settlement built with limited resources.
+
+Include:
+
+- A recognizable central open trading and gathering area.
+- Several primitive shelters made from wooden branches, palm leaves, and available natural materials.
+- Simple wooden tables or raised platforms for displaying and exchanging resources.
+- Designated storage areas for collected supplies.
+- Organized piles or containers for food, firewood, and useful materials.
+- A simple communal fire area.
+- Natural boundaries formed by vegetation, branches, or basic handmade barriers.
+- A few narrow paths connecting shelters, storage areas, and the central trading space.
+- Dense tropical vegetation surrounding the settlement.
+- Uneven natural ground with exposed roots, soil, leaves, and scattered stones.
+
+The settlement must communicate organization, resource control, and social hierarchy through its layout rather than through modern buildings or advanced equipment.
+
+### 2. REFERENCE VIEWS
+
+Present six consistent views of the same physical settlement:
+
+**View 1: Wide Establishing View**
+
+Show the entire rival camp, central trading area, shelters, storage spaces, and surrounding tropical vegetation.
+
+**View 2: Central Trading Area**
+
+Show the main open space where survivors can exchange resources, negotiate, and gather.
+
+**View 3: Shelter Arrangement**
+
+Show the primitive shelters and their positions relative to the central trading area.
+
+**View 4: Resource Storage Area**
+
+Show simple handmade storage spaces and organized places for keeping collected supplies. Do not add specific valuable resources or quantities.
+
+**View 5: Communal Fire and Gathering Area**
+
+Show the campfire area and nearby open ground used for group meetings.
+
+**View 6: Main Camp Entrance**
+
+Show the natural approach path, handmade boundary features, and how visitors enter the settlement.
+
+All six views must depict the same physical camp, with consistent shelter positions, trading area, storage locations, paths, and recognizable landmarks.
+
+### 3. LOCATION CONSISTENCY SHEET
+
+Include a compact visual reference guide documenting:
+
+- Overall camp shape and approximate scale.
+- Central trading area position and appearance.
+- Shelter positions and construction materials.
+- Resource storage area.
+- Communal fire location.
+- Main entrance and approach path.
+- Handmade boundary features.
+- Recognizable trees and natural landmarks.
+
+Include a simple top-down layout showing the trading area, shelters, storage spaces, communal fire, paths, and main entrance.
+
+### 4. VISUAL STYLE
+
+- Photorealistic cinematic environment.
+- Detailed primitive construction materials.
+- Realistic tropical vegetation and natural ground textures.
+- Believable temporary settlement design.
+- Natural tropical daylight.
+- Professional survival-drama production design.
+- Natural cinematic color grading.
+- Visual compatibility with the approved island locations.
+
+### 5. STRICT CONSISTENCY RULES
+
+- All reference views must depict the same physical settlement.
+- Preserve the positions of shelters, trading area, storage spaces, and communal fire.
+- Keep the main entrance and internal paths consistent.
+- Maintain recognizable natural landmarks.
+- Make the camp visibly more organized than LOC_02 without making it a permanent village.
+- Do not add concrete buildings, electricity, paved roads, or modern infrastructure.
+- Do not invent a named leader, faction symbol, population, or political hierarchy.
+- Do not add characters, animals, vehicles, or specific story-event props.
+- Do not reveal the island's central mystery.
+- Do not introduce unexplained technology or artificial structures.
+- Do not add unnecessary text, logos, or decorative elements.
+
+### FINAL OUTPUT
+
+Create one professional location reference sheet containing the main establishing view, five supporting environmental views, a top-down location layout, and a compact visual consistency guide.
+
+The result must be suitable for recurring use in future scenes of Lord of the Deserted Island.

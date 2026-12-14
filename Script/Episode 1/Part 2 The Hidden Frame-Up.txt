@@ -1,0 +1,279 @@
+Lord of the Deserted Island
+Episode 1, Part 2: The Hidden Frame-Up
+Ship design approved
+ Screenplay stage
+
+
+Excellent! The master ship design is now APPROVED and becomes the visual source of truth for VEH_01. Its exterior, deck layout, and approved environment designs must remain consistent in future ship scenes.
+
+Now we can return to the screenplay. As agreed, this is screenplay only. No image prompts, motion prompts, or video clip breakdowns yet. Those come after you approve Part 2.
+Part 2 story direction
+This part continues directly after Part 1:
+- Lin Feng has left the service corridor.
+- He Qiming has taken possession of the inventory clipboard.
+- He Qiming realizes Lin Feng has noticed an irregularity in the inventory records.
+- He decides to protect himself by making Lin Feng appear untrustworthy.
+- The necklace accusation is prepared, but the actual public confrontation and beating will be developed in the following part.
+- The seven women's individual reactions must remain distinct and consistent with their approved responsibility map.
+The necklace is OBJ_06, Shen Yuxi's valuable family necklace. Its exact planting and discovery sequence will be handled carefully so the evidence feels plausible rather than magically appearing.
+Episode 1, Part 2 screenplay
+Ship reference approved
+ Full screenplay draft
+
+
+Part title: The Hidden Frame-Up
+Target duration: 3 minutes
+Target episode position: 06:00 total elapsed
+Language: English
+Setting: Modern passenger vessel, evening
+
+Story function: Turn the inventory discrepancy into a deliberate frame-up. Establish the necklace's disappearance, He Qiming's manipulation, and the trap prepared for Lin Feng.
+
+Important continuity decision: Lin Feng's personal work bag is introduced in this part. It is a modest black canvas shoulder bag, not previously established as a locked asset. Its appearance and use are defined below.
+
+SCENE 4: THE MAN WHO NOTICED TOO MUCH
+Scene duration: 00:55
+Location: LOC_SHIP_03, Staff Service Corridor
+Time: Evening, shortly after Part 1
+Characters: He Qiming, Lin Feng, Security Assistant 1
+
+The staff corridor is quiet.
+
+He Qiming stands beside the document table. He opens the inventory clipboard again and examines the two entries Lin Feng marked.
+
+His expression remains controlled, but his eyes are fixed on the repeated seal number.
+
+He takes out his phone and calls someone.
+
+HE QIMING:
+I have a problem.
+
+He listens.
+
+HE QIMING:
+An employee noticed the inventory discrepancy. Lin Feng. Administration department.
+
+He glances toward the corridor entrance.
+
+HE QIMING:
+No, he hasn't reported it yet. But I don't intend to wait until he does.
+
+He ends the call.
+
+A few seconds later, a male security assistant enters.
+
+SECURITY ASSISTANT 1:
+Manager He. You called?
+
+He Qiming closes the clipboard.
+
+HE QIMING:
+I need the security footage from the VIP corridor and the staff entrance.
+
+SECURITY ASSISTANT 1:
+For what time?
+
+HE QIMING:
+Between seven and eight tonight. Prepare a copy.
+
+SECURITY ASSISTANT 1:
+Is something wrong?
+
+He Qiming looks at him.
+
+HE QIMING:
+I'm checking an internal matter. You don't need to know anything else.
+
+The assistant nods.
+
+He Qiming places the clipboard inside a document folder.
+
+HE QIMING:
+And find out where Lin Feng keeps his personal belongings.
+
+SECURITY ASSISTANT 1:
+Understood.
+
+The assistant leaves.
+
+He Qiming looks down the empty corridor.
+
+HE QIMING:
+You should have kept your eyes on your own work.
+
+Cut.
+
+SCENE 5: THE MISSING NECKLACE
+Scene duration: 01:00
+Location: LOC_SHIP_02, VIP Event Area
+Time: Evening
+Characters: Shen Yuxi, Gu Qinglan, Jiang Ruoxi, Xu Mingyue, Tang Xinyi, Zhou Yiran, Qin Wanqing, Event Assistant 1
+
+The seven women remain in the VIP area.
+
+Shen Yuxi stands beside a small table. She reaches toward her neck, pauses, and checks the clasp of her necklace.
+
+Her expression changes.
+
+She checks the table, then her handbag.
+
+SHEN YUXI:
+Wait. Where is my necklace?
+
+The conversation around her stops.
+
+GU QINGLAN:
+The one you were wearing earlier?
+
+SHEN YUXI:
+Yes. My family necklace.
+
+Shen searches her handbag again.
+
+XU MINGYUE:
+Maybe the clasp came loose?
+
+SHEN YUXI:
+I would have noticed.
+
+Jiang Ruoxi looks around the seating area.
+
+JIANG RUXI:
+Did you leave it in the dressing room?
+
+SHEN YUXI:
+I checked before coming here. It was with me.
+
+Tang Xinyi looks concerned.
+
+TANG XINYI:
+Should we ask the event staff to check?
+
+Shen turns toward an event assistant standing nearby.
+
+SHEN YUXI:
+Please ask the staff to check this area. I need that necklace found.
+
+EVENT ASSISTANT 1:
+Of course, Miss Shen.
+
+Gu Qinglan watches Shen carefully.
+
+GU QINGLAN:
+Let's not make assumptions yet. It may have fallen somewhere nearby.
+
+Qin Wanqing looks toward the entrance.
+
+QIN WANQING:
+There have been staff members moving through this area all evening.
+
+Zhou Yiran folds her arms.
+
+ZHOU YIRAN:
+Then we should find out who entered and when.
+
+Shen takes out her smartphone.
+
+SHEN YUXI:
+Call the security manager. I want the access records checked.
+
+Cut.
+
+SCENE 6: THE TRAP
+Scene duration: 01:05
+Location: LOC_SHIP_03, Staff Service Corridor and staff storage area
+Time: Evening
+Characters: He Qiming, Lin Feng, Security Assistant 1
+
+Lin Feng returns to the staff service area after completing another routine task.
+
+He wears his approved pale gray-blue shirt and charcoal trousers. His modest black canvas work bag rests beneath the staff table, where he left it earlier.
+
+He approaches the table and checks the remaining event paperwork.
+
+He Qiming enters with the security assistant.
+
+HE QIMING:
+Lin Feng.
+
+Lin Feng turns.
+
+LIN FENG:
+Manager He?
+
+HE QIMING:
+I need you to help with something. Shen Yuxi's necklace has gone missing.
+
+Lin Feng looks surprised.
+
+LIN FENG:
+The necklace?
+
+HE QIMING:
+You were working near the VIP area earlier, weren't you?
+
+LIN FENG:
+I delivered the supplies. I didn't touch anyone's belongings.
+
+He Qiming watches him carefully.
+
+HE QIMING:
+I didn't accuse you of anything. I'm asking routine questions.
+
+LIN FENG:
+Then you can check the inventory and delivery records. Everything I handled was recorded.
+
+He Qiming gives a small, professional smile.
+
+HE QIMING:
+Of course. We will check everything.
+
+The security assistant glances toward Lin Feng's work bag.
+
+He Qiming notices.
+
+HE QIMING:
+For now, stay nearby. We may need to speak with everyone who entered the VIP area.
+
+LIN FENG:
+All right. I still have some paperwork to finish.
+
+Lin Feng turns toward the table.
+
+He Qiming waits until Lin Feng's attention is on the documents.
+
+He quietly steps closer to the work bag.
+
+The security assistant stands near the corridor entrance, watching for anyone approaching.
+
+He Qiming opens the bag just enough to place a small velvet jewelry pouch inside.
+
+He closes it carefully.
+
+The action is brief.
+
+Lin Feng remains unaware.
+
+He Qiming steps away and adjusts his jacket.
+
+HE QIMING:
+Security will handle the search. Don't leave the area.
+
+LIN FENG:
+Understood.
+
+He Qiming and the assistant walk away.
+
+Lin Feng continues checking the paperwork.
+
+The black canvas bag remains beneath the table.
+
+The camera holds on it for a moment.
+
+CUT TO BLACK.
+
+Part 2 ending
+Cliffhanger
+The necklace has been planted, but Lin Feng does not know it.
+
+The next part will move into the accusation and confrontation. The discovery must be handled in a way that makes the false evidence convincing to the people present while leaving the audience able to recognize the manipulation.

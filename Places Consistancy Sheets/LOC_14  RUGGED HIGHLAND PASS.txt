@@ -1,0 +1,106 @@
+# LOC_14 | RUGGED HIGHLAND PASS
+## Reference Image Prompt | Version 1.0
+
+Create a professional cinematic environment consistency sheet for **LOC_14 | Rugged Highland Pass**, a remote natural passage through the rugged tropical highlands of an isolated island.
+
+The environment must look realistic, geographically coherent, and suitable for a serious cinematic survival drama.
+
+### 1. Environment Identity
+
+Depict a narrow natural passage running between two steep, rugged highland slopes.
+
+The terrain features:
+- Uneven rocky ground with exposed stone.
+- Two steep slopes covered with tropical vegetation.
+- Large scattered boulders and weathered rock formations.
+- Dense tropical forest along the lower slopes.
+- Small patches of exposed earth and natural vegetation.
+- A naturally elevated rocky overlook.
+- Visible signs of ordinary wildlife activity, such as tracks and disturbed vegetation, without depicting or identifying specific animal species.
+
+The passage should feel isolated, difficult to cross, and potentially dangerous without looking artificially constructed.
+
+### 2. Six Required Reference Views
+
+**VIEW 1: Wide Establishing View**
+- Show the complete highland pass from a cinematic wide viewpoint.
+- Establish both steep slopes and the natural passage between them.
+- Show the surrounding tropical landscape.
+
+**VIEW 2: Narrow Passage**
+- Show the main route through the rocky highlands.
+- Establish the passage width, ground surface, and slope boundaries.
+- Make the route visually recognizable.
+
+**VIEW 3: Rocky Ground and Boulders**
+- Show the uneven terrain, exposed stones, and scattered large boulders.
+- Include realistic erosion, cracks, and natural rock textures.
+- Establish recognizable ground landmarks.
+
+**VIEW 4: Vegetated Lower Slopes**
+- Show dense tropical vegetation growing along the lower slopes.
+- Include exposed roots, shrubs, ferns, and natural ground cover.
+- Preserve realistic transitions between vegetation and bare rock.
+
+**VIEW 5: Natural Elevated Overlook**
+- Show a naturally elevated rocky viewpoint beside the passage.
+- Establish its shape, surrounding terrain, and visible landscape.
+- Do not include constructed platforms or artificial equipment.
+
+**VIEW 6: High-Angle Geographic Overview**
+- Show the entire local highland passage from an elevated aerial angle.
+- Clearly communicate the route, both slopes, major boulders, vegetation zones, and overlook.
+
+### 3. Local Top-Down Map
+
+Include a clear top-down local map showing:
+- The main natural passage.
+- Both steep rocky slopes.
+- Major boulders and rock formations.
+- Vegetated lower-slope areas.
+- The elevated rocky overlook.
+- Recognizable terrain landmarks.
+
+The map must describe only LOC_14. Do not assign exact distances, compass directions, or connections to other island locations.
+
+### 4. Cinematic Visual Style
+
+- Photorealistic cinematic environment design.
+- Realistic tropical highland geography.
+- Detailed weathered rock and exposed soil.
+- Dense, natural tropical vegetation.
+- Realistic terrain erosion and surface irregularities.
+- Natural daylight with consistent lighting across all views.
+- Subtle atmospheric depth.
+- Professional film-production reference-sheet presentation.
+- High detail and clear geographic readability.
+
+### 5. Strict Continuity Requirements
+
+All six views must depict the same physical location.
+
+Preserve:
+- The same passage shape and width.
+- The same two major slopes.
+- The same recognizable boulders and rock formations.
+- The same vegetation landmarks.
+- The same elevated overlook.
+- The same local terrain layout.
+
+Do not redesign the geography between views.
+
+### 6. Exclusions
+
+Do not include:
+- People or characters.
+- Buildings, roads, bridges, or artificial structures.
+- Signs, markers, or modern equipment.
+- Vehicles or boats.
+- Established animal species or dangerous creatures.
+- Mystery symbols or ancient ruins.
+- Artificial lights or constructed pathways.
+- Any story event or unexplained object.
+
+Do not connect this location to the island mystery or system.
+
+**FINAL REQUIREMENT:** Produce one professional environment consistency sheet containing all six reference views, a local top-down map, and a compact visual continuity guide. This sheet will become the permanent visual reference for LOC_14 after creator review and approval.

@@ -1,0 +1,96 @@
+# LOC_08 | RESTRICTED RUINS / UNEXPLAINED INFRASTRUCTURE
+**Location Reference Prompt — Version 1.0**
+
+Create a professional cinematic location reference sheet and consistency sheet for **LOC_08 | Restricted Ruins / Unexplained Infrastructure** in *Lord of the Deserted Island*.
+
+## 1. Core Location Concept
+
+A secluded, heavily overgrown area deep within a remote tropical island. Hidden beneath dense vegetation are unusual structural remains that appear deliberately constructed, but their origin, purpose, age, and creators are completely unknown.
+
+The location should feel ancient, isolated, unsettling, and mysterious. Its visual design must raise questions without answering them.
+
+The ruins must not reveal the island's central mystery or establish any explanation for the unexplained structures.
+
+## 2. Required Six Reference Views
+
+**VIEW 1 — Wide Establishing View**  
+A cinematic wide shot showing the secluded ruin site surrounded by dense tropical forest. The structure is partially concealed by vegetation.
+
+**VIEW 2 — Main Structural Remains**  
+A closer view of the primary unusual structure, showing weathered surfaces, geometric construction, and signs of long-term exposure.
+
+**VIEW 3 — Restricted Entrance**  
+A mysterious entrance or passage partially blocked by natural debris, overgrowth, or fallen structural material. Its destination must remain unknown.
+
+**VIEW 4 — Interior or Covered Section**  
+A shadowy, partially enclosed section revealing unusual architectural details. Keep the interior dark and visually incomplete.
+
+**VIEW 5 — Ground-Level Details**  
+Close environmental views of weathered surfaces, unusual markings or patterns, broken fragments, roots, stones, and other physical clues. Do not include readable writing or identifiable symbols.
+
+**VIEW 6 — Elevated Overview**  
+An elevated view showing the overall arrangement of the ruin site within the surrounding forest. Preserve the same structural layout shown in the other views.
+
+## 3. Visual Design
+
+- Dense tropical vegetation surrounding the site.
+- Weathered structural surfaces and partially collapsed sections.
+- Unusual but visually coherent geometric construction.
+- Natural roots, moss, fallen leaves, stones, and debris.
+- A secluded atmosphere with limited natural light.
+- Deep shadows and subtle daylight entering through vegetation.
+- Realistic cinematic environmental detail.
+- Photorealistic materials, believable scale, and consistent architecture.
+
+The construction may appear unfamiliar, but do not identify it as belonging to any particular civilization, organization, technology, or historical period.
+
+## 4. Top-Down Location Map
+
+Include a clearly labeled top-down layout showing:
+- Main structural remains.
+- Restricted entrance.
+- Interior or covered section.
+- Surrounding vegetation.
+- Visible access trail.
+- Natural obstacles and blocked areas.
+
+Keep the layout consistent with all six reference views.
+
+This map represents only the local ruin site. It does not establish its exact position or distance within the island.
+
+## 5. Compact Consistency Guide
+
+Include:
+- Key visual elements.
+- Structural materials and surface condition.
+- Vegetation and terrain.
+- Main architectural landmarks.
+- Lighting and atmosphere.
+- Top-down location layout.
+- Strict continuity rules.
+
+## 6. Strict Continuity Rules
+
+1. Preserve the same overall structure and architectural layout in every view.
+2. Keep the restricted entrance in the same position.
+3. Maintain the same visible structural damage and weathering.
+4. Preserve the surrounding vegetation and recognizable landmarks.
+5. Do not add modern buildings, roads, electrical equipment, or ordinary human settlements.
+6. Do not add characters, creatures, vehicles, or story-event props.
+7. Do not reveal the origin, creators, purpose, or history of the ruins.
+8. Do not introduce functioning advanced technology, holograms, active machinery, or supernatural effects.
+9. Do not include readable writing, identifiable logos, or explanatory inscriptions.
+10. Keep the location visually consistent across all six views.
+
+## 7. Image Quality and Presentation
+
+Create one professional, high-resolution cinematic reference sheet with six clearly numbered views and a compact consistency guide.
+
+Use realistic tropical environments, cinematic lighting, detailed materials, and clear architectural continuity.
+
+**Production purpose:** This location will serve as an important mystery-related environment in the island storyline. Its visual clues should support suspense and future discoveries without prematurely resolving the mystery.
+
+**Asset ID:** LOC_08  
+**Asset Name:** Restricted Ruins / Unexplained Infrastructure  
+**Version:** 1.0  
+**Status:** Proposed reference prompt, awaiting approval

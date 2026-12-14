@@ -1,0 +1,297 @@
+# GU QINGLAN | COMPLETE CHARACTER CONSISTENCY REFERENCE SHEET
+
+## PRODUCTION IDENTIFICATION
+
+**Character ID:** CHAR_03  
+**Character Name:** Gu Qinglan  
+**Age:** 27  
+**Family:** Gu Family  
+**Company:** Gu Meridian Capital  
+**Role:** One of the seven adult Chinese female leads in Lord of the Deserted Island  
+**Voice ID:** VOICE_03 (provisional registry assignment; voice design not yet finalized)  
+**Asset Type:** Multi-view character turnaround, portrait references, facial expression studies, costume details, and color palette  
+**Asset Status:** PROPOSED PROMPT, AWAITING CREATOR APPROVAL  
+**Intended Use:** Character identity and costume consistency reference for AI-generated film and video production, including Google Flow.
+
+## 1. CORE CHARACTER IDENTITY
+
+Create a premium, photorealistic character reference board featuring Gu Qinglan, a 27-year-old adult Chinese woman from the powerful Gu Family, associated with Gu Meridian Capital.
+
+Her established personality is analytical, calculating, and strategic. For this approved visual direction, emphasize a ruthlessly calculating temperament: she studies people carefully, notices weaknesses, anticipates consequences, and prefers to remain in control. She should appear capable of making difficult decisions without revealing her full intentions.
+
+Her intimidating quality comes from intelligence, composure, precision, and a controlled gaze, not from exaggerated villainous expressions. She is an elegant, exceptionally attractive adult woman whose confidence feels deliberate rather than theatrical.
+
+She should look sophisticated and socially influential, with a polished appearance appropriate to a wealthy modern Chinese heiress. Her visual identity must remain clearly distinct from Shen Yuxi's approved design.
+
+**Important distinction from CHAR_02 Shen Yuxi:** Shen Yuxi has a sleek black low bun and a fitted black dress. Gu Qinglan has long, loose black hair and a fitted burgundy dress. Preserve this contrast in every reference and future production asset.
+
+## 2. FACIAL DESIGN
+
+Give Gu Qinglan a refined, slightly angular oval face with elegant cheekbones, a naturally defined jawline, and balanced adult facial proportions.
+
+Her eyes are deep, dark brown, observant, and expressive without being exaggerated. Her gaze should suggest that she is assessing a situation and quietly calculating possible outcomes. Her eyebrows are naturally defined and controlled in shape. Her nose is proportionate and realistic, and her lips have a naturally elegant shape.
+
+Her skin should show realistic texture, subtle natural variation, and believable highlights. Retain natural facial asymmetry rather than creating a perfectly symmetrical artificial face.
+
+Her beauty should feel refined, memorable, and photorealistic, not doll-like or heavily retouched.
+
+**Defining facial impression:** intelligent, watchful, composed, difficult to read, quietly intimidating.
+
+Keep her face, eye shape, nose, jawline, skin tone, age, and recognizable proportions consistent across every panel.
+
+Do not copy Shen Yuxi's face or create a generic duplicate of another female character.
+
+## 3. HAIRSTYLE
+
+Gu Qinglan has long, loose, naturally black hair.
+
+Her hair is glossy but realistic, with a polished side part and carefully arranged strands that frame her face without obscuring her eyes. The length extends below her shoulders, creating a graceful, recognizable silhouette.
+
+The hair should have natural volume and believable strand detail. It may rest naturally behind the shoulders or fall forward in a controlled manner according to the camera angle, but its length, color, parting, and overall style must remain consistent.
+
+For the turnaround, ensure that the back view clearly shows the full length and natural fall of her loose hair.
+
+No low bun, short haircut, ponytail, braided updo, dyed highlights, dramatic curls, or random hairstyle changes.
+
+## 4. BODY TYPE AND POSTURE
+
+Gu Qinglan is an adult Chinese woman with a graceful, slender build and natural human proportions.
+
+Her posture is upright and self-possessed. Her shoulders remain relaxed but controlled. Her chin position, eye contact, and economical gestures suggest that she rarely acts without considering the consequences.
+
+Her standing pose should convey confidence and calculated restraint. Avoid exaggerated hip positioning, unnatural spine curvature, distorted anatomy, or implausible proportions.
+
+Maintain the same apparent height, body type, shoulder width, limb proportions, and silhouette in all full-body views.
+
+## 5. APPROVED STARTING WARDROBE DIRECTION
+
+Gu Qinglan wears a fitted, elegant burgundy dress with sophisticated tailoring and a tasteful neckline. The design should be feminine, attractive, luxurious, and subtly sensual while remaining believable for a wealthy modern Chinese heiress.
+
+The dress should have a distinctive, clean silhouette and realistic construction. The fabric should display believable folds, stitching, seams, highlights, and tension where it follows the body.
+
+Use a rich, deep burgundy as the dominant color. The dress must remain recognizably burgundy rather than shifting toward bright red, purple, pink, or black between views.
+
+**Wardrobe direction:**
+- Fitted burgundy dress with a tasteful neckline.
+- Elegant tailoring and a refined, feminine silhouette.
+- Realistic fabric texture and garment construction.
+- Elegant dark heels.
+- Minimal gold accessories, such as small gold earrings and a delicate bracelet.
+- Restrained makeup that enhances her natural facial features.
+
+The dress should communicate expensive taste and calculated sophistication. It must not resemble a corporate uniform, a standard business suit, a fantasy costume, or a theatrical villain outfit.
+
+**Do not add:** A blazer-and-trouser suit, necktie, visible luxury logos, excessive jewelry, large handbag, phone, weapons, or unrelated props.
+
+The precise dress neckline and construction should be designed coherently and repeated consistently across the entire sheet. Avoid introducing a different dress design in the detail panels.
+
+This is her approved starting wardrobe direction for reference development, not a rule that she must wear the same outfit in every story scene. Shipboard celebration clothing, other mainland outfits, and practical island survival clothing will be developed separately when the screenplay requires them.
+
+## 6. COLOR PALETTE
+
+Use a controlled palette that distinguishes Gu Qinglan from the other female leads.
+
+**Primary color:** Deep burgundy.
+
+**Secondary colors:** Black and dark charcoal.
+
+**Accent color:** Muted, elegant gold.
+
+**Natural color:** Realistic skin tones.
+
+The burgundy should dominate the dress. Black and charcoal should appear in the footwear or restrained supporting details. Gold should remain a subtle accent rather than becoming an elaborate jewelry theme.
+
+Display clear color swatches on the final board. Keep the colors consistent across all costume views.
+
+## 7. REQUIRED FIVE-VIEW FULL-BODY TURNAROUND
+
+Create five clearly separated, full-body views of the exact same Gu Qinglan. Use the same neutral studio lighting, camera height, approximate subject scale, and background for every turnaround view.
+
+### VIEW 1: FULL-BODY FRONT
+
+Gu Qinglan stands upright and faces directly toward the camera.
+
+Her posture is composed and confident, with a controlled neutral expression. Her arms rest naturally at her sides, with anatomically correct hands and relaxed fingers.
+
+Show her complete hairstyle, face, dress, legs, and footwear. Do not crop the top of her head or the heels.
+
+The burgundy dress must be clearly visible and accurately colored.
+
+### VIEW 2: FULL-BODY THREE-QUARTER FRONT
+
+Turn her body approximately 45 degrees toward the camera.
+
+Show the depth of her facial features, natural hair volume, shoulder proportions, dress silhouette, waist construction, and realistic body proportions.
+
+Keep her expression quietly observant and self-assured. Her face and hairstyle must match the front view.
+
+### VIEW 3: FULL-BODY LEFT PROFILE
+
+Show a true 90-degree left-facing profile.
+
+Her nose, lips, chin, forehead, ear, hairline, and the side silhouette of her long, loose hair must be clearly visible.
+
+Show how the hair falls past her shoulders and how the dress follows her natural profile.
+
+This must be a genuine side view, not a three-quarter view mislabeled as a profile.
+
+### VIEW 4: FULL-BODY RIGHT PROFILE
+
+Show a true 90-degree right-facing profile, oriented in the opposite direction from the left-profile panel.
+
+Preserve the exact same face, hair length, hair part, body proportions, dress design, accessories, and footwear.
+
+Do not simply duplicate the left-profile panel. The face must visibly point in the opposite direction.
+
+### VIEW 5: FULL-BODY BACK
+
+Show Gu Qinglan facing away from the camera.
+
+Clearly establish the back of her long, loose black hair, its length and natural fall, the back of the burgundy dress, seams and garment construction, shoulder proportions, and heels.
+
+The hairstyle must not unexpectedly become tied up or shortened in this view.
+
+Keep all five figures fully visible, including their footwear, with consistent framing and realistic anatomy.
+
+## 8. REQUIRED PORTRAIT REFERENCES
+
+Include two close-up portrait panels.
+
+### VIEW 6: FRONT HEAD-AND-SHOULDERS PORTRAIT
+
+A straight-on portrait with a neutral, controlled expression.
+
+Clearly show her facial proportions, dark brown eyes, eyebrows, nose, lips, jawline, natural skin texture, makeup, and long black hair framing her face.
+
+Her gaze should be direct and observant, with a subtle impression of intelligence and calculation.
+
+### VIEW 7: THREE-QUARTER HEAD-AND-SHOULDERS PORTRAIT
+
+A matching close-up with her head and face turned approximately 45 degrees.
+
+Show facial depth, cheek contours, nose shape, jawline, hair texture, and the way her long hair falls around her shoulders.
+
+The face must clearly belong to the same woman shown in the front portrait and the full-body turnaround.
+
+## 9. FACIAL EXPRESSION REFERENCE PANEL
+
+Include a clean, organized expression panel showing the same Gu Qinglan in these eight expressions:
+
+1. **Neutral composure:** Calm, controlled, and watchful.
+2. **Subtle calculating smile:** A restrained smile suggesting she has recognized an advantage.
+3. **Quiet superiority:** Confidence without exaggerated arrogance.
+4. **Suspicion:** Carefully assessing another person's intentions.
+5. **Irritation:** Controlled displeasure when a plan is challenged.
+6. **Cold anger:** A firm, intimidating expression without theatrical rage.
+7. **Genuine surprise:** Her composure briefly disrupted by unexpected information.
+8. **Hurt and vulnerability:** A restrained emotional response that reveals the person behind her carefully managed exterior.
+
+Every expression must preserve the same face, age, hairstyle, skin tone, and makeup.
+
+Avoid cartoonish emotions, grotesque expressions, or exaggerated facial distortion. Even in anger or surprise, she should remain recognizable and photorealistic.
+
+Her expression range should support a character who usually manages her reactions but can be unsettled by consequences she did not anticipate.
+
+## 10. COSTUME AND MATERIAL DETAIL PANEL
+
+Include a dedicated section of clear close-up costume and accessory references.
+
+Show:
+
+- The burgundy dress neckline and upper construction.
+- The fabric texture and the richness of the burgundy color.
+- Tailoring, stitching, seams, and realistic garment folds.
+- Waist construction and the dress's fitted silhouette.
+- The back of the dress and its closure or seam details.
+- The dress hem and lower-skirt construction.
+- Elegant dark heels, including shape and material.
+- Minimal gold earrings and a delicate bracelet.
+- Small color and material samples for burgundy, black, charcoal, and muted gold.
+
+Every detail must match the dress and accessories in the full-body turnaround.
+
+Do not invent a different neckline, sleeve design, back opening, slit, belt, jewelry set, or footwear design in the detail panel.
+
+If a feature is not visible or established in the main outfit, do not introduce it merely to fill space.
+
+## 11. CHARACTER INFORMATION PANEL
+
+Include a clean, professional information panel with the following details:
+
+**Character ID:** CHAR_03
+
+**Name:** Gu Qinglan
+
+**Age:** 27
+
+**Family:** Gu Family
+
+**Company:** Gu Meridian Capital
+
+**Personality:** Analytical, calculating, strategic; visual emphasis on a ruthlessly calculating temperament.
+
+**Defining features:** Refined angular oval face, observant dark brown eyes, long loose black hair, fitted burgundy dress, dark heels, minimal gold accessories.
+
+**Visual identity:** Elegant, controlled, watchful, intellectually intimidating, difficult to read.
+
+**Voice ID:** VOICE_03 (provisional assignment; voice profile not yet finalized).
+
+**Asset status:** Awaiting visual generation and creator review.
+
+Use clean typography, accurate spelling, and clearly divided information fields. If the image generator cannot render text reliably, prioritize the character imagery and leave the text fields simple and uncluttered rather than filling them with distorted lettering.
+
+## 12. BACKGROUND, LIGHTING, AND BOARD LAYOUT
+
+Use a plain, neutral light-gray studio background with clean white or light-gray separators between the different reference panels.
+
+Use soft, even, neutral studio lighting that preserves natural skin tones, realistic hair detail, and the true burgundy color of the dress.
+
+The dress must remain distinguishable from the background. Avoid lighting that makes the burgundy appear black or changes it into bright red or purple.
+
+Use consistent camera perspective and subject scale across the five full-body views. Avoid wide-angle distortion, excessive perspective, dramatic lens effects, and unnecessary shadows.
+
+Arrange the board in a professional production-reference layout:
+
+- Main section: five full-body turnaround views.
+- Portrait section: front and three-quarter close-ups.
+- Expression section: eight labeled facial expressions.
+- Costume section: garment, material, footwear, and accessory details.
+- Information section: character identity and color palette.
+
+The board should be detailed, clean, photorealistic, and easy to use as a visual reference during future AI-video generation.
+
+It must look like professional film-production documentation, not a fashion advertisement, movie poster, promotional image, or collection of unrelated photographs.
+
+## 13. STRICT CHARACTER CONSISTENCY RULES
+
+1. Depict one identical adult Chinese woman throughout the entire sheet.
+2. Preserve her age of 27, facial structure, eye shape and color, nose, jawline, skin tone, and recognizable identity.
+3. Preserve her long, loose, naturally black hair, side part, overall length, and characteristic silhouette.
+4. Preserve her graceful, slender build and natural adult proportions.
+5. Preserve the fitted burgundy dress design, neckline, construction, tailoring, and color.
+6. Preserve her dark heels and minimal gold accessories.
+7. Ensure the left- and right-profile views face in opposite directions.
+8. Keep the front, three-quarter, profile, and back views anatomically coherent.
+9. Keep all facial expression panels recognizable as the same woman.
+10. Ensure costume-detail panels match the main dress without introducing alternate designs.
+11. Do not add unrequested props, logos, accessories, weapons, or costume elements.
+12. Do not substitute a business suit, black dress, low bun, or ponytail for her approved visual direction.
+13. Avoid distorted hands, malformed fingers, inconsistent facial features, unnatural body proportions, duplicated panels, and warped clothing.
+14. Maintain a contemporary Chinese character identity and realistic modern styling.
+15. Do not introduce island survival clothing, injuries, dirt, wetness, tears, or garment damage into this clean starting-costume reference.
+16. Do not copy Shen Yuxi's approved face, low bun, or black-dress silhouette.
+17. Prioritize character identity and continuity over decorative layout elements.
+
+## 14. FINAL OUTPUT OBJECTIVE
+
+Produce a detailed, premium-quality, photorealistic character consistency reference board for CHAR_03 Gu Qinglan.
+
+The final sheet must establish her recognizable face, long loose black hair, natural body proportions, fitted burgundy dress, restrained gold accessories, controlled expression range, costume construction, and defining color palette.
+
+Her visual presence should communicate a highly intelligent, ruthlessly calculating woman who is accustomed to evaluating people and situations before revealing her intentions.
+
+The reference must be clear enough to support repeated use in AI-generated film and video production.
+
+**Identity, hairstyle, and burgundy costume consistency take priority over decorative complexity.**
+
+This sheet establishes Gu Qinglan's approved starting appearance only after the creator reviews and approves the generated result. Any later costume changes or physical-condition changes must be created as separate, story-appropriate assets when required.

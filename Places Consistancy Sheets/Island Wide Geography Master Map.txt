@@ -1,0 +1,25 @@
+3. Proposed placement of all 22 locations
+This is the main planning table. It gives each approved location a proposed geographical zone and explains its relationship to nearby landmarks.
+ID	Location	Proposed geographical placement
+LOC_01	Shipwreck Shore	Southern coastline, near the initial survivor landing area.
+LOC_02	Initial Survival Camp	Inland from LOC_01, close enough for a practical beach-to-camp route.
+LOC_03	Freshwater Source	Central-western forest, near the lower highland slopes.
+LOC_04	Coastal Forest	Southern coastal belt, connecting the beach region with inland forest.
+LOC_05	Fishing Point / Rocky Shore	Southern-western rocky coastline, away from the main shipwreck beach.
+LOC_06	High Ground / Signal Point	Central highland ridge, with a broad view toward the ocean.
+LOC_07	Rival Camp / Trading Area	Northern-central forest clearing, separated from the initial camp by natural terrain.
+LOC_08	Restricted Ruins / Unexplained Infrastructure	Hidden central interior, near but not directly inside the highland route.
+LOC_09	Inland Expedition Route	A main trail crossing from the southern forest toward the central interior.
+LOC_10	Hidden Sea Cave / Coastal Cavern	Western coastline, beneath a rugged coastal section.
+LOC_11	Mangrove Inlet / Tidal Wetlands	Northern-eastern coastal lowland.
+LOC_12	Natural Storm Shelter / Rock Overhang	Central-western forest, beneath a rocky highland formation.
+LOC_13	East-End Sheltered Cove	Easternmost coastal region, with a narrow sea entrance.
+LOC_14	Rugged Highland Pass	Central-northern ridge, connecting two forested slopes.
+LOC_15	Wild Boar Territory	Eastern interior forest, with animal trails and a natural feeding clearing.
+LOC_16	Coastal Saltworks	Eastern coastline, accessible from the eastern woodland and coast.
+LOC_17	Storm Runoff Stream	Western-central slope, draining toward a lower coastal area.
+LOC_18	West Slope Trap Zone	Western hillside, near a rugged animal-tracking route.
+LOC_19	North Slope Foraging Grounds	Northern hillside, below the central ridge.
+LOC_20	East Bay Lookout Point	Elevated eastern coastline, overlooking the bay entrance.
+LOC_21	East Slope Rocky Woodland	Eastern hillside, between the central highlands and eastern forest.
+LOC_22	Creek Mouth Meeting Point	Northern-central or eastern-central lowland, where a freshwater channel meets a wider natural water area.

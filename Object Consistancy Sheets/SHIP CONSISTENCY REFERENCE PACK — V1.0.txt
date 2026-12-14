@@ -1,0 +1,396 @@
+# LORD OF THE DESERTED ISLAND
+## SHIP CONSISTENCY REFERENCE PACK — V1.0
+
+**Asset status:** PROPOSED  
+**Vehicle ID:** VEH_01  
+**Vessel name:** OPEN / intentionally unnamed  
+**Purpose:** Establish one consistent passenger ship for the opening shipboard storyline.
+
+### 1. VEH_01 — Master Vessel Design Sheet
+
+**Reference type:** Exterior vehicle consistency sheet
+
+**COPY-READY IMAGE PROMPT**
+
+Create a professional cinematic vehicle design reference sheet for VEH_01, a modern mid-sized luxury passenger vessel chartered for an exclusive corporate celebration.
+
+The vessel must have one consistent recognizable design across every view.
+
+LOCKED DESIGN PROPOSAL:
+- Modern passenger vessel with a broad, stable hull and believable maritime proportions.
+- Deep navy-blue lower hull.
+- Clean white upper superstructure.
+- A narrow, restrained muted-gold accent line separating the hull and upper structure.
+- Several passenger decks with large rectangular panoramic windows.
+- A forward navigation bridge with broad dark-tinted windows.
+- An open upper event deck with transparent glass safety railings.
+- Enclosed emergency lifeboats mounted along both sides of the vessel.
+- Realistic maritime antennas, navigation equipment, railings, access stairs, ventilation structures, and deck fittings.
+- Elegant but practical exterior design. It must look like a real passenger ship, not a private yacht, military vessel, or enormous cruise liner.
+
+REFERENCE SHEET COMPOSITION:
+Show the exact same vessel in:
+1. Full port-side profile.
+2. Full starboard-side profile.
+3. Front bow view.
+4. Rear stern view.
+5. Front three-quarter view.
+6. Rear three-quarter view.
+
+All views must show identical hull proportions, deck count, window arrangement, bridge position, lifeboat positions, railings, and exterior color scheme.
+
+Use a clean neutral studio or pale ocean-background presentation. Professional maritime concept-art sheet, realistic engineering proportions, photorealistic materials, sharp architectural detail, neutral daylight.
+
+No people, no additional ships, no fictional company logos, no readable vessel name, no watermarks, no captions, no decorative redesign between views.
+
+This is a vehicle identity reference, not a dramatic story scene.
+
+---
+
+### 2. MAP_SHIP_01 — Vessel Deck Layout Master
+
+**Reference type:** Spatial continuity and architectural layout
+
+**COPY-READY IMAGE PROMPT**
+
+Create a professional architectural continuity reference sheet for the same modern mid-sized luxury passenger vessel shown in VEH_01.
+
+The vessel must preserve the exact exterior structure and proportions of VEH_01.
+
+Show a clear simplified architectural deck-layout reference, using multiple coordinated views:
+- A top-down layout of the upper main event deck.
+- A top-down simplified layout of the lower passenger deck.
+- A side cutaway showing how the upper event deck, passenger corridor, navigation bridge, and lower service spaces relate vertically.
+- A clear bow-to-stern orientation marker and port/starboard orientation.
+
+PROPOSED SPATIAL ARRANGEMENT:
+
+UPPER MAIN EVENT DECK:
+- The forward end faces the bow.
+- The main event stage is near the forward end.
+- The central area is open for guests.
+- The VIP gathering zone occupies the starboard side near the middle of the deck.
+- The staff table and supply area are near the port-side service entrance toward the aft portion.
+- A staff access door connects the event deck to the staff service corridor.
+- Glass railings surround the exposed exterior edges.
+- The main central walking path remains unobstructed.
+
+LOWER PASSENGER DECK:
+- A central passenger corridor connects cabins and passenger access areas.
+- A stairwell connects the passenger deck to the upper event deck.
+- Staff-only access routes are visually distinct from passenger routes.
+
+VESSEL STRUCTURE:
+- The navigation bridge is positioned forward on an upper deck.
+- Enclosed lifeboats are mounted along the exterior sides.
+- Engineering access is separated from the VIP and passenger spaces.
+
+Use clear architectural geometry, consistent proportions, neutral technical presentation, clean floor-plan styling, realistic ship construction, and uncluttered visual hierarchy.
+
+Do not invent additional rooms or decks. Do not include readable labels or fictional logos. Use simple numbered markers only if they remain consistent across all views.
+
+This is a spatial continuity reference, not a dramatic scene.
+
+---
+
+### 3. LOC_SHIP_01 — Main Event Deck
+
+**Reference type:** Environment consistency sheet
+
+**COPY-READY IMAGE PROMPT**
+
+Create a professional cinematic environment reference sheet for LOC_SHIP_01, the upper main event deck of VEH_01.
+
+Use the exact ship architecture and exterior design established by the approved VEH_01 master reference and MAP_SHIP_01 deck layout.
+
+FIXED ARCHITECTURE:
+- Spacious open-air passenger event deck.
+- Broad polished deck flooring in a restrained warm neutral finish.
+- Transparent glass safety railings along the exposed exterior edges.
+- Modern white structural walls and ceiling sections.
+- Warm integrated ceiling and decorative lighting.
+- Large open central guest gathering area.
+- Main event stage positioned near the forward end.
+- Staff table and supply area near the port-side aft service entrance.
+- VIP zone positioned toward the starboard side near midship.
+- Clear central walkway between the staff area and VIP area.
+- Ocean visible beyond the glass railings.
+
+DESIGN STYLE:
+Elegant corporate celebration aboard a modern Chinese luxury passenger vessel. Premium but believable. Avoid excessive gold decoration, palace-like interiors, fantasy architecture, or nightclub styling.
+
+REFERENCE SHEET COMPOSITION:
+Show the same deck from:
+1. Wide view facing forward toward the event stage.
+2. Wide view facing aft toward the open sea.
+3. View from the port-side staff entrance toward the central deck.
+4. View from the starboard VIP side toward the staff area.
+5. A slightly elevated overview showing the relationship between stage, VIP zone, staff table, and railings.
+
+Use consistent furniture placement, lighting, floor material, railing design, structural supports, and architectural dimensions in every view.
+
+No people, no readable signage, no company logos, no extra stages, no watermarks.
+
+This is the permanent normal-condition environment reference for the main event deck.
+
+---
+
+### 4. LOC_SHIP_02 — VIP Event Area
+
+**Reference type:** Environment zone consistency sheet
+
+**COPY-READY IMAGE PROMPT**
+
+Create a professional environment reference sheet for LOC_SHIP_02, the VIP gathering zone within the upper main event deck of VEH_01.
+
+This is NOT a separate ballroom or a different deck. It is a clearly defined section of LOC_SHIP_01.
+
+Preserve the approved ship architecture, event deck materials, and spatial layout.
+
+FIXED FEATURES:
+- Located toward the starboard side near the middle of the main event deck.
+- Elegant but restrained premium seating.
+- Several small round tables with refined neutral table coverings.
+- Comfortable modern chairs.
+- Warm decorative lighting.
+- Transparent glass safety railings overlooking the ocean.
+- Clear sightlines toward the central event space and forward stage.
+- Enough open floor space for seven adult women to stand and converse naturally.
+- The VIP zone remains connected visually and physically to the main event deck.
+
+REFERENCE SHEET COMPOSITION:
+Show:
+1. Wide establishing view of the complete VIP zone.
+2. Medium view of the central conversation area.
+3. View from the VIP zone looking toward the central event deck.
+4. Reverse view from the main deck toward the VIP gathering area.
+
+Maintain identical seating, tables, railing positions, floor materials, and lighting across all views.
+
+No people, no extra rooms, no readable logos, no text, no watermark.
+
+This environment must support natural group conversations involving seven women without changing the architecture.
+
+---
+
+### 5. LOC_SHIP_03 — Staff Service Corridor
+
+**Reference type:** Environment consistency sheet
+
+**COPY-READY IMAGE PROMPT**
+
+Create a professional architectural environment reference sheet for LOC_SHIP_03, the staff service corridor aboard VEH_01.
+
+Use a realistic modern passenger-ship service corridor.
+
+FIXED ARCHITECTURE:
+- Narrow rectangular corridor.
+- Brushed-metal wall panels.
+- Practical overhead white lighting.
+- Durable neutral-gray floor.
+- Storage cabinets along the starboard-side wall.
+- A practical document and inventory table positioned against the port-side wall.
+- One clearly visible staff access doorway connecting to the main event deck.
+- A deeper corridor section leading toward restricted storage and service spaces.
+- Clean but functional working environment.
+- No luxurious VIP furniture or decorative event styling.
+
+FIXED PROP POSITIONS FOR THE NORMAL REFERENCE:
+- Document table against the port-side wall.
+- Storage cabinets along the starboard-side wall.
+- Clear central walking path.
+- No permanent loose boxes unless they are explicitly added by a scene prompt.
+
+REFERENCE SHEET COMPOSITION:
+Show:
+1. View from the event-deck entrance looking down the corridor.
+2. Reverse view looking toward the event-deck entrance.
+3. Close architectural view of the document table area.
+4. Side view showing storage cabinets and corridor width.
+5. Slightly elevated view showing the corridor's spatial arrangement.
+
+Keep the corridor geometry, doors, cabinet positions, wall materials, floor, and overhead lights identical across all views.
+
+No people, no necklace, no bags, no documents, no readable signage, no watermark.
+
+This reference must be used for the inventory-check and necklace-planting scenes.
+
+---
+
+### 6. LOC_SHIP_04 — Lower Passenger Corridor
+
+**Reference type:** Environment consistency sheet
+
+**COPY-READY IMAGE PROMPT**
+
+Create a professional architectural reference sheet for LOC_SHIP_04, a lower passenger corridor aboard VEH_01.
+
+The corridor must belong to the same modern mid-sized luxury passenger vessel established by the approved master exterior reference.
+
+FIXED ARCHITECTURE:
+- Practical passenger corridor on a lower deck.
+- Neutral cream and light-gray wall panels.
+- Durable gray flooring.
+- Repeated passenger cabin doors along both sides.
+- Clear emergency-exit and stairwell access.
+- Subtle wall-mounted safety lighting.
+- Metal handrails near the stairwell.
+- Realistic modern passenger-ship construction.
+- Functional and clean rather than luxurious.
+
+REFERENCE SHEET COMPOSITION:
+Show:
+1. Wide view down the corridor.
+2. Reverse view from the opposite end.
+3. Stairwell connection to the upper deck.
+4. Close view of the handrail and corridor wall design.
+
+Keep cabin-door spacing, stairwell position, floor design, lighting, and wall materials consistent.
+
+No people, no readable cabin numbers, no logos, no watermark.
+
+---
+
+### 7. LOC_SHIP_05 — Navigation Bridge
+
+**Reference type:** Operational environment consistency sheet
+
+**COPY-READY IMAGE PROMPT**
+
+Create a professional maritime environment reference sheet for LOC_SHIP_05, the navigation bridge aboard VEH_01.
+
+The bridge must occupy the forward upper section of the same vessel shown in the approved master exterior reference.
+
+FIXED ARCHITECTURE:
+- Broad forward-facing panoramic windows.
+- Modern navigation consoles.
+- Realistic maritime radar and navigation displays.
+- Central steering and control station.
+- Captain's chair positioned with a clear view through the forward windows.
+- Secondary navigation and communication stations.
+- Practical dark control surfaces.
+- Subtle instrument lighting.
+- Realistic bridge proportions and safe walking space.
+
+The bridge must look modern, operational, and believable. Avoid science-fiction interfaces or excessive glowing screens.
+
+REFERENCE SHEET COMPOSITION:
+Show:
+1. Wide view from the rear of the bridge toward the forward windows.
+2. View from the forward window area toward the navigation consoles.
+3. Side view of the central steering station.
+4. Close architectural view of the communication and navigation equipment.
+
+Screens may show abstract navigation graphics but must not contain random readable text.
+
+No people, no fictional company logos, no watermark.
+
+---
+
+### 8. LOC_SHIP_06 — Engineering Access Corridor
+
+**Reference type:** Restricted service environment consistency sheet
+
+**COPY-READY IMAGE PROMPT**
+
+Create a professional industrial environment reference sheet for LOC_SHIP_06, an engineering access corridor aboard VEH_01.
+
+The corridor belongs to the same modern mid-sized luxury passenger vessel established by the master reference.
+
+FIXED ARCHITECTURE:
+- Restricted crew-only mechanical access corridor.
+- Industrial metal walls and durable floor.
+- Realistic overhead utility lighting.
+- Electrical and mechanical service panels.
+- Carefully arranged cable conduits.
+- Secure equipment access doors.
+- Ventilation grilles and practical maintenance fixtures.
+- A clearly identifiable control-panel section.
+- Functional maritime engineering environment.
+
+DESIGN STYLE:
+Realistic passenger-vessel engineering infrastructure. Believable industrial construction. No science-fiction equipment, no fantasy technology, no excessive glowing lights.
+
+REFERENCE SHEET COMPOSITION:
+Show:
+1. Wide corridor view.
+2. Close view of the main electrical control panel.
+3. Reverse view toward the access door.
+4. Side view showing cable routing and utility fixtures.
+
+Keep the same panel arrangement, wall materials, corridor geometry, and lighting in every view.
+
+No people, no readable labels, no logos, no watermark.
+
+This environment will support the later sabotage storyline. Do not show the saboteur or reveal any specific sabotage method in the reference sheet.
+
+---
+
+### 9. LOC_SHIP_07 — Lifeboat and Emergency Evacuation Deck
+
+**Reference type:** Exterior emergency environment consistency sheet
+
+**COPY-READY IMAGE PROMPT**
+
+Create a professional maritime environment reference sheet for LOC_SHIP_07, the exterior emergency evacuation area aboard VEH_01.
+
+Use the same exterior vessel design established in the approved VEH_01 master reference.
+
+FIXED FEATURES:
+- Exterior passenger deck along the vessel's side.
+- Enclosed lifeboats mounted in consistent positions.
+- Realistic lifeboat support structures and launch equipment.
+- Emergency access pathways.
+- Metal railings and safety barriers.
+- Deck surface with practical anti-slip texture.
+- Clearly visible relationship between lifeboat stations and the vessel's main structure.
+- Realistic maritime safety equipment.
+
+REFERENCE SHEET COMPOSITION:
+Show:
+1. Wide side view of the evacuation deck.
+2. Close view of a lifeboat and its support system.
+3. View along the exterior evacuation pathway.
+4. View toward the passenger access doors.
+
+Keep lifeboat shape, color, mounting positions, railings, and deck architecture identical across all views.
+
+No people, no active evacuation, no storm, no damage, no readable logos, no watermark.
+
+This is the normal-condition emergency deck reference. Damage and evacuation variations will be developed separately when the relevant screenplay scenes are approved.
+
+---
+
+## 10. Asset approval checklist
+
+Do not treat any generated reference as approved until it has been reviewed.
+
+For every reference image, check:
+
+- Correct vessel identity and exterior proportions.
+- Consistent deck count, bridge position, and lifeboat placement.
+- Consistent bow, stern, port, and starboard orientation.
+- Consistent event deck and VIP zone geography.
+- Correct relationship between staff entrance, staff table, and service corridor.
+- Consistent materials, colors, and lighting.
+- No invented company logos or readable ship names.
+- No unwanted people or objects.
+- No contradictory doors, windows, staircases, or furniture.
+
+## 11. Asset Registry
+
+| ID | Asset | Status |
+|---|---|---|
+| VEH_01 | Master passenger vessel | PROPOSED |
+| MAP_SHIP_01 | Vessel deck layout master | PROPOSED |
+| LOC_SHIP_01 | Main event deck | PROPOSED |
+| LOC_SHIP_02 | VIP event area | PROPOSED |
+| LOC_SHIP_03 | Staff service corridor | PROPOSED |
+| LOC_SHIP_04 | Lower passenger corridor | PROPOSED |
+| LOC_SHIP_05 | Navigation bridge | PROPOSED |
+| LOC_SHIP_06 | Engineering access corridor | PROPOSED |
+| LOC_SHIP_07 | Lifeboat and evacuation deck | PROPOSED |
+
+**Approval rule:** The master vessel and deck layout should be reviewed before approving the individual environment sheets. If the master design changes, update dependent environment references before using them in video generation.
+
+**Not included yet:** Shipwreck damage-state references. These will be designed against the approved normal vessel after the shipwreck scenes are finalized, so we do not invent damage locations or severity prematurely.

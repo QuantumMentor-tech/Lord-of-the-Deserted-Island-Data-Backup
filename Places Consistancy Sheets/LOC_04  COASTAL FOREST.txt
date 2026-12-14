@@ -1,0 +1,103 @@
+# LOC_04 | COASTAL FOREST
+## Location Reference Image and Consistency Sheet
+
+**Project:** Lord of the Deserted Island  
+**Asset ID:** LOC_04  
+**Version:** 1.0  
+**Status:** PROPOSED PROMPT, AWAITING APPROVAL  
+**Related Locations:** LOC_01 | Shipwreck Shore; LOC_02 | Initial Survival Camp; LOC_03 | Freshwater Source
+
+### 1. MAIN LOCATION DESIGN
+
+Create a professional cinematic location reference sheet for a dense tropical coastal forest on a remote island.
+
+This forest forms part of the natural environment behind the island's coastline. It provides a believable exploration and foraging environment and connects the coastal region with deeper parts of the island.
+
+The environment should include:
+
+- Tall tropical palm trees and large broad-leaf trees.
+- Dense green vegetation, ferns, vines, shrubs, and tropical undergrowth.
+- Uneven natural ground covered with fallen leaves, exposed roots, soil, and scattered stones.
+- Narrow naturally formed walking trails.
+- Occasional small clearings where natural sunlight reaches the forest floor.
+- Large recognizable trees and distinctive rock formations.
+- Coastal plants and occasional distant glimpses of the ocean through the vegetation.
+- Natural changes in ground elevation, roots, and vegetation density.
+
+The forest must feel remote, humid, naturally overgrown, and believable for a tropical island survival drama.
+
+### 2. REFERENCE VIEWS
+
+Present six consistent views of the same coastal forest environment:
+
+**View 1: Wide Establishing View**
+
+Show the overall coastal forest, its dense vegetation, large trees, natural terrain, and general environmental layout.
+
+**View 2: Main Forest Trail**
+
+Show a narrow natural walking path passing between tall tropical trees and dense undergrowth.
+
+**View 3: Dense Vegetation Area**
+
+Show thick tropical plants, ferns, vines, shrubs, and overlapping tree foliage.
+
+**View 4: Natural Forest Clearing**
+
+Show a small open area within the forest where sunlight reaches the ground, surrounded by recognizable trees and vegetation.
+
+**View 5: Coastal Forest Edge**
+
+Show the transition between the forest vegetation and the coastal environment, with subtle glimpses of the ocean through natural gaps.
+
+**View 6: Forest Landmark Area**
+
+Show a distinctive group of large trees, exposed roots, and natural rock formations that can serve as recognizable environmental landmarks.
+
+All six views must depict the same connected coastal forest region, not six unrelated tropical forests.
+
+### 3. LOCATION CONSISTENCY SHEET
+
+Include a compact visual reference guide documenting:
+
+- Overall forest density and vegetation appearance.
+- Main tree types, sizes, and recognizable arrangements.
+- Ground material, texture, and natural elevation.
+- Main walking trail shape and direction.
+- Natural clearing position.
+- Coastal forest boundary.
+- Distinctive trees, roots, and rock formations.
+- Recognizable environmental landmarks.
+
+Include a simple top-down location layout showing the main forest trail, natural clearing, coastal edge, and major environmental landmarks.
+
+### 4. VISUAL STYLE
+
+- Photorealistic cinematic environment.
+- High-detail tropical vegetation and natural textures.
+- Realistic forest depth and environmental scale.
+- Natural sunlight filtering through the canopy.
+- Believable tropical humidity and atmosphere.
+- Professional survival-drama production design.
+- Natural cinematic color grading.
+- Visual compatibility with LOC_01, LOC_02, and LOC_03.
+
+### 5. STRICT CONSISTENCY RULES
+
+- All reference views must depict the same coastal forest region.
+- Preserve recognizable tree arrangements, vegetation density, terrain, and rock formations.
+- Keep the main walking trail and natural clearing in consistent positions.
+- Maintain the same tropical coastal environment.
+- Do not turn the coastal forest into a different biome.
+- Do not introduce buildings, roads, artificial paths, bridges, or modern structures.
+- Do not add characters, animals, vehicles, or unrelated props.
+- Do not introduce unexplained technology or reveal the island's central mystery.
+- Do not create an ancient ruin or artificial structure as part of this location.
+- Do not make the forest unnaturally bright, empty, or perfectly arranged.
+- Do not add unnecessary text, logos, or decorative elements.
+
+### FINAL OUTPUT
+
+Create one professional location reference sheet containing the main establishing view, five supporting environmental views, a top-down location layout, and a compact visual consistency guide.
+
+The result must be suitable for recurring use in future scenes of Lord of the Deserted Island.

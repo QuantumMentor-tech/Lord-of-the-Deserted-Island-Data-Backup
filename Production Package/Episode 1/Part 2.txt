@@ -1,0 +1,684 @@
+You're right. The **Episode 1, Part 2 Production Package** should come immediately after you approve the screenplay, just as it did for Part 1. I should have started creating it instead of asking you to paste the script again.
+
+The package will follow the same format as Part 1: scene-by-scene clip breakdowns, individual starting-frame image prompts, Google Flow motion prompts, camera directions, dialogue and voice instructions, sound design, editing notes, and continuity records.
+
+# **Episode 1, Part 2: The Hidden Frame-Up**
+
+## **Production Package v1.0**
+
+Screenplay approved
+
+Production package draft
+
+Runtime: 03:00
+
+**Production format:** 18 clips × 10 seconds each\
+**Structure:** 3 scenes, following the approved screenplay\
+**Visual continuity:** Use the approved character reference sheets and approved `VEH_01` ship design.\
+**Important dialogue rule:** All spoken lines must use the exact approved screenplay dialogue. The prompts below do not replace or rewrite those lines.
+
+## **1. Part overview**
+
+| Scene | Title                        | Location                                    | Duration  |
+| ----- | ---------------------------- | ------------------------------------------- | --------- |
+| 04    | The Man Who Noticed Too Much | `LOC_SHIP_03` Staff Service Corridor        | 00:50     |
+| 05    | The Missing Necklace         | `LOC_SHIP_02` VIP Event Area                | 00:50     |
+| 06    | The Trap                     | `LOC_SHIP_03` Staff Corridor / Storage Area | 01:20     |
+|       | **Total**                    |                                             | **03:00** |
+
+**Visual direction**
+
+- Cinematic modern Chinese corporate-drama realism.
+- Natural human proportions, realistic facial expressions, believable movement.
+- Consistent ship architecture, lighting, colors, and materials from the approved ship reference.
+- No subtitles, captions, watermarks, logos, or readable generated text.
+- Avoid exaggerated expressions or theatrical villain behavior.
+- Keep the evening atmosphere calm. The ship is still operating normally.
+- The necklace theft has not been publicly resolved, and Lin Feng does not know he has been framed.
+
+# **2. Scene 04: The Man Who Noticed Too Much**
+
+Scene 04
+
+00:00–00:50 · 5 clips
+
+**Location:** `LOC_SHIP_03`, Staff Service Corridor\
+**Characters:** `ANT_01 He Qiming`, `ANT_03 Security Assistant 1`\
+**Scene purpose:** Show He Qiming discovering that Lin Feng noticed the inventory irregularity and beginning to investigate him.
+
+[Interior view of a white commercial ship corridor or crew galley entryway, featuring a wall-mounted stainless steel handwashing station, safety handrails, and a fire exit door.](https://images.openai.com/static-rsc-4/10SzfXptat-vLBkZNCYhAjLWkuKfQ9gryMcOI1Aa19M5PJTvXcjXn8IuzlXW5YZw_RAGy7kTYCvTAwqgiUUAOkR6OxWucOy4UGmdKNFRWH3Mc6HbmSAwidPAXbpgbyzeHMerpacmJoE3VFGlOqlVBRsJvsdVCxtCATYCynuf5K-OAw73OQDrjWaH6v4JGdsk?purpose=inline)
+
+### **Clip E01_P02_C01 | 00:00–00:10**
+
+**Purpose:** Establish He Qiming alone with the suspicious inventory records.
+
+**Starting-frame IMAGE PROMPT**
+
+```
+Cinematic photorealistic film still, interior of a modern mid-sized luxury passenger vessel staff service corridor, matching the approved VEH_01 ship design. He Qiming, adult Chinese male senior event-security manager, stands beside a staff work counter. He wears a neat dark professional security-management suit. He examines two inventory record sheets placed side by side on the counter. His expression is controlled and serious, his eyes focused on the paperwork. Clean white corridor walls, practical service doors, restrained overhead lighting, realistic ship interior, medium-wide composition, natural skin texture, cinematic depth of field, 16:9.
+```
+
+**MOTION PROMPT**
+
+```
+Begin with a steady medium-wide shot. He Qiming stands at the counter, looking down at the two inventory records. He slowly shifts his gaze between the pages, then pauses when he notices the duplicated seal number. His expression becomes slightly more guarded. Keep his movement subtle and realistic. The camera makes a very slow push toward the paperwork and his face. Maintain the same corridor layout and evening lighting. End with He Qiming studying the duplicated entry.
+```
+
+**Audio:** Quiet ship ventilation, faint distant event ambience. No music at the opening.
+
+### **Clip E01_P02_C02 | 00:10–00:20**
+
+**Purpose:** Emphasize the duplicated inventory seal number.
+
+**Starting-frame IMAGE PROMPT**
+
+```
+Photorealistic cinematic close-up of two inventory record sheets on a staff counter aboard a modern passenger ship. Both documents show matching seal-number entries in corresponding rows, with the duplicated number visually emphasized by He Qiming's pointing finger. The writing should remain indistinct and not generate readable gibberish. A portion of He Qiming's dark suit sleeve is visible. Shallow depth of field, realistic paper texture, restrained cool-white service corridor lighting, 16:9.
+```
+
+**MOTION PROMPT**
+
+```
+Start on a close-up of the two records. He Qiming's index finger moves from the first matching entry to the second. He pauses over the repeated number. The camera performs a slow lateral slide across the documents, then settles on his finger. Do not introduce additional paperwork or change the document arrangement. End on the duplicated entry.
+```
+
+**Audio:** Paper movement and a faint fingertip tap against the sheet.
+
+### **Clip E01_P02_C03 | 00:20–00:30**
+
+**Purpose:** He Qiming makes the phone call about Lin Feng.
+
+**Starting-frame IMAGE PROMPT**
+
+```
+Cinematic medium close-up of He Qiming, adult Chinese male senior event-security manager, standing in the approved ship staff service corridor. He holds a smartphone to his ear, his other hand resting near the inventory documents. His expression is restrained and calculating, not exaggerated. Dark professional suit, neat appearance, realistic Chinese facial features, corridor background softly out of focus, cinematic realistic lighting, 16:9.
+```
+
+**MOTION PROMPT**
+
+```
+He Qiming raises his smartphone and begins speaking quietly. His eyes briefly return to the inventory records. He listens, then delivers the approved screenplay dialogue about Lin Feng noticing the discrepancy. Keep his voice calm and controlled. Camera remains in a stable medium close-up with a subtle slow push-in. End with him listening to the person on the other end.
+```
+
+**Audio:** Smartphone call ambience if supported. Use He Qiming's established adult male voice, low and controlled.
+
+### **Clip E01_P02_C04 | 00:30–00:40**
+
+**Purpose:** Request security footage and direct the assistant to investigate Lin Feng's belongings.
+
+**Starting-frame IMAGE PROMPT**
+
+```
+Cinematic two-person composition in a modern passenger ship staff service corridor. He Qiming stands near the counter with his phone, facing Security Assistant 1, an adult Chinese male security staff member in a neat dark uniform. He Qiming appears authoritative and composed. The assistant stands attentively, waiting for instructions. Realistic corridor architecture matching the approved ship reference, medium two-shot, restrained evening lighting, 16:9.
+```
+
+**MOTION PROMPT**
+
+```
+He Qiming gives the assistant the approved instructions concerning security footage from the VIP corridor and staff entrance between 7 and 8 pm, then directs him to find where Lin Feng keeps his personal belongings. The assistant listens attentively. He gives a small acknowledging response through body language. Camera holds a stable two-shot, then makes a restrained push toward He Qiming as he finishes. Preserve the approved dialogue exactly.
+```
+
+**Audio:** Exact approved dialogue, quiet corridor ambience. No additional spoken lines.
+
+### **Clip E01_P02_C05 | 00:40–00:50**
+
+**Purpose:** End the scene with He Qiming's cold judgment.
+
+**Starting-frame IMAGE PROMPT**
+
+```
+Cinematic close-up of He Qiming in the ship's staff service corridor, smartphone lowered in one hand. His face remains composed, with a faint hardening around the eyes. The inventory records are visible in soft focus behind him. Realistic Chinese adult male appearance, dark professional suit, cool restrained lighting, psychological corporate-thriller mood, 16:9.
+```
+
+**MOTION PROMPT**
+
+```
+He Qiming lowers his phone and looks toward the corridor where the assistant has gone. He delivers the approved final line about Lin Feng keeping his eyes on his own work. His expression remains controlled. The camera slowly pushes closer, then holds for a brief beat. End on his cold, composed expression.
+```
+
+**Audio:** Exact approved line. Low, restrained suspense tone begins near the end.
+
+**Scene 04 continuity handoff**
+
+- He Qiming retains control of the inventory records.
+- Security footage has been requested, not yet verified or shown.
+- Security Assistant 1 has been instructed to locate Lin Feng's personal belongings.
+- No footage alteration has been established.
+- Lin Feng remains unaware of He Qiming's investigation.
+
+# **3. Scene 05: The Missing Necklace**
+
+Scene 05
+
+00:50–01:40 · 5 clips
+
+**Location:** `LOC_SHIP_02`, VIP Event Area\
+**Characters:** `CHAR_02 Shen Yuxi`, `CHAR_03 Gu Qinglan`, `CHAR_04 Jiang Ruoxi`, `CHAR_05 Xu Mingyue`, `CHAR_06 Tang Xinyi`, `CHAR_07 Zhou Yiran`, `CHAR_08 Qin Wanqing`, and the event assistant.\
+**Scene purpose:** Reveal the necklace is missing and establish the women's different reactions without revealing the person responsible.
+
+[PAX - On Location: New Seven Seas Grandeur “takes luxury up several notches”](https://images.openai.com/static-rsc-4/yINKnbN6Kb8k_1aZ22VLftd1ZVyiq43rZcqc4ft0hVylnNZU60ZrmqY3_oSrEyptnN8ICTAKfO3SYMMsgSFS9TfCRcRw33s89FkLCMtNqM4vKinl5k2AYNWmobTBOq9uYrThHg6tIOqc973eQejTdRMsGbyFT8Sy2Ik6YBP-6KQ?purpose=inline)
+
+[paxnews.com](https://www.paxnews.com/news/cruise/location-seven-seas-grandeur-takes-luxury-several-notches?utm_source=chatgpt.com)
+
+### **Clip E01_P02_C06 | 00:50–01:00**
+
+**Purpose:** Establish the seven women in the VIP event area before the discovery.
+
+**Starting-frame IMAGE PROMPT**
+
+```
+Cinematic wide establishing shot of an elegant VIP event area aboard the approved modern luxury passenger vessel. Seven adult Chinese women are present, matching their approved character reference sheets exactly: Shen Yuxi in a fitted black dress with sleek low bun; Gu Qinglan in a burgundy dress with long loose black hair; Jiang Ruoxi in a crimson-red dress with high black ponytail; Xu Mingyue in an ivory and champagne outfit with half-up black hair; Tang Xinyi in an ivory and champagne outfit with long half-up black hair; Zhou Yiran in a deep-teal dress with high black ponytail; Qin Wanqing in a dark-plum dress with long straight black hair. They stand naturally in a refined corporate celebration environment. Panoramic ship windows, glass details, warm event lighting, believable adult proportions, 16:9.
+```
+
+**MOTION PROMPT**
+
+```
+Begin with a calm wide shot of the VIP event area. The seven women remain in a natural group arrangement, with subtle individual movements such as turning, listening, or adjusting their posture. Shen Yuxi notices something is missing and begins checking for her necklace. The camera slowly moves toward her. Keep all seven character appearances, hairstyles, and outfits consistent with their approved references. End with Shen Yuxi looking concerned.
+```
+
+**Audio:** Low-level event ambience, distant conversation, soft instrumental background music.
+
+### **Clip E01_P02_C07 | 01:00–01:10**
+
+**Purpose:** Show Shen Yuxi discovering the necklace is missing.
+
+**Starting-frame IMAGE PROMPT**
+
+```
+Cinematic medium close-up of Shen Yuxi, adult Chinese woman, matching approved CHAR_02 reference exactly: refined oval face, dark brown eyes, sleek black hair in a low bun, fitted black dress with restrained silver accents. She stands in the VIP event area, looking down toward the place where her family necklace should be. Her expression shifts from ordinary composure to genuine concern. Elegant ship interior softly blurred behind her, warm event lighting, 16:9.
+```
+
+**MOTION PROMPT**
+
+```
+Shen Yuxi checks the necklace area and realizes the necklace is missing. Her hand pauses. Her expression tightens slightly, but she does not panic. She looks around the immediate area, then addresses the others using her exact approved screenplay dialogue. Camera begins at medium close-up and makes a subtle push toward her face. End with her attention fixed on the group.
+```
+
+**Audio:** Exact approved Shen Yuxi dialogue. Event ambience becomes quieter under the line.
+
+### **Clip E01_P02_C08 | 01:10–01:20**
+
+**Purpose:** Show Gu Qinglan and Xu Mingyue responding cautiously.
+
+**Starting-frame IMAGE PROMPT**
+
+```
+Cinematic medium two-shot of Gu Qinglan and Xu Mingyue in the approved VIP event area. Gu Qinglan, adult Chinese woman with long loose black hair and fitted burgundy dress, has an analytical, composed expression. Xu Mingyue, adult Chinese woman with long black half-up hairstyle, soft bangs, ivory and champagne outfit, looks attentive and thoughtful. Both are looking toward Shen Yuxi outside the frame. Natural adult facial features, warm VIP lighting, 16:9.
+```
+
+**MOTION PROMPT**
+
+```
+Gu Qinglan responds with measured caution, suggesting that no assumptions should be made. Xu Mingyue follows with her approved suggestion that the clasp may have come loose. Their expressions remain thoughtful, not accusatory. Use the exact approved dialogue. Camera holds a medium two-shot, then makes a slight controlled reframing toward the speaker. End with both women looking toward Shen Yuxi.
+```
+
+**Audio:** Exact approved dialogue from Gu Qinglan and Xu Mingyue. Soft event ambience.
+
+### **Clip E01_P02_C09 | 01:20–01:30**
+
+**Purpose:** Show Jiang Ruoxi, Tang Xinyi, and Qin Wanqing offering different possibilities.
+
+**Starting-frame IMAGE PROMPT**
+
+```
+Cinematic three-person composition in the luxury ship VIP event area. Jiang Ruoxi, adult Chinese woman with a high black ponytail and fitted crimson-red dress, looks direct and alert. Tang Xinyi, adult Chinese woman with long half-up black hair and soft bangs, wears her approved ivory and champagne outfit and appears shy but observant. Qin Wanqing, adult Chinese woman with long straight black hair and dark-plum dress, watches quietly with a thoughtful expression. They look toward Shen Yuxi. Preserve approved faces, hairstyles, outfits, and proportions, 16:9.
+```
+
+**MOTION PROMPT**
+
+```
+Jiang Ruoxi asks whether the necklace was left in the dressing room. Tang Xinyi suggests asking staff to check. Qin Wanqing quietly notes that staff have been moving through the area. Each speaks in turn using the exact approved dialogue. Keep their expressions distinct and restrained. Camera uses a gentle sequence of medium close-ups, with no sudden cuts or exaggerated gestures.
+```
+
+**Audio:** Exact approved dialogue for each character. Light room ambience remains present.
+
+### **Clip E01_P02_C10 | 01:30–01:40**
+
+**Purpose:** Zhou Yiran suggests checking access, and Shen Yuxi requests a check.
+
+**Starting-frame IMAGE PROMPT**
+
+```
+Cinematic medium group shot in the VIP event area. Zhou Yiran, adult Chinese woman with sleek high black ponytail and deep-teal dress, stands with a direct, practical expression. Shen Yuxi stands nearby in her fitted black dress and low bun. The other five women are visible in the background, watching. An adult event assistant stands at a respectful distance, ready to receive instructions. Modern ship VIP lounge, warm restrained lighting, 16:9.
+```
+
+**MOTION PROMPT**
+
+```
+Zhou Yiran suggests checking who entered the area and when. Shen Yuxi then addresses the event assistant, asking for the area to be checked and security access records to be requested. The assistant listens and prepares to act. Use only the approved screenplay dialogue. Camera holds the group in a medium-wide composition and gently shifts focus toward Shen Yuxi. End as the assistant acknowledges the instruction.
+```
+
+**Audio:** Exact approved dialogue. Event ambience and a subtle suspense bed continue.
+
+**Scene 05 continuity handoff**
+
+- Shen Yuxi's family necklace is missing.
+- Shen Yuxi has requested an area check and security access records.
+- The seven women have different reactions, but none knows who took the necklace.
+- No accusation against Lin Feng has happened yet.
+- The necklace is not yet shown inside Lin Feng's bag.
+
+# **4. Scene 06: The Trap**
+
+Scene 06
+
+01:40–03:00 · 8 clips
+
+**Location:** `LOC_SHIP_03`, Staff Service Corridor and Storage Area\
+**Characters:** `CHAR_01 Lin Feng`, `ANT_01 He Qiming`, `ANT_03 Security Assistant 1`\
+**Scene purpose:** He Qiming uses the missing necklace as cover to plant it in Lin Feng's work bag. Lin Feng remains unaware.
+
+[Prime Video: Passenger 23](https://images.openai.com/static-rsc-4/bk11yrGYoroPL1BD4h3HIBbGNUojyrWYZFKdNrJ9M3cUKsm5-FlsRKwTP-K_vheldJHMmNfOIJktN9NdiPgSH-QxLOw-xk8oNqim0sQoTMHy0JkZxCODnsz3awI7sNpiWxpw21YzJT7UtcikBJbtzJvWvoY9RikOPDS0lh-vwxI?purpose=inline)
+
+[primevideo.com](https://www.primevideo.com/detail/0IHA1IDMABXNMFN28PJM1D2DOD?utm_source=chatgpt.com)
+
+### **Clip E01_P02_C11 | 01:40–01:50**
+
+**Purpose:** Establish Lin Feng's work area and personal bag.
+
+**Starting-frame IMAGE PROMPT**
+
+```
+Cinematic medium-wide film still inside the approved modern passenger ship staff service corridor and small storage work area. Lin Feng, adult Chinese man matching approved CHAR_01 reference exactly, has a lean wiry build, neat short black hair, youthful approachable face, and wears his pale gray-blue button-up shirt with sleeves unrolled, charcoal straight-leg trousers, and inexpensive dark shoes. He is at a staff work table. His modest black canvas shoulder bag, OBJ_08, is placed underneath the table. Practical service environment, neutral overhead lighting, realistic materials, 16:9.
+```
+
+**MOTION PROMPT**
+
+```
+Lin Feng works quietly at the staff table. He makes small natural movements while reviewing paperwork. His black canvas shoulder bag remains under the table and is not touched. The camera begins in a medium-wide shot and slowly pushes toward the work area, allowing the bag to become visible beneath the table. End with Lin Feng focused on his task.
+```
+
+**Audio:** Paper handling, faint ship ventilation, distant footsteps.
+
+### **Clip E01_P02_C12 | 01:50–02:00**
+
+**Purpose:** He Qiming approaches Lin Feng with the missing-necklace information.
+
+**Starting-frame IMAGE PROMPT**
+
+```
+Cinematic medium two-shot in the ship staff work area. Lin Feng, matching approved CHAR_01 reference and wearing his pale gray-blue shirt and charcoal trousers, stands beside the staff table. He Qiming, matching established ANT_01 appearance, stands facing him in a dark professional suit. He Qiming has a controlled expression. Lin Feng looks attentive but neutral. Lin Feng's modest black canvas shoulder bag remains beneath the table. Realistic ship service corridor, 16:9.
+```
+
+**MOTION PROMPT**
+
+```
+He Qiming approaches Lin Feng and tells him that Shen Yuxi's necklace has gone missing. Lin Feng listens carefully. Keep both men composed. Lin Feng does not behave as if he knows anything about the missing necklace. Camera holds a stable medium two-shot, with a subtle push toward Lin Feng when he responds. Preserve exact approved dialogue.
+```
+
+**Audio:** Exact approved dialogue, quiet ship ambience.
+
+### **Clip E01_P02_C13 | 02:00–02:10**
+
+**Purpose:** He Qiming asks routine questions; Lin Feng denies touching anyone's belongings.
+
+**Starting-frame IMAGE PROMPT**
+
+```
+Cinematic medium close-up of Lin Feng, adult Chinese man matching approved CHAR_01 reference exactly. He wears the pale gray-blue button-up shirt with sleeves unrolled and has a lean build, short neat black hair, and dark brown eyes. He faces He Qiming just outside the frame. His expression is calm, honest, and slightly puzzled. Staff table and corridor softly blurred behind him, realistic lighting, 16:9.
+```
+
+**MOTION PROMPT**
+
+```
+Lin Feng answers He Qiming's routine questions. He states that he did not touch anyone's belongings. His expression remains sincere and controlled. He does not appear guilty or evasive. Use the exact approved screenplay dialogue. Camera stays in a steady medium close-up with natural eye movement and subtle facial motion. End with Lin Feng looking toward He Qiming, waiting for the next question.
+```
+
+**Audio:** Exact approved Lin Feng dialogue. Natural adult male English voice, calm and clear.
+
+### **Clip E01_P02_C14 | 02:10–02:20**
+
+**Purpose:** Lin Feng recommends checking inventory and delivery records.
+
+**Starting-frame IMAGE PROMPT**
+
+```
+Cinematic two-shot of Lin Feng and He Qiming beside the staff work table. Lin Feng is an adult Chinese man in his approved pale gray-blue shirt and charcoal trousers, speaking calmly. He Qiming is an adult Chinese man in a neat dark suit, listening with a controlled neutral expression. The work table has a small, orderly set of papers. Lin Feng's black canvas shoulder bag remains underneath the table. Modern ship staff corridor, 16:9.
+```
+
+**MOTION PROMPT**
+
+```
+Lin Feng suggests checking inventory and delivery records. He Qiming listens without revealing his thoughts. Lin Feng remains focused on solving the practical problem. He Qiming gives a restrained response and tells Lin Feng to stay nearby, using the exact approved screenplay dialogue. Camera gently shifts from Lin Feng to He Qiming, ending on He Qiming's controlled expression.
+```
+
+**Audio:** Exact approved dialogue. Subtle low suspense music begins to build.
+
+### **Clip E01_P02_C15 | 02:20–02:30**
+
+**Purpose:** Establish He Qiming's opportunity to plant the pouch.
+
+**Starting-frame IMAGE PROMPT**
+
+```
+Cinematic medium-wide shot in the staff corridor work area. Lin Feng is at the table, looking down at paperwork. He Qiming stands close to the table with a small dark velvet jewelry pouch, OBJ_07, discreetly concealed in his hand. Lin Feng's black canvas work bag, OBJ_08, is underneath the table. Security Assistant 1, adult Chinese male in dark security uniform, is positioned farther down the corridor watching the passage. Natural believable staging, no exaggerated villain pose, 16:9.
+```
+
+**MOTION PROMPT**
+
+```
+Lin Feng looks down at the paperwork and remains occupied. He Qiming checks Lin Feng's attention, then discreetly prepares the small velvet pouch. Security Assistant 1 watches the corridor to keep the area clear. The camera uses a restrained over-the-shoulder composition that keeps the actions readable without revealing the pouch to Lin Feng. End with He Qiming positioned near the table.
+```
+
+**Audio:** Paper movement, faint distant footsteps, suspense music rises slightly.
+
+### **Clip E01_P02_C16 | 02:30–02:40**
+
+**Purpose:** He Qiming places the velvet pouch inside Lin Feng's bag.
+
+**Starting-frame IMAGE PROMPT**
+
+```
+Cinematic low-angle close-up beneath a staff work table aboard the approved passenger ship. Lin Feng's modest black canvas shoulder bag, OBJ_08, rests on the floor beneath the table. He Qiming's hand, emerging from a dark suit sleeve, discreetly holds a small velvet jewelry pouch, OBJ_07, near the opening of the bag. The pouch is small and dark, with no visible branding. Lin Feng's legs in charcoal trousers are visible nearby, showing that he is still at the table and unaware. Realistic fabric textures, restrained low-key lighting, 16:9.
+```
+
+**MOTION PROMPT**
+
+```
+He Qiming quietly moves the small velvet jewelry pouch into the opening of Lin Feng's black canvas shoulder bag. The action is deliberate and discreet. Lin Feng remains above the table, focused on the paperwork and unaware of what is happening beneath him. Keep the camera low and steady. Do not show Lin Feng noticing the action. End with the pouch concealed inside the bag.
+```
+
+**Audio:** Soft fabric movement, subdued suspense pulse. No dialogue.
+
+### **Clip E01_P02_C17 | 02:40–02:50**
+
+**Purpose:** Confirm the planted pouch remains hidden while Lin Feng stays unaware.
+
+**Starting-frame IMAGE PROMPT**
+
+```
+Cinematic close-up of Lin Feng's modest black canvas shoulder bag beneath the staff table. The small velvet jewelry pouch has been placed inside and is no longer visible from outside. Above the bag, Lin Feng's charcoal-trousered legs remain positioned at the table. He Qiming's dark shoes are just beyond the table area, moving away. Realistic ship service corridor floor and table legs, dramatic but natural lighting, 16:9.
+```
+
+**MOTION PROMPT**
+
+```
+He Qiming withdraws his hand and moves away from the bag. The bag remains in its original position beneath the table. Lin Feng continues reviewing the paperwork above, unaware of the planted pouch. The camera holds low on the bag for a moment, then makes a very slow push toward it. Do not reveal the pouch or introduce new objects. End with the bag completely still.
+```
+
+**Audio:** Quiet footsteps receding, faint ship ambience, restrained suspense tone.
+
+### **Clip E01_P02_C18 | 02:50–03:00**
+
+**Purpose:** End on the hidden evidence and leave the audience with the frame-up.
+
+**Starting-frame IMAGE PROMPT**
+
+```
+Cinematic final suspense frame, low-angle close-up of Lin Feng's modest black canvas shoulder bag beneath the staff work table inside the modern passenger ship service corridor. The bag sits undisturbed on the floor. Lin Feng remains at the table above, visible only partially through his legs and the table structure, still unaware. The small velvet pouch containing Shen Yuxi's family necklace is concealed inside the bag. No visible jewelry, no open bag, no additional objects. Realistic textures, restrained low-key cinematic lighting, shallow depth of field, 16:9.
+```
+
+**MOTION PROMPT**
+
+```
+Hold on the black canvas bag beneath the table. Lin Feng continues working above it, unaware of the planted evidence. The camera performs an extremely slow push toward the bag. No character notices the camera. No one touches the bag. Allow the suspense to build through stillness rather than exaggerated movement. End on the motionless bag, then cut to black exactly at the end of the clip.
+```
+
+**Audio:** Low suspense tone reaches its quiet peak. Subtle ship ambience remains. End with a clean cut to silence.
+
+**Scene 06 continuity handoff**
+
+- `OBJ_06` Shen Yuxi's family necklace is concealed inside `OBJ_07`, the small velvet jewelry pouch.
+- `OBJ_07` is inside `OBJ_08`, Lin Feng's black canvas shoulder bag.
+- The bag remains under the staff table.
+- Lin Feng is unaware that the pouch has been planted.
+- He Qiming personally plants the pouch.
+- Security Assistant 1 watches the corridor, not the planting itself as mastermind.
+- The security footage request remains unresolved.
+- No public accusation has occurred yet.
+
+# **5. Asset and prop continuity registry**
+
+| ID        | Asset                | Required continuity                                               |
+| --------- | -------------------- | ----------------------------------------------------------------- |
+| `CHAR_01` | Lin Feng             | Approved face, hairstyle, pale gray-blue shirt, charcoal trousers |
+| `CHAR_02` | Shen Yuxi            | Approved face, low bun, fitted black dress                        |
+| `CHAR_03` | Gu Qinglan           | Approved face, long loose black hair, burgundy dress              |
+| `CHAR_04` | Jiang Ruoxi          | Approved face, high ponytail, crimson-red dress                   |
+| `CHAR_05` | Xu Mingyue           | Approved face, half-up hairstyle, ivory/champagne outfit          |
+| `CHAR_06` | Tang Xinyi           | Approved face, half-up hairstyle, ivory/champagne outfit          |
+| `CHAR_07` | Zhou Yiran           | Approved face, high ponytail, deep-teal dress                     |
+| `CHAR_08` | Qin Wanqing          | Approved face, long straight black hair, dark-plum dress          |
+| `ANT_01`  | He Qiming            | Established senior event-security manager appearance              |
+| `ANT_03`  | Security Assistant 1 | Adult Chinese male security staff member, dark uniform            |
+| `OBJ_06`  | Family necklace      | Shen Yuxi's missing necklace                                      |
+| `OBJ_07`  | Velvet jewelry pouch | Small, dark velvet pouch containing OBJ_06                        |
+| `OBJ_08`  | Lin Feng's work bag  | Modest black canvas shoulder bag                                  |
+
+**Object ownership and state tracking**
+
+1. **Before Scene 05**
+
+   `OBJ_06` belongs to Shen Yuxi. Its exact last-known physical location is not established in this package.
+2. **During Scene 05**
+
+   Shen Yuxi discovers the necklace is missing. The necklace's location is unknown to the women.
+3. **During Scene 06**
+
+   He Qiming places `OBJ_06`, inside `OBJ_07`, into `OBJ_08`.
+4. **End of Part 2**
+
+   The pouch remains concealed inside Lin Feng's bag beneath the staff table. Lin Feng does not know it is there.
+
+# **6. Music and sound design**
+
+| Timeline    | Music direction                                    | Sound effects                               |
+| ----------- | -------------------------------------------------- | ------------------------------------------- |
+| 00:00–00:20 | Quiet investigative tension                        | Paper movement, ventilation                 |
+| 00:20–00:50 | Restrained corporate-thriller suspense             | Phone handling, footsteps                   |
+| 00:50–01:10 | Soft event ambience with a subtle uneasy undertone | Distant conversation, room ambience         |
+| 01:10–01:40 | Low emotional suspense                             | Natural room tone, subtle clothing movement |
+| 01:40–02:20 | Gradually increasing tension                       | Paperwork, footsteps, table movement        |
+| 02:20–02:50 | Minimal stealth suspense                           | Fabric movement, soft footsteps             |
+| 02:50–03:00 | Quiet suspense peak                                | Low tonal rise, then silence                |
+
+**Music generation direction**
+
+Use original, non-copyright cinematic background music. Avoid recognizable melodies, famous soundtrack imitations, or vocals. Keep music underneath dialogue. Do not let suspense music make ordinary conversation sound melodramatic.
+
+# **7. Voice and performance direction**
+
+- **Lin Feng:** Natural adult male English voice, calm, sincere, professional. He should not sound guilty or frightened.
+- **He Qiming:** Adult male English voice, controlled, low, authoritative. His hostility is concealed beneath professional politeness.
+- **Shen Yuxi:** Adult female English voice, composed and confident, with genuine concern when the necklace goes missing.
+- **Gu Qinglan:** Measured, analytical delivery.
+- **Jiang Ruoxi:** Direct, confident delivery.
+- **Xu Mingyue:** Composed, precise delivery.
+- **Tang Xinyi:** Gentle, attentive delivery.
+- **Zhou Yiran:** Direct and practical delivery.
+- **Qin Wanqing:** Quiet, thoughtful delivery.
+- **Security Assistant 1:** Professional, brief responses, if the approved screenplay gives him dialogue.
+
+All dialogue must match the approved screenplay exactly. Do not add extra conversation, narration, or reactions spoken aloud.
+
+# **8. Editing and assembly order**
+
+**Final clip order**
+
+01
+
+E01_P02_C01
+
+00:10
+
+02
+
+E01_P02_C02
+
+00:10
+
+03
+
+E01_P02_C03
+
+00:10
+
+04
+
+E01_P02_C04
+
+00:10
+
+05
+
+E01_P02_C05
+
+00:10
+
+06
+
+E01_P02_C06
+
+00:10
+
+07
+
+E01_P02_C07
+
+00:10
+
+08
+
+E01_P02_C08
+
+00:10
+
+09
+
+E01_P02_C09
+
+00:10
+
+10
+
+E01_P02_C10
+
+00:10
+
+11
+
+E01_P02_C11
+
+00:10
+
+12
+
+E01_P02_C12
+
+00:10
+
+13
+
+E01_P02_C13
+
+00:10
+
+14
+
+E01_P02_C14
+
+00:10
+
+15
+
+E01_P02_C15
+
+00:10
+
+16
+
+E01_P02_C16
+
+00:10
+
+17
+
+E01_P02_C17
+
+00:10
+
+18
+
+E01_P02_C18
+
+00:10
+
+**Total**
+
+# **03:00**
+
+**Editing rules**
+
+1. Keep the approved clip order.
+2. Use straightforward cinematic cuts between shots.
+3. Avoid unnecessary transitions or flashy effects.
+4. Preserve screen direction when cutting between characters.
+5. Keep dialogue clear and foregrounded.
+6. Use the final bag close-up as the cliffhanger.
+7. Cut to black at exactly 03:00.
+
+# **9. Continuity audit and generation checklist**
+
+**Production review checklist**
+
+0/12 checked
+
+All eight principal characters use their approved reference appearances.
+
+He Qiming and Security Assistant 1 retain consistent appearances.
+
+The approved ship design is used in every ship interior.
+
+Lin Feng wears the pale gray-blue shirt and charcoal trousers throughout.
+
+The black canvas bag remains beneath the staff table in Scene 06.
+
+The velvet pouch is small, dark, and concealed inside the bag after planting.
+
+He Qiming personally plants the pouch.
+
+Lin Feng never notices the planting.
+
+The seven women do not know who took the necklace.
+
+Security footage is requested but not yet shown or confirmed altered.
+
+All approved screenplay dialogue is preserved verbatim.
+
+The final clip ends with the bag still beneath the table and cuts to black.
+
+**Important generation warning:** The necklace planting is a critical story event. Review Clips 15–18 carefully. If the video model makes Lin Feng notice the planting, puts the pouch outside the bag, or makes Security Assistant 1 plant it, reject that result and regenerate it.
+
+# **10. Part 2 production approval gate**
+
+
+
+Screenplay approved
+
+Package awaiting approval
+
+
+
+Please review this production package before we move to Part 3.
+
+**The next stage begins only after you approve this package.** If you request changes, I will revise the Part 2 production package while keeping its approved screenplay intact.
+
+## **PROJECT STATUS**
+
+| Item                         | Current status                                                             |
+| ---------------------------- | -------------------------------------------------------------------------- |
+| Project                      | Lord of the Deserted Island                                                |
+| Format                       | Episodic survival drama                                                    |
+| Current stage                | Episode 1, Part 2 production package                                       |
+| Part 1 screenplay            | Approved                                                                   |
+| Part 1 production package    | Approved                                                                   |
+| Part 2 screenplay            | Approved and locked                                                        |
+| Part 2 production package    | Awaiting approval                                                          |
+| Part 2 runtime               | 03:00                                                                      |
+| Episode 1 cumulative runtime | 06:00 planned                                                              |
+| Remaining Episode 1 runtime  | 08:00                                                                      |
+| Open questions               | Part 2 package approval                                                    |
+| Continuity risks             | Pouch placement, bag position, Lin Feng's awareness, character consistency |
+| Next recommended action      | Review and approve Part 2 production package                               |
+
+**Your next command:** `APPROVE PART 2 PRODUCTION PACKAGE` 🎬

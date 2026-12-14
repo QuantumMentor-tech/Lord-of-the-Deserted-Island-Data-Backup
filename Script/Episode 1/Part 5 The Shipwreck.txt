@@ -1,0 +1,231 @@
+Scene 13: The Warning
+11:30–12:10 | 40 seconds | Staff Service Corridor, LOC_SHIP_03
+
+Characters present: 4
+- CHAR_01 Lin Feng
+- ANT_01 He Qiming
+- ANT_03 Security Assistant 1
+- Unnamed ship crew member
+11:30–11:40
+
+The warning tone continues.
+
+The corridor lights flicker again. A crew member rushes through the corridor, carrying a portable radio.
+
+CREW MEMBER: "Move away from the service doors! We have an emergency warning from the bridge!"
+
+He Qiming turns sharply.
+
+HE QIMING: "What kind of emergency?"
+
+The crew member does not stop.
+
+11:40–11:50
+
+A sudden vibration shakes the corridor.
+
+Lin Feng grabs the metal railing to steady himself. The security assistant braces against the wall.
+
+A metallic object falls from a nearby shelf and crashes onto the floor.
+
+CREW MEMBER (over radio): "Bridge, confirm the steering response. We're getting another warning!"
+
+Static interrupts the transmission.
+
+11:50–12:00
+
+The ship's public-address system crackles.
+
+SHIP ANNOUNCEMENT: "Attention all passengers and crew. Please remain calm and follow crew instructions. An emergency condition has been reported. Prepare for further instructions."
+
+He Qiming looks toward the corridor exit.
+
+For the first time, his confident expression disappears.
+
+12:00–12:10
+
+The crew member looks at the three men.
+
+CREW MEMBER: "You need to get to the evacuation area. Now!"
+
+He Qiming moves first. The security assistant follows.
+
+Lin Feng looks once toward the direction of the VIP area, then runs after them.
+
+CUT TO: MAIN EVENT DECK.
+
+Scene 14: The Storm Breaks
+12:10–13:00 | 50 seconds | Main Event Deck, LOC_SHIP_01
+
+Characters present: 8 principal characters
+- CHAR_02 Shen Yuxi
+- CHAR_03 Gu Qinglan
+- CHAR_04 Jiang Ruoxi
+- CHAR_05 Xu Mingyue
+- CHAR_06 Tang Xinyi
+- CHAR_07 Zhou Yiran
+- CHAR_08 Qin Wanqing
+- Unnamed ship crew member
+Other passengers and event staff may appear as background extras.
+
+12:10–12:20
+
+The seven women emerge onto the main event deck with other passengers.
+
+The elegant celebration atmosphere has vanished.
+
+Beyond the glass safety railings, dark clouds cover the sea. Strong wind sweeps across the deck.
+
+Tang Xinyi looks toward the ocean.
+
+TANG XINYI: "Why is the sea suddenly like this?"
+
+12:20–12:30
+
+A crew member approaches them urgently.
+
+CREW MEMBER: "Ladies, please move inside the evacuation route. Stay together and follow the crew!"
+
+Shen Yuxi looks toward the crew member.
+
+SHEN YUXI: "What's happening to the ship?"
+
+CREW MEMBER: "We have a serious navigation emergency. Please move!"
+
+12:30–12:40
+
+A powerful wave strikes the vessel.
+
+The deck tilts briefly. Passengers stumble and grab the railings.
+
+Jiang Ruoxi catches Xu Mingyue's arm before she falls.
+
+Gu Qinglan steadies herself against a nearby support.
+
+JIANG RUXI: "Everyone, hold on!"
+
+12:40–12:50
+
+Another warning tone sounds.
+
+The lights along the deck flicker. A crew member shouts instructions over the noise.
+
+CREW MEMBER: "Keep moving! Do not stop here!"
+
+Zhou Yiran takes Tang Xinyi's hand. Qin Wanqing stays close to Shen Yuxi.
+
+12:50–13:00
+
+A huge wave crashes against the side of the ship.
+
+The vessel suddenly lurches.
+
+A distant metallic impact echoes through the structure.
+
+The seven women lose their balance as the deck tilts sharply.
+
+CUT TO BLACK FOR A BRIEF IMPACT BEAT.
+
+Scene 15: The Last Shore
+13:00–14:00 | 60 seconds | Evacuation Deck, LOC_SHIP_07, then Shipwreck Shore, LOC_01
+
+Characters present: Lin Feng, He Qiming, Security Assistant 1, the seven women, unnamed crew members, and background passengers. Characters are not all present in every shot.
+
+13:00–13:10
+
+The evacuation deck is in chaos.
+
+Passengers move toward the emergency stations under crew direction. Strong wind and rain sweep across the deck.
+
+Lin Feng emerges from the access route, soaked by the rain.
+
+He looks around for the women.
+
+13:10–13:20
+
+He spots the seven women farther along the evacuation deck.
+
+Shen Yuxi is trying to keep the group together. Zhou Yiran helps Tang Xinyi move forward. Jiang Ruoxi supports Xu Mingyue.
+
+Lin Feng takes a step toward them.
+
+Before he can reach them, another powerful impact shakes the ship.
+
+13:20–13:30
+
+The vessel strikes something beneath the water.
+
+A violent metallic crash reverberates through the ship.
+
+The deck tilts sharply. People fall. A section of equipment breaks loose and slides across the wet surface.
+
+Crew members shout emergency instructions.
+
+CREW MEMBER: "Hold on! Stay away from the edge!"
+
+13:30–13:40
+
+A huge wave sweeps across the evacuation deck.
+
+Lin Feng loses his footing and is thrown against the railing.
+
+He grabs it with both hands.
+
+He looks toward the women, but rain, spray, and moving passengers obscure his view.
+
+LIN FENG: "Hey! Hold on!"
+
+His voice disappears beneath the storm.
+
+13:40–13:50
+
+A second wave crashes over the deck.
+
+The screen becomes a chaotic mixture of dark water, rain, and broken reflections of the ship's lights.
+
+Lin Feng loses his grip.
+
+He disappears beneath the water.
+
+The sound of the storm becomes muffled.
+
+13:50–14:00
+
+Final sequence | LOC_01 Shipwreck Shore
+
+The storm continues over a remote shoreline.
+
+Lin Feng lies unconscious on wet sand near the waterline.
+
+His pale gray-blue shirt is soaked and dirty. His charcoal trousers are wet. His body is exhausted, but he is breathing.
+
+A small wave reaches his hand and retreats.
+
+The camera slowly pulls back, revealing the unfamiliar coastline and dense forest beyond it.
+
+No other survivor is clearly visible.
+
+The sound of the ocean fills the scene.
+
+CUT TO BLACK.
+
+END OF EPISODE 1
+Part 5 continuity and story controls
+Element	Required continuity
+Lin Feng	Same approved appearance and clothing, now soaked and dirty
+Seven women	Same approved faces, hairstyles, and formal outfits, now affected by rain and seawater
+He Qiming	Present during the initial emergency; fate after the impact remains unknown
+Security Assistant 1	Present during the initial emergency; fate remains unknown
+Ship	Same approved VEH_01 vessel, with severe storm and collision damage
+Sabotage	Remains concealed; no saboteur identification
+Island	Lin Feng reaches LOC_01, the approved Shipwreck Shore
+Survival System	No activation shown in this episode
+Other survivors	Their final locations and conditions remain unresolved
+
+Important proposed details requiring your approval
+These are screenplay-level proposals, not previously locked facts:
+1. The ship experiences a steering-response warning before the collision.
+2. The seven women are last seen together on the evacuation deck before the impact separates the survivors.
+3. Lin Feng reaches the island unconscious, alone in the final shot.
+4. The other survivors' locations remain unknown at the end of Episode 1.
+The precise sabotage mechanism, the saboteur's identity, and the full rescue timeline remain open.

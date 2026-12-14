@@ -1,0 +1,95 @@
+# LOC_13 | EAST-END SHELTERED COVE
+## Reference Image Prompt | Version 1.0
+
+Create a professional cinematic environment reference sheet for **LOC_13 | East-End Sheltered Cove**, a secluded natural coastal cove on a remote tropical island inhabited by Chinese adult survivors.
+
+### 1. Environment Identity
+
+Depict a naturally sheltered coastal cove surrounded by rugged rocky headlands and dense tropical vegetation. The cove has a relatively narrow rocky entrance from the open ocean, opening into a calmer shallow-water area.
+
+The environment should feel remote, beautiful, isolated, and suitable for realistic survival-drama cinematography.
+
+### 2. Six Required Reference Views
+
+**VIEW 1: Wide Establishing View**
+- Show the entire sheltered cove from a cinematic elevated viewpoint.
+- Clearly establish its rocky boundaries, narrow entrance, shoreline, and surrounding vegetation.
+- Show the ocean beyond the entrance.
+
+**VIEW 2: Narrow Coastal Entrance**
+- Show the rocky sea entrance from the ocean-facing side.
+- Clearly establish the shape and relative height of both rocky headlands.
+- Show how the open sea connects to the sheltered interior.
+
+**VIEW 3: Shallow-Water Interior**
+- Show the calmer water inside the cove.
+- Include natural variations in water depth, submerged rocks, and a visible shoreline.
+- Preserve realistic tropical water colors and underwater visibility.
+
+**VIEW 4: Rocky Coastal Platform**
+- Show a naturally elevated rocky platform beside the cove.
+- Establish its shape, surface, surrounding rocks, and relationship to the water.
+- No artificial lookout equipment or constructed platform.
+
+**VIEW 5: Vegetation and Shoreline**
+- Show the dense tropical vegetation surrounding the cove.
+- Include the natural transition between vegetation, exposed rocks, and shoreline.
+- Establish recognizable vegetation landmarks.
+
+**VIEW 6: Elevated Geographic Overview**
+- Show the cove from above at an angle that clearly communicates its complete local layout.
+- Make the entrance, headlands, shallow-water interior, shoreline, rocky platform, and vegetation recognizable.
+
+### 3. Local Top-Down Map
+
+Include a clear top-down local map of LOC_13 showing:
+- Open ocean.
+- Narrow rocky entrance.
+- Both rocky headlands.
+- Sheltered interior water.
+- Natural shoreline.
+- Rocky coastal platform.
+- Surrounding tropical vegetation.
+
+Keep this map limited to LOC_13. Do not invent its exact position or distance relative to other island locations.
+
+### 4. Visual Style
+
+- Photorealistic cinematic environment design.
+- Realistic tropical coastal geography.
+- Natural rock textures and erosion.
+- Detailed tropical vegetation.
+- Realistic shallow-water color and reflections.
+- Natural daylight with consistent lighting across views.
+- Professional film-production reference-sheet presentation.
+- High environmental detail and clear geographic readability.
+
+### 5. Strict Continuity Rules
+
+All six views must depict the exact same cove.
+
+Preserve:
+- The same narrow entrance shape.
+- The same two rocky headlands.
+- The same sheltered interior water layout.
+- The same shoreline shape.
+- The same rocky platform.
+- The same recognizable vegetation landmarks.
+
+Do not redesign the cove between camera views.
+
+### 6. Exclusions
+
+Do not include:
+- People or characters.
+- Buildings or artificial structures.
+- Docks, piers, or constructed walkways.
+- Boats or ships.
+- Modern equipment.
+- Artificial lights.
+- Signs, labels, or unexplained symbols.
+- Mystery objects or confirmed evidence of an ancient civilization.
+
+Do not introduce any new story event through the reference image.
+
+**FINAL REQUIREMENT:** Produce one professional, highly detailed environment consistency sheet containing all six views, the local top-down map, and a compact visual continuity guide. The result must serve as the permanent visual reference for LOC_13 after creator approval.

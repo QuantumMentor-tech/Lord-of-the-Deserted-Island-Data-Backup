@@ -1,0 +1,1 @@
+I approve the revised Lin Feng multi-view character consistency reference prompt. Proceed to generate the reference sheet for CHAR_01. Preserve the approved prompt and do not move to other characters until the sheet has been reviewed.

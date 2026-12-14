@@ -1,0 +1,877 @@
+# **Episode 1, Part 1: Production Package**
+
+
+
+Screenplay approved
+
+Now building visual package
+
+
+
+Excellent! Part 1 is now locked as the approved screenplay. We are moving to its production package, following the reference guide's Scene Card, Image Prompt, Motion Prompt, and Continuity Ledger formats.
+
+**Production target:** 3 minutes (180 seconds).
+
+I will divide it into short, manageable clips. Each clip will have its own starting-frame image prompt and motion prompt. The already-approved character reference sheets will be reused. I will not invent replacement character designs or filenames.
+
+## **1. Production locks and asset references**
+
+Before generating anything, use these approved character reference sheets as identity references.
+
+| Character ID | Character   | Required reference                   |
+| ------------ | ----------- | ------------------------------------ |
+| CHAR_01      | Lin Feng    | Approved Lin Feng character sheet    |
+| CHAR_02      | Shen Yuxi   | Approved Shen Yuxi character sheet   |
+| CHAR_03      | Gu Qinglan  | Approved Gu Qinglan character sheet  |
+| CHAR_04      | Jiang Ruoxi | Approved Jiang Ruoxi character sheet |
+| CHAR_05      | Xu Mingyue  | Approved Xu Mingyue character sheet  |
+| CHAR_06      | Tang Xinyi  | Approved Tang Xinyi character sheet  |
+| CHAR_07      | Zhou Yiran  | Approved Zhou Yiran character sheet  |
+| CHAR_08      | Qin Wanqing | Approved Qin Wanqing character sheet |
+
+**Important:** Attach the relevant approved reference images when generating each clip. Character IDs are identifiers, not invented filenames or platform tags.
+
+### **Proposed ship environment registry**
+
+Environment designs not yet approved
+
+The island location sheets do not cover the ship. These temporary environment IDs will help maintain consistency while we develop the shipboard scenes.
+
+- `LOC_SHIP_01` Main Event Deck: Open passenger-ship deck, polished floor, glass safety railings, elegant warm lighting, event decorations, distant stage, staff service table.
+- `LOC_SHIP_02` VIP Event Area: Section of the main deck with premium seating, a central gathering space, and a clear view of the sea.
+- `LOC_SHIP_03` Staff Service Area: Narrow practical corridor connected to the event deck, brushed-metal surfaces, storage cabinets, document table, and cooler overhead lighting.
+
+### **Proposed prop registry**
+
+| ID     | Object                          | Initial state                             |
+| ------ | ------------------------------- | ----------------------------------------- |
+| OBJ_01 | Inventory clipboard             | Clean, held by Lin Feng                   |
+| OBJ_02 | Inventory documents             | Paper sheets, handwritten-looking entries |
+| OBJ_03 | Black pen                       | Used by Lin Feng                          |
+| OBJ_04 | Two event supply/document boxes | Closed, placed near staff table           |
+| OBJ_05 | Shen Yuxi's smartphone          | Held by Shen Yuxi                         |
+
+The duplicated inventory seal number must be visually consistent when it appears. Avoid generating random, prominent writing that could contradict the story.
+
+### **Provisional visual treatment**
+
+- Photorealistic live-action Chinese drama.
+- Natural human proportions and realistic facial expressions.
+- Elegant modern passenger ship.
+- Cinematic lighting with believable skin tones.
+- Controlled camera movement and natural body motion.
+- No anime, cartoon, fantasy styling, or artificial-looking faces.
+- No subtitles, watermarks, random logos, or unwanted text.
+
+The visual treatment and ship environment are working proposals, not locked designs. Aspect ratio remains open, so choose your intended output format in your generation workflow.
+
+# **2. Scene and clip breakdown**
+
+# **18 clips**
+
+# **03:00**
+
+Part runtime
+
+# **10s**
+
+Target per clip
+
+# **3**
+
+Scenes
+
+| Scene                        | Clips  | Duration  |
+| ---------------------------- | ------ | --------- |
+| 1. An Uninvited World        | 01–04  | 00:40     |
+| 2. The Seven Young Heiresses | 05–12  | 01:20     |
+| 3. A Small Irregularity      | 13–18  | 01:00     |
+| **Total**                    | **18** | **03:00** |
+
+These are target editing durations. If your selected Google Flow generation mode has a shorter maximum clip length, generate the action in smaller pieces and assemble them to the planned timing. Do not artificially stretch character movement.
+
+# **3. Scene 1: An Uninvited World**
+
+**Scene duration:** 40 seconds\
+**Location:** `LOC_SHIP_01`\
+**Time:** Evening
+
+## **Clip 01: The floating celebration**
+
+**E01_P01_C01**
+
+10 seconds
+
+**Purpose:** Establish the luxurious ship and the social atmosphere.
+
+**Characters:** No principal characters required.
+
+**Image prompt**
+
+```
+Photorealistic cinematic establishing frame of a luxurious modern passenger ship sailing across calm evening ocean water. Wide exterior view of the illuminated main event deck, elegant warm golden lighting, glass safety railings, tasteful corporate celebration decorations, refined tables and chairs, distant event stage, a few formally dressed Chinese adult guests visible as small natural background figures. The dark blue ocean surrounds the vessel, with a soft evening sky on the horizon. Premium modern Chinese television drama cinematography, realistic ship architecture, believable water reflections, detailed materials, natural lighting, sophisticated atmosphere. No readable company logos, no captions, no subtitles, no watermark.
+```
+
+**Motion prompt**
+
+```
+Opening state: The luxurious passenger ship moves steadily across calm evening water.
+
+Subject movement: The vessel travels smoothly forward. Small ocean waves move naturally along the hull. Warm lights shimmer across the water. A few distant guests move naturally on the event deck.
+
+Camera movement: Begin with a wide elevated exterior view. Slowly approach the illuminated main deck using a smooth cinematic forward camera movement. Do not rotate abruptly.
+
+Timing: A calm, elegant establishing movement over approximately 10 seconds.
+
+End state: The illuminated event deck fills more of the frame, preparing for a closer view of the celebration.
+```
+
+**Sound:** Gentle ocean waves, distant celebration music, subtle ship-engine ambience. Original elegant instrumental music, low volume.
+
+**Continuity:** Evening lighting, calm sea, ship moving steadily.
+
+## **Clip 02: Lin Feng arrives with the supplies**
+
+**E01_P01_C02**
+
+10 seconds
+
+**Purpose:** Introduce Lin Feng's appearance and low-status position.
+
+**Characters:** CHAR_01 Lin Feng.
+
+**Image prompt**
+
+```
+Use the approved CHAR_01 Lin Feng reference image for exact facial identity, hairstyle, body proportions, and appearance. A 27-year-old Chinese man with a lean wiry build, youthful approachable face, neat conservative short black hair, clean-shaven face, wearing his approved faded pale gray-blue button-up shirt with long sleeves unrolled, dark charcoal straight-leg trousers, and inexpensive dark shoes. He is walking up the stairs onto a luxurious modern passenger ship's illuminated event deck while carrying two closed event supply and document boxes. His clothing is modest compared with the elegant celebration environment. Medium-wide cinematic composition, warm evening deck lights, glass railings, polished deck floor, natural body posture, realistic hands and boxes, photorealistic live-action Chinese drama style. No extra foreground characters, no logos, no captions, no watermark.
+```
+
+**Motion prompt**
+
+```
+Opening state: Lin Feng is at the top of the stairs, carrying two closed event boxes securely with both hands.
+
+Subject movement: Lin Feng carefully walks forward onto the main deck. The boxes shift slightly with his steps. He briefly adjusts his grip without dropping anything. His expression is focused and slightly tired.
+
+Camera movement: Track backward smoothly in front of Lin Feng, maintaining a medium-wide view. Keep his face and both boxes visible.
+
+Timing: One continuous, natural walking action over approximately 10 seconds.
+
+End state: Lin Feng reaches the staff table area and prepares to put the boxes down.
+```
+
+**Sound:** Footsteps, quiet crowd ambience, ocean wind, soft celebration music.
+
+**Continuity:** His shirt is clean and dry. No injuries. He carries two closed boxes.
+
+## **Clip 03: The employee's demand**
+
+**E01_P01_C03**
+
+10 seconds
+
+**Purpose:** Establish how other employees treat Lin Feng.
+
+**Characters:** CHAR_01 Lin Feng, unnamed Employee 1.
+
+**Image prompt**
+
+```
+Use the approved CHAR_01 Lin Feng reference image. Lin Feng, a 27-year-old Chinese man with short neat black hair, clean-shaven face, lean build, faded pale gray-blue button-up shirt, charcoal trousers, and inexpensive dark shoes, stands beside a staff table carrying two closed event boxes. An adult Chinese male employee in formal dark business clothing stands opposite him, looking impatient and giving him instructions. Luxurious passenger ship event deck in the background, warm golden lighting, polished floor and distant guests. Medium two-shot at eye level, natural realistic expressions, photorealistic live-action drama cinematography. Keep Lin Feng visually distinct from the employee. No text, logos, subtitles, or watermark.
+```
+
+**Motion prompt**
+
+```
+Opening state: Lin Feng stands beside the staff table holding two event boxes. Employee 1 faces him with an impatient expression.
+
+Subject movement: Employee 1 gestures briefly toward the staff table and speaks firmly. Lin Feng listens, then answers calmly. Employee 1 turns away without offering help.
+
+Dialogue, spoken in English:
+EMPLOYEE 1: "Lin Feng! You're late. The event team has been waiting for these."
+LIN FENG: "The storage office was locked. I had to find the supervisor to get the key."
+EMPLOYEE 1: "Excuses. Put them beside the staff table. And don't leave anything in the VIP area."
+
+Camera movement: Mostly stable medium two-shot. Use a subtle push-in toward Lin Feng during his calm reply. Keep the speaking character's face visible.
+
+End state: Employee 1 begins walking away while Lin Feng remains beside the table.
+```
+
+**Voice direction:** Employee 1 impatient and dismissive. Lin Feng calm, respectful, not submissive.
+
+**Sound:** Clear dialogue, subdued event ambience, soft footsteps.
+
+**Continuity:** Boxes remain in Lin Feng's hands until the next clip.
+
+## **Clip 04: Maybe later**
+
+**E01_P01_C04**
+
+10 seconds
+
+**Purpose:** Show Lin Feng's quiet isolation from the celebration.
+
+**Characters:** CHAR_01 Lin Feng, unnamed waiter.
+
+**Image prompt**
+
+```
+Use the approved CHAR_01 Lin Feng reference image for exact identity and outfit. Lin Feng, 27, lean Chinese man with neat short black hair and clean-shaven face, wearing a faded pale gray-blue button-up shirt, charcoal trousers, and inexpensive dark shoes, has placed two closed event boxes beside a staff table. He holds an inventory clipboard and looks toward a nearby waiter carrying a serving tray. The waiter is an adult Chinese man in a clean formal service uniform. Luxurious evening passenger ship event deck, warm golden lights, softly blurred elegant guests behind them. Medium cinematic shot, natural facial expressions, realistic objects, photorealistic live-action Chinese drama. No captions, logos, or watermark.
+```
+
+**Motion prompt**
+
+```
+Opening state: Lin Feng stands beside the staff table. The two closed boxes are placed together on the floor beside him. He holds his inventory clipboard.
+
+Subject movement: A waiter walks past with a serving tray and politely offers a drink. Lin Feng glances at the tray, gives a small courteous smile, and declines gently. He then turns his attention back toward his work.
+
+Dialogue:
+WAITER: "Would you like something to drink?"
+LIN FENG: "Thank you. Maybe later."
+
+Camera movement: Gentle lateral camera movement following the waiter into the frame, then a small controlled push-in toward Lin Feng.
+
+End state: Lin Feng looks down at his clipboard while the waiter continues walking.
+```
+
+**Sound:** Light tray movement, footsteps, quiet crowd ambience, soft music.
+
+**Continuity:** Boxes stay beside the staff table. Lin Feng retains his clipboard.
+
+# **4. Scene 2: The Seven Young Heiresses**
+
+**Scene duration:** 80 seconds\
+**Location:** `LOC_SHIP_02` and the adjacent section of `LOC_SHIP_01`\
+**Time:** Evening
+
+## **Clip 05: Seven women, one celebration**
+
+**E01_P01_C05**
+
+10 seconds
+
+**Purpose:** Establish the seven women's presence and visual identities.
+
+**Characters:** CHAR_02 through CHAR_08.
+
+**Image prompt**
+
+```
+Use all seven approved character reference images: CHAR_02 Shen Yuxi, CHAR_03 Gu Qinglan, CHAR_04 Jiang Ruoxi, CHAR_05 Xu Mingyue, CHAR_06 Tang Xinyi, CHAR_07 Zhou Yiran, and CHAR_08 Qin Wanqing. Preserve every woman's approved face, hairstyle, body proportions, and exact outfit.
+
+Show seven adult Chinese women gathered naturally in the VIP event area of a luxurious modern passenger ship. Shen Yuxi stands centrally in a fitted black dress, sleek black hair in a low bun, restrained silver accessories. Gu Qinglan stands near her in a burgundy dress with long loose black hair. Jiang Ruoxi wears her fitted crimson-red dress and high black ponytail. Xu Mingyue wears her ivory shirt and champagne skirt, long black half-up hair with soft bangs. Tang Xinyi is clearly an 18-year-old adult woman, wearing her ivory feminine shirt and champagne tailored trousers, long black half-up hair with soft bangs. Zhou Yiran wears a deep-teal fitted dress and high black ponytail. Qin Wanqing wears her dark-plum dress with long straight black hair and stands slightly apart.
+
+Wide cinematic group composition, elegant evening lighting, premium ship deck, glass railings, tasteful event decorations, realistic Chinese adult faces, sophisticated live-action drama aesthetic. Do not merge faces or change outfits. No extra copies of the women, no text, no logos, no watermark.
+```
+
+**Motion prompt**
+
+```
+Opening state: All seven women stand together in the VIP event area, naturally arranged with Shen Yuxi near the center and Qin Wanqing slightly apart.
+
+Subject movement: The women make small natural conversational movements. Shen Yuxi checks her phone. Gu Qinglan glances toward the event arrangements. Jiang Ruoxi rests one hand on the railing. Xu Mingyue adjusts her bracelet. Tang Xinyi looks toward the dessert area. Zhou Yiran watches her. Qin Wanqing quietly observes the deck.
+
+Camera movement: Begin with a balanced wide group shot. Slowly move laterally across the group, allowing each woman's approved appearance to remain recognizable.
+
+End state: The camera settles with Shen Yuxi and Gu Qinglan clearly visible near the center.
+```
+
+**Sound:** Elegant low-volume event music, quiet crowd chatter, ocean wind.
+
+**Continuity:** Keep all seven outfits and hairstyles exactly as approved.
+
+## **Clip 06: Shen Yuxi and Gu Qinglan**
+
+**E01_P01_C06**
+
+10 seconds
+
+**Purpose:** Establish Shen's authority and Gu's analytical nature.
+
+**Characters:** CHAR_02 Shen Yuxi, CHAR_03 Gu Qinglan.
+
+**Image prompt**
+
+```
+Use the approved CHAR_02 Shen Yuxi and CHAR_03 Gu Qinglan character references. Shen Yuxi is a 28-year-old Chinese woman with sleek black hair in a low bun, refined oval face, dark brown eyes, fitted black dress, and restrained silver accessories. Gu Qinglan is a 27-year-old Chinese woman with long loose black hair, refined slightly angular oval face, dark brown eyes, fitted burgundy dress, and minimal gold accessories. They stand beside each other in the VIP area of a luxurious passenger ship. Shen holds her smartphone and checks the event schedule. Gu stands beside her, composed and analytical. Medium two-shot, warm evening lighting, elegant deck softly blurred behind them, photorealistic cinematic Chinese drama. Preserve exact reference identities and clothing. No text, captions, or watermark.
+```
+
+**Motion prompt**
+
+```
+Opening state: Shen Yuxi looks at her smartphone. Gu Qinglan stands beside her, watching the event arrangements.
+
+Subject movement: Shen checks the time and speaks with controlled authority. Gu responds calmly while looking toward the event setup.
+
+Dialogue:
+SHEN YUXI: "The chairman's speech begins in twenty minutes. I don't want any delays."
+GU QINGLAN: "The schedule is fine. The guest list was updated this afternoon. The only remaining issue is the final inventory confirmation."
+
+Camera movement: Begin with a medium two-shot. Use a subtle push-in toward Shen during her line, then gently shift focus toward Gu during her response.
+
+End state: Gu looks toward the event arrangements while Shen continues holding her phone.
+```
+
+**Voice direction:** Shen speaks with measured authority. Gu speaks clearly, calmly, and analytically.
+
+**Sound:** Dialogue forward, event music low, subtle crowd ambience.
+
+**Continuity:** Shen retains her phone. No changes to clothing or hairstyles.
+
+## **Clip 07: Jiang Ruoxi and Xu Mingyue**
+
+**E01_P01_C07**
+
+10 seconds
+
+**Purpose:** Establish Jiang's boldness and Xu's composed teasing.
+
+**Characters:** CHAR_04 Jiang Ruoxi, CHAR_05 Xu Mingyue.
+
+**Image prompt**
+
+```
+Use the approved CHAR_04 Jiang Ruoxi and CHAR_05 Xu Mingyue reference images. Jiang Ruoxi is a 26-year-old Chinese woman with a high black ponytail, athletic graceful build, fitted crimson-red dress, and minimal silver accessories. Xu Mingyue is a 27-year-old Chinese woman with long black half-up hair, soft bangs, ivory and champagne outfit, champagne ribbon, and delicate silver accessories. They stand near a glass railing in the VIP area. Jiang looks confident and amused. Xu adjusts her silver bracelet with a composed, slightly teasing expression. Medium two-shot, warm golden evening lights, elegant ship background, photorealistic live-action Chinese drama. Preserve exact approved outfits and identities. No text or watermark.
+```
+
+**Motion prompt**
+
+```
+Opening state: Jiang Ruoxi stands casually near the railing. Xu Mingyue stands beside her, adjusting her bracelet.
+
+Subject movement: Jiang turns toward Xu with an amused smile and speaks. Xu gives her a small teasing response. Jiang smiles more broadly.
+
+Dialogue:
+JIANG RUXI: "You two can turn a celebration into a board meeting."
+XU MINGYUE: "Someone has to make sure everything works. If we leave it to you, the stage might collapse before the speech."
+JIANG RUXI: "At least it would be entertaining."
+
+Camera movement: Stable medium two-shot with a gentle push-in during Xu's response. Avoid abrupt cuts or unnecessary camera rotation.
+
+End state: Jiang smiles confidently while Xu gives her a small disapproving look.
+```
+
+**Sound:** Clear English dialogue, quiet celebration ambience, soft music.
+
+**Continuity:** Jiang's high ponytail and crimson dress remain unchanged. Xu retains her ivory/champagne outfit and bracelet.
+
+## **Clip 08: The cake discussion**
+
+**E01_P01_C08**
+
+10 seconds
+
+**Purpose:** Add warmth and individuality through Tang Xinyi and Zhou Yiran.
+
+**Characters:** CHAR_06 Tang Xinyi, CHAR_07 Zhou Yiran.
+
+**Image prompt**
+
+```
+Use the approved CHAR_06 Tang Xinyi and CHAR_07 Zhou Yiran reference images. Tang Xinyi is an 18-year-old adult Chinese woman, clearly young adult rather than childlike, with long black half-up hair, soft bangs, ivory feminine shirt, champagne tailored trousers, and minimal silver accessories. Zhou Yiran is a 27-year-old Chinese woman with sleek high black ponytail, refined oval face, dark brown eyes, deep-teal fitted dress, and minimal silver accessories. They stand together in the VIP event area, with a dessert table softly visible behind them. Tang looks toward the desserts with a charming, slightly playful expression. Zhou looks at her with mild amusement. Medium two-shot, elegant warm lighting, photorealistic cinematic Chinese drama. Preserve approved faces and clothing. No childlike styling, no text, no watermark.
+```
+
+**Motion prompt**
+
+```
+Opening state: Tang Xinyi looks toward the dessert table. Zhou Yiran stands beside her.
+
+Subject movement: Tang turns slightly toward Zhou and speaks with playful sincerity. Zhou glances at her and responds with mild amusement.
+
+Dialogue:
+TANG XINYI: "Can we discuss something more important? They have six kinds of cake, but I still haven't tried the chocolate one."
+ZHOU YIRAN: "You came here for the cake?"
+TANG XINYI: "I came for the company celebration. The cake is an important company benefit."
+
+Camera movement: Start in a medium two-shot. Gently push toward Tang during her first line, then hold both women in frame for the exchange.
+
+End state: Tang gives a small satisfied smile. Zhou looks amused.
+```
+
+**Sound:** Light dialogue, distant guests, quiet music. No exaggerated comedic sound effects.
+
+**Continuity:** Tang and Zhou remain in their approved outfits. Dessert table stays in the background.
+
+## **Clip 09: Qin Wanqing notices the staff**
+
+**E01_P01_C09**
+
+10 seconds
+
+**Purpose:** Establish Qin's observant personality and the group's attitude toward employees.
+
+**Characters:** CHAR_02 Shen Yuxi, CHAR_03 Gu Qinglan, CHAR_08 Qin Wanqing.
+
+**Image prompt**
+
+```
+Use the approved CHAR_02 Shen Yuxi, CHAR_03 Gu Qinglan, and CHAR_08 Qin Wanqing character references. Shen Yuxi wears her fitted black dress with sleek low bun and silver accents. Gu Qinglan wears her fitted burgundy dress with long loose black hair. Qin Wanqing wears her dark-plum dress with long straight black hair and slightly off-center part. Qin stands slightly apart, looking toward busy staff members in the distance. Shen and Gu stand nearby. Medium-wide cinematic composition, VIP passenger ship deck, elegant warm lighting, softly visible staff working in the background, photorealistic live-action Chinese drama. Preserve exact identities and clothing. No text, captions, or watermark.
+```
+
+**Motion prompt**
+
+```
+Opening state: Qin Wanqing watches the busy staff area. Shen Yuxi and Gu Qinglan stand nearby.
+
+Subject movement: Qin quietly comments on the staff. Shen turns her gaze toward the workers and responds firmly. Gu glances toward the staff area and adds a more considerate observation.
+
+Dialogue:
+QIN WANQING: "The staff seem unusually busy tonight."
+SHEN YUXI: "They are responsible for making this event successful. They should be prepared."
+GU QINGLAN: "The event team has been working since morning. Most of them probably haven't had a proper break."
+
+Camera movement: Begin over Qin's shoulder toward the distant staff. Slowly shift focus to Shen and Gu as they respond. Keep all three faces natural and consistent.
+
+End state: Gu looks toward the staff area with a thoughtful expression.
+```
+
+**Sound:** Dialogue, subdued event music, distant staff activity.
+
+**Continuity:** Qin remains slightly apart from the group. Shen retains her phone if visible.
+
+## **Clip 10: Lin Feng crosses the VIP area**
+
+**E01_P01_C10**
+
+10 seconds
+
+**Purpose:** Connect Lin Feng's work to the women's social world.
+
+**Characters:** CHAR_01 Lin Feng, CHAR_06 Tang Xinyi, other women may be distant background figures.
+
+**Image prompt**
+
+```
+Use the approved CHAR_01 Lin Feng and CHAR_06 Tang Xinyi character reference images. Lin Feng, 27, wears his faded pale gray-blue button-up shirt, charcoal trousers, and inexpensive dark shoes. He carries a closed event supply box while walking through the edge of the VIP event area. Tang Xinyi, an 18-year-old adult Chinese woman with approved long black half-up hair, soft bangs, ivory shirt, and champagne trousers, stands with Zhou Yiran nearby and notices him crossing in the background. The luxurious ship deck is warmly illuminated, with glass railings and elegant guests. Cinematic medium-wide composition with Lin Feng clearly visible and Tang in the foreground or middle ground. Photorealistic live-action drama. Preserve both identities. No text or watermark.
+```
+
+**Motion prompt**
+
+```
+Opening state: Lin Feng walks across the outer edge of the VIP area carrying a closed supply box. Tang Xinyi stands with Zhou Yiran and notices him.
+
+Subject movement: Lin Feng continues working without approaching the women. Tang follows him briefly with her eyes and turns toward Zhou.
+
+Camera movement: Begin with Lin Feng crossing the frame in a medium-wide view. Gently pan to include Tang's reaction without losing the spatial relationship.
+
+End state: Lin Feng exits the immediate foreground while Tang remains looking in his direction.
+```
+
+**Sound:** Footsteps, soft event ambience, no additional dialogue required.
+
+**Continuity:** Lin Feng's box is closed. He is still clean and uninjured.
+
+## **Clip 11: A brief observation**
+
+**E01_P01_C11**
+
+10 seconds
+
+**Purpose:** Show Tang's empathy and Zhou's directness.
+
+**Characters:** CHAR_06 Tang Xinyi, CHAR_07 Zhou Yiran.
+
+**Image prompt**
+
+```
+Use the approved CHAR_06 Tang Xinyi and CHAR_07 Zhou Yiran character references. Tang Xinyi, an 18-year-old adult Chinese woman with long black half-up hair and soft bangs, wears her ivory feminine shirt and champagne tailored trousers. Zhou Yiran, 27, wears her deep-teal fitted dress and sleek high black ponytail. They stand near the VIP area, looking toward the staff table in the distance. Tang has a thoughtful, slightly concerned expression. Zhou looks toward her with a straightforward expression. Medium close two-shot, warm evening light, realistic facial expressions, photorealistic Chinese live-action drama. Preserve the approved appearances and adult age presentation. No captions or watermark.
+```
+
+**Motion prompt**
+
+```
+Opening state: Tang Xinyi looks toward the staff table. Zhou Yiran stands beside her.
+
+Subject movement: Tang speaks quietly, observing Lin Feng's workload. Zhou thinks for a moment and responds with a simple identification.
+
+Dialogue:
+TANG XINYI: "Isn't that the employee from the administration office?"
+ZHOU YIRAN: "Lin Feng, I think."
+TANG XINYI: "He looks like he's been working all day."
+
+Camera movement: Hold a medium two-shot. Use a slight push-in toward Tang as she speaks, then return to both women.
+
+End state: Tang looks briefly toward Lin Feng's direction. Zhou remains beside her.
+```
+
+**Sound:** Soft dialogue, subdued crowd, gentle music.
+
+**Continuity:** No change in either woman's position or costume beyond natural small movements.
+
+## **Clip 12: Back to work**
+
+**E01_P01_C12**
+
+10 seconds
+
+**Purpose:** Reinforce Shen Yuxi's authority and Lin Feng's position.
+
+**Characters:** CHAR_01 Lin Feng, CHAR_02 Shen Yuxi, other women in background if composition permits.
+
+**Image prompt**
+
+```
+Use the approved CHAR_01 Lin Feng and CHAR_02 Shen Yuxi character references. Lin Feng, a lean 27-year-old Chinese man in a faded pale gray-blue button-up shirt and charcoal trousers, is visible near the staff area with his clipboard. Shen Yuxi, a refined 28-year-old Chinese woman with sleek black hair in a low bun, fitted black dress, and restrained silver accessories, stands in the VIP area holding her smartphone. The distance between them should be clear, showing the difference between the VIP gathering and staff work area. Elegant modern passenger ship deck, warm evening light, cinematic wide composition, photorealistic live-action Chinese drama. Preserve exact identities and outfits. No text or watermark.
+```
+
+**Motion prompt**
+
+```
+Opening state: Shen Yuxi stands with the other women in the VIP area. Lin Feng is visible near the staff table.
+
+Subject movement: Shen briefly glances toward Lin Feng and speaks in a firm, matter-of-fact tone. Lin Feng does not approach her. He simply continues his assigned work.
+
+Dialogue:
+SHEN YUXI: "He is assigned to the event team. Make sure the arrangements are completed."
+
+Camera movement: Begin with Shen in a medium shot, then gently widen to reveal Lin Feng in the distant staff area.
+
+End state: Shen returns her attention to her phone. Lin Feng continues working.
+```
+
+**Sound:** Shen's dialogue, distant event music, crowd ambience.
+
+**Continuity:** Lin Feng remains separate from the VIP group. The clipboard remains with him.
+
+# **5. Scene 3: A Small Irregularity**
+
+**Scene duration:** 60 seconds\
+**Location:** `LOC_SHIP_03`\
+**Time:** Evening
+
+## **Clip 13: The inventory check**
+
+**E01_P01_C13**
+
+10 seconds
+
+**Purpose:** Show Lin Feng's careful working habits.
+
+**Characters:** CHAR_01 Lin Feng.
+
+**Image prompt**
+
+```
+Use the approved CHAR_01 Lin Feng reference image. Lin Feng is a 27-year-old Chinese man with lean build, neat short black hair, clean-shaven face, faded pale gray-blue button-up shirt with sleeves unrolled, dark charcoal trousers, and inexpensive dark shoes. He stands at a practical staff document table inside a narrow modern passenger ship service corridor. A clipboard with inventory papers and a black pen are on the table. Two closed event supply boxes are nearby. Brushed-metal wall panels, storage cabinets, practical overhead white lighting, realistic utilitarian environment. Medium shot, focused expression, photorealistic live-action Chinese drama. No readable random writing, no logos, no watermark.
+```
+
+**Motion prompt**
+
+```
+Opening state: Lin Feng stands at the document table holding his clipboard and inventory papers.
+
+Subject movement: He checks the inventory line by line, moving his finger down the page. He pauses briefly to compare two sheets, then continues reading aloud quietly.
+
+Dialogue:
+LIN FENG: "One projector... two wireless microphones... six sealed equipment cases..."
+
+Camera movement: Slow controlled push-in from a medium shot toward the clipboard and Lin Feng's focused face. Keep the document text indistinct except for the later specified duplicated entry.
+
+End state: Lin Feng turns to the next page and begins to stop at an unusual entry.
+```
+
+**Sound:** Paper movement, pen contact, quiet ship machinery, distant celebration music muffled through the door.
+
+**Continuity:** Clipboard, papers, and black pen are present. Boxes remain closed.
+
+## **Clip 14: The duplicated number**
+
+**E01_P01_C14**
+
+10 seconds
+
+**Purpose:** Introduce the inventory irregularity that triggers He Qiming's concern.
+
+**Characters:** CHAR_01 Lin Feng.
+
+**Image prompt**
+
+```
+Use the approved CHAR_01 Lin Feng reference image. Close cinematic view of Lin Feng at the service-area document table, his face and hands visible. He wears the same faded pale gray-blue button-up shirt and charcoal trousers. He studies two inventory entries on the clipboard. The document contains two repeated security seal numbers with visibly different quantity entries. Keep all other writing small and indistinct, with no unrelated readable text. Lin Feng's expression changes from concentration to mild concern. Practical overhead corridor lighting, photorealistic paper texture, realistic hands, shallow depth of field, live-action Chinese drama. No added logos or watermark.
+```
+
+**Motion prompt**
+
+```
+Opening state: Lin Feng studies the inventory sheet closely.
+
+Subject movement: His finger stops at the first entry. He compares it with the second entry and notices the repeated seal number with different quantities. His eyebrows tighten slightly.
+
+Dialogue:
+LIN FENG: "That's strange."
+
+Camera movement: Begin with a close view of the inventory page, then rack focus toward Lin Feng's concerned expression. Keep the duplicated entry consistent and avoid changing the paper layout.
+
+End state: Lin Feng reaches for the black pen and prepares to mark the two entries.
+```
+
+**Sound:** Soft paper movement, pen handling, subtle suspense tone beginning very quietly.
+
+**Continuity:** The duplicated seal number is the same on both entries. Do not add extra marks or change the quantities between frames.
+
+## **Clip 15: He Qiming appears**
+
+**E01_P01_C15**
+
+10 seconds
+
+**Purpose:** Introduce He Qiming's controlled, watchful presence.
+
+**Characters:** CHAR_01 Lin Feng, ANT_01 He Qiming.
+
+**Image prompt**
+
+```
+Use the approved CHAR_01 Lin Feng reference image for Lin Feng. He stands at the service-area document table with his inventory clipboard. Introduce ANT_01 He Qiming as a middle-aged Chinese male senior event-security manager wearing a neat dark formal security-management suit, clean professional appearance, controlled expression, and tidy short black hair. He stands in the open doorway behind Lin Feng, looking toward the document table. Narrow modern passenger ship service corridor with brushed-metal surfaces and practical overhead white lighting. Medium over-the-shoulder composition, Lin Feng in foreground and He Qiming clearly visible in the doorway. Photorealistic live-action Chinese drama. No text, logos, or watermark.
+```
+
+**Motion prompt**
+
+```
+Opening state: Lin Feng stands at the table examining the marked inventory entries. He Qiming appears in the doorway behind him.
+
+Subject movement: He Qiming enters one step and asks whether there is a problem. Lin Feng turns his head and upper body toward him.
+
+Dialogue:
+HE QIMING: "Is there a problem?"
+
+Camera movement: Begin behind Lin Feng with He Qiming in the doorway. Slowly push toward He Qiming as he speaks, then hold both men in a balanced frame.
+
+End state: Lin Feng faces He Qiming, holding the clipboard.
+```
+
+**Sound:** Quiet footsteps, low ship machinery, muffled celebration music, clear dialogue.
+
+**Continuity:** Lin Feng still holds the clipboard. He Qiming has not touched it yet.
+
+## **Clip 16: Lin Feng explains the discrepancy**
+
+**E01_P01_C16**
+
+10 seconds
+
+**Purpose:** Establish the exact information He Qiming learns.
+
+**Characters:** CHAR_01 Lin Feng, ANT_01 He Qiming.
+
+**Image prompt**
+
+```
+Use the approved CHAR_01 Lin Feng reference image. Show Lin Feng at the document table, wearing his faded pale gray-blue button-up shirt and charcoal trousers, holding an inventory clipboard. He Qiming, a middle-aged Chinese male event-security manager in a neat dark formal suit, stands opposite him and looks at the paper. Lin Feng points to two entries on the clipboard. The duplicated security seal number is visible twice with different quantity entries. Medium close two-shot, practical overhead service corridor lighting, realistic expressions, photorealistic cinematic live-action Chinese drama. Preserve both character identities. No extra people, no readable unrelated text, no watermark.
+```
+
+**Motion prompt**
+
+```
+Opening state: Lin Feng holds the clipboard and points to the two inconsistent entries. He Qiming stands opposite him.
+
+Subject movement: Lin Feng calmly explains the problem. He Qiming looks down at the document and asks which entries. Lin Feng points again.
+
+Dialogue:
+LIN FENG: "I'm checking the event inventory. These two entries have the same seal number, but the quantities don't match."
+HE QIMING: "Which entries?"
+
+Camera movement: Use a stable medium two-shot, followed by a controlled close view of the clipboard. Return focus to He Qiming's face as he studies the page.
+
+End state: He Qiming looks down at the two marked entries.
+```
+
+**Voice direction:** Lin Feng speaks carefully and factually. He Qiming sounds professional and neutral.
+
+**Sound:** Clear dialogue, paper movement, quiet mechanical ambience.
+
+**Continuity:** The clipboard remains in Lin Feng's hands until He Qiming takes it in the next clip.
+
+## **Clip 17: Leave it with me**
+
+**E01_P01_C17**
+
+10 seconds
+
+**Purpose:** He Qiming dismisses Lin Feng and takes control of the evidence.
+
+**Characters:** CHAR_01 Lin Feng, ANT_01 He Qiming.
+
+**Image prompt**
+
+```
+Use the approved CHAR_01 Lin Feng reference image and preserve the previously established appearance of ANT_01 He Qiming, a middle-aged Chinese event-security manager in a dark formal suit. He Qiming is taking the inventory clipboard from Lin Feng at the staff document table. Lin Feng looks slightly hesitant but remains polite. The duplicated inventory entries are on the clipboard. Narrow brushed-metal service corridor, practical white overhead lighting, cinematic medium two-shot, realistic hands and prop interaction, photorealistic live-action Chinese drama. No text, captions, or watermark.
+```
+
+**Motion prompt**
+
+```
+Opening state: He Qiming studies the clipboard held by Lin Feng.
+
+Subject movement: He Qiming tells Lin Feng the discrepancy is probably a clerical error and takes the clipboard from him. Lin Feng asks whether he should report it to the event supervisor. He Qiming tells him he will handle it and instructs him to return to the event deck. Lin Feng hesitates, then agrees.
+
+Dialogue:
+HE QIMING: "It is probably a clerical error. Don't worry about it."
+LIN FENG: "Should I report it to the event supervisor?"
+HE QIMING: "I'll handle it. You have other duties to finish."
+LIN FENG: "All right."
+
+Camera movement: Begin with a medium two-shot. Keep the clipboard visible as it changes hands. Slowly push in on Lin Feng's brief hesitation.
+
+End state: He Qiming holds the clipboard. Lin Feng turns toward the corridor exit.
+```
+
+**Sound:** Dialogue, paper movement, soft footsteps.
+
+**Continuity:** The clipboard and marked inventory documents are now held by He Qiming. Lin Feng no longer carries them.
+
+## **Clip 18: A polite smile disappears**
+
+**E01_P01_C18**
+
+10 seconds
+
+**Purpose:** End Part 1 with a quiet suspense hook.
+
+**Characters:** ANT_01 He Qiming.
+
+**Image prompt**
+
+```
+Use the established appearance of ANT_01 He Qiming, a middle-aged Chinese male senior event-security manager with neat short black hair, professional dark formal suit, and controlled facial features. He stands alone inside the narrow modern passenger ship service corridor, holding Lin Feng's inventory clipboard. He looks down at the two marked entries on the paper. His previously polite expression has disappeared, replaced by a cold, calculating stare. Brushed-metal corridor walls, practical overhead white lighting, document table in the background, cinematic close-medium composition, photorealistic live-action Chinese suspense drama. No other characters, no readable unrelated text, no captions, no watermark.
+```
+
+**Motion prompt**
+
+```
+Opening state: He Qiming stands alone at the document table holding the inventory clipboard. Lin Feng has already left the corridor.
+
+Subject movement: He Qiming looks down at the two marked inventory entries. He pauses, closes the clipboard slowly, and his polite expression fades into a cold, calculating look.
+
+Camera movement: Begin with a close view of the clipboard and He Qiming's hands. Slowly tilt upward toward his face. Finish with a controlled close-up of his expression. No sudden zoom.
+
+Timing: Slow, deliberate movement over approximately 10 seconds.
+
+End state: He Qiming holds the closed clipboard against his side and stares toward the corridor exit.
+
+Do not show the necklace, do not show a planted object, and do not reveal the later accusation in this clip.
+```
+
+**Sound:** Paper closing, quiet ship machinery, muffled celebration music. Add a restrained original suspense note at the end.
+
+**Continuity:** He Qiming retains the clipboard. Lin Feng has left. The inventory discrepancy is still unresolved.
+
+# **6. Audio and editing direction**
+
+### **Music progression**
+
+| Clips | Music direction                                |
+| ----- | ---------------------------------------------- |
+| 01–04 | Elegant, restrained celebration instrumental   |
+| 05–08 | Warm, sophisticated social atmosphere          |
+| 09–12 | Lightly subdued, with subtle character tension |
+| 13–17 | Quiet investigative suspense                   |
+| 18    | Brief, restrained suspense sting               |
+
+Use original or properly licensed music. Do not imitate a recognizable film or television soundtrack.
+
+### **Sound effects**
+
+- Ship ambience: gentle ocean, low engine hum, occasional wind.
+- Event ambience: distant conversations, footsteps, tableware, soft music.
+- Service corridor: quieter mechanical hum, paper movement, pen contact, footsteps.
+- Dialogue: clean and intelligible, with minimal background music underneath.
+
+**Voice consistency:** The approved character voices should be tracked in the Voice Bible. If native generated dialogue cannot preserve reliable speaker identity, generate the visual clips without dialogue and add the recorded character lines separately during editing. Do not allow the generator to assign a female voice to a male character or swap speakers.
+
+### **Editing order**
+
+All clips are in screenplay order.
+
+| Order | Clip ID     | Target   |
+| ----- | ----------- | -------- |
+| 1     | E01_P01_C01 | 10s      |
+| 2     | E01_P01_C02 | 10s      |
+| 3     | E01_P01_C03 | 10s      |
+| 4     | E01_P01_C04 | 10s      |
+| 5     | E01_P01_C05 | 10s      |
+| 6     | E01_P01_C06 | 10s      |
+| 7     | E01_P01_C07 | 10s      |
+| 8     | E01_P01_C08 | 10s      |
+| 9     | E01_P01_C09 | 10s      |
+| 10    | E01_P01_C10 | 10s      |
+| 11    | E01_P01_C11 | 10s      |
+| 12    | E01_P01_C12 | 10s      |
+| 13    | E01_P01_C13 | 10s      |
+| 14    | E01_P01_C14 | 10s      |
+| 15    | E01_P01_C15 | 10s      |
+| 16    | E01_P01_C16 | 10s      |
+| 17    | E01_P01_C17 | 10s      |
+| 18    | E01_P01_C18 | 10s      |
+|       | **Total**   | **180s** |
+
+# **7. Continuity Ledger: Part 1**
+
+
+
+Screenplay locked
+
+Generated clips not yet reviewed
+
+
+
+| Item                  | Approved end state                                              |
+| --------------------- | --------------------------------------------------------------- |
+| Lin Feng              | At the end of the part, has left the staff service corridor     |
+| Lin Feng's outfit     | Clean faded pale gray-blue shirt, charcoal trousers, dark shoes |
+| Lin Feng's condition  | No injuries, no dirt, no wetness                                |
+| Shen Yuxi             | Remains on the VIP event deck                                   |
+| Other six women       | Remain on or near the VIP event area                            |
+| He Qiming             | Alone in the staff corridor                                     |
+| Clipboard             | Held by He Qiming                                               |
+| Inventory sheets      | Inside the clipboard                                            |
+| Duplicated seal entry | Marked by Lin Feng                                              |
+| Event boxes           | Remain near the staff table                                     |
+| Necklace              | Not yet introduced or shown                                     |
+| Ship condition        | Normal, calm evening voyage                                     |
+| Weather               | Calm evening                                                    |
+| System                | Not activated                                                   |
+| Island                | Not shown                                                       |
+
+### **Open production risks**
+
+1. The exact appearance of the ship's decks and service corridor has not yet been approved through reference images.
+2. Small generated writing on inventory documents can change between clips. Use a consistent generated document reference if readable detail becomes important.
+3. Seven-woman group shots may alter faces or clothing. Use all seven approved reference images and inspect the result before continuing.
+4. Dialogue timing may need adjustment during editing.
+5. The actual generated final frame is more important than the planned final frame. If a clip ends differently, update the next clip's starting prompt to match.
+
+## **8. Generation and review checklist**
+
+Before generating, check the relevant references and settings:
+
+- Attach the approved character references for every visible principal character.
+- Use one consistent ship environment design for all shipboard clips.
+- Keep Lin Feng's clothing and appearance unchanged.
+- Keep all seven women visually distinct.
+- Check Tang Xinyi's adult appearance and age presentation.
+- Check the clipboard handoff in Clips 16–17.
+- Keep the duplicated seal number consistent.
+- Do not introduce the necklace early.
+- Do not reveal the sabotage.
+- Check dialogue speaker attribution and pronunciation.
+- Review each actual generated clip before building on it.
+
+**Generation status:** Not generated. These are copy-ready prompts for your external workflow, not claims that Google Flow has been operated.
+
+## **Part 1: Production approval**
+
+The screenplay is locked, but the production package still needs your review. You can approve it as written or request changes to any clip, prompt, camera movement, or dialogue instruction.
+
+**After the production package is approved**, we will lock Part 1's complete production records and move to Episode 1, Part 2: *The Hidden Frame-Up*.
+
+### **PROJECT STATUS**
+
+- **Project:** Lord of the Deserted Island
+- **Format:** Ongoing episodic survival drama
+- **Current stage:** Episode 1, Part 1 production package
+- **Approved decisions:** Part 1 screenplay; multipart workflow; 14-minute episode target; screenplay approval before visual prompts
+- **Open questions:** Approval of production package; ship environment reference design; final aspect ratio
+- **Continuity risks:** Seven-character visual consistency; clipboard handoff; repeated inventory seal number; actual clip end-frame differences
+- **Next recommended action:** Review and approve the Part 1 production package before beginning Part 2.

@@ -1,0 +1,98 @@
+# LOC_09 | INLAND EXPEDITION ROUTE
+**Location Reference Prompt — Version 1.0**
+
+Create a professional cinematic location reference sheet and consistency sheet for **LOC_09 | Inland Expedition Route** in *Lord of the Deserted Island*.
+
+## 1. Core Location Concept
+
+A long, difficult natural route passing through the dense interior of a remote tropical island. The route connects familiar forest terrain to deeper, less-explored areas.
+
+It is formed by uneven ground, narrow trails, exposed roots, rocks, natural slopes, thick vegetation, and occasional clearings.
+
+The route should communicate exploration, physical difficulty, uncertainty, and danger.
+
+Do not establish exact distances or directions relative to other locations. The final island-wide geography will be planned separately.
+
+## 2. Required Six Reference Views
+
+**VIEW 1 — Wide Establishing View**  
+A cinematic view of the main inland trail disappearing into dense tropical forest.
+
+**VIEW 2 — Narrow Forest Passage**  
+A tight section of trail surrounded by thick vegetation, roots, and trees, with limited visibility ahead.
+
+**VIEW 3 — Rocky Uphill Section**  
+An uneven ascending path with exposed rocks, roots, and natural obstacles.
+
+**VIEW 4 — Lowland and Wet Terrain**  
+A difficult section containing damp soil, shallow puddles, fallen leaves, and dense tropical plants.
+
+**VIEW 5 — Natural Clearing**  
+A small clearing along the route, surrounded by forest, with enough open ground for characters to pause or observe their surroundings.
+
+**VIEW 6 — Elevated Route Overview**  
+An elevated view showing the winding trail, surrounding vegetation, changes in terrain, and recognizable natural landmarks.
+
+## 3. Visual Design
+
+- Dense tropical forest.
+- Narrow, naturally formed trails.
+- Uneven earth, exposed roots, and rocks.
+- Natural uphill and downhill sections.
+- Damp soil and occasional shallow puddles.
+- Fallen branches and leaf-covered ground.
+- Thick vegetation that partially blocks visibility.
+- Natural daylight filtered through the canopy.
+- Realistic cinematic environmental detail.
+
+The route must look natural and unconstructed.
+
+## 4. Top-Down Location Map
+
+Include a clearly labeled local route map showing:
+- Main trail.
+- Narrow forest passage.
+- Rocky uphill section.
+- Wet terrain section.
+- Natural clearing.
+- Recognizable trees, rocks, or other natural landmarks.
+- Direction of the route through the illustrated area.
+
+Do not assign exact island-wide coordinates or connect this route to other established locations without an approved island map.
+
+## 5. Compact Consistency Guide
+
+Include:
+- Key terrain features.
+- Main trail shape.
+- Vegetation and ground cover.
+- Natural landmarks.
+- Elevation changes.
+- Lighting and environmental atmosphere.
+- Top-down route layout.
+- Strict continuity rules.
+
+## 6. Strict Continuity Rules
+
+1. Preserve the same main trail and its recognizable bends.
+2. Keep the rocky uphill section and wet terrain visually distinct.
+3. Maintain the natural clearing in the same position.
+4. Preserve recognizable trees, rocks, and vegetation.
+5. Keep the route natural, without paved roads or modern construction.
+6. Do not add characters, animals, vehicles, or story-event props.
+7. Do not introduce unexplained structures or reveal the island mystery.
+8. Maintain consistent tropical vegetation, terrain, and lighting.
+9. Do not change the route's layout between reference views.
+
+## 7. Image Quality and Presentation
+
+Create one professional, high-resolution cinematic reference sheet with six clearly numbered views, a top-down route map, and a compact consistency guide.
+
+Use realistic tropical environments, natural lighting, detailed vegetation, believable terrain, and strong visual continuity.
+
+**Production purpose:** This location will support inland exploration, survival journeys, discoveries, and future island-story developments.
+
+**Asset ID:** LOC_09  
+**Asset Name:** Inland Expedition Route  
+**Version:** 1.0  
+**Status:** Proposed reference prompt, awaiting approval

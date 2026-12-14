@@ -1,0 +1,13 @@
+System registry
+
+ID: SYS_01 · Working label: Survival System
+Mechanics open for design
+ESTABLISHED RULES
+- The system assigns Lin Feng exactly 20 main tasks across 20 episodes.
+- Each task must be completed in its assigned episode.
+- Tasks 1–5 are easy.
+- Tasks 6–20 are difficult.
+- Separate comedy tasks can be assigned outside the 20 main tasks.
+- Comedy tasks target Lin Feng alone and must not involve the seven women before they return home.
+- The system eventually informs Lin Feng that seven ships are coming.
+- The system cannot eliminate all danger, provide unlimited resources or answer every mystery.

@@ -1,0 +1,76 @@
+# LOC_21 | EAST SLOPE ROCKY WOODLAND
+## LOCATION REFERENCE SHEET PROMPT — VERSION 1.0
+
+Create a professional cinematic environment consistency reference sheet for **LOC_21 | East Slope Rocky Woodland**, a rugged tropical woodland area on a remote island.
+
+### 1. Core Environment Design
+
+Show an uneven tropical hillside with exposed rocks, shallow soil, scattered mature trees, dense vegetation, exposed roots, fallen branches, and natural forest ground cover.
+
+Some parts of the slope should have sparse vegetation because of the rocky ground. Other sections should contain thicker tropical plants and trees.
+
+Include naturally fallen timber and broken branches beneath the trees. The terrain should look difficult to walk across and suitable for scenes involving careful timber gathering.
+
+The environment must feel natural, remote, humid, and rugged.
+
+### 2. Six Required Reference Views
+
+**VIEW 1 — Wide Establishing View**  
+Show the eastern woodland hillside, scattered trees, exposed rocks, and surrounding tropical vegetation.
+
+**VIEW 2 — Rocky Hillside Ground**  
+Show uneven rocky soil, exposed stones, shallow earth, roots, and sparse vegetation.
+
+**VIEW 3 — Woodland Timber Area**  
+Show mature trees, naturally fallen branches, and scattered deadwood beneath the trees.
+
+**VIEW 4 — Dense Vegetation Section**  
+Show a thicker section of tropical woodland with broad-leaf plants, roots, shrubs, and limited visibility.
+
+**VIEW 5 — Natural Rocky Clearing**  
+Show a small open area surrounded by trees and vegetation, with exposed ground and scattered stones.
+
+**VIEW 6 — Elevated Environmental Overview**  
+Show the overall local hillside, tree distribution, rocky sections, vegetation patches, and natural walking routes.
+
+### 3. Local Top-Down Layout Map
+
+Include a simple top-down map of this location only. Label:
+- Rocky hillside section
+- Main woodland area
+- Scattered mature trees
+- Fallen timber area
+- Dense vegetation section
+- Natural rocky clearing
+- Uneven forest paths
+
+Do not connect this map to other established island locations or invent exact island-wide distances and directions.
+
+### 4. Visual Consistency Guide
+
+Include small visual samples for:
+- Exposed rocky ground
+- Shallow forest soil
+- Mature tropical tree trunks
+- Fallen branches and timber
+- Dense tropical undergrowth
+- Exposed roots and natural forest paths
+
+### 5. Strict Continuity Rules
+
+- Preserve the recognizable hillside shape, major rock formations, tree distribution, and local terrain.
+- Keep the rocky ground visually dominant in the exposed sections.
+- Fallen branches and timber must look naturally scattered, not neatly stacked.
+- Do not depict a cultivated forest, timber plantation, or managed logging site.
+- Do not add buildings, roads, fences, machinery, sawmills, or artificial structures.
+- Do not include people, animals, tools, or movable props.
+- Keep this location distinct from LOC_18 | West Slope Trap Zone and LOC_19 | North Slope Foraging Grounds.
+- Do not establish exact island-wide geography.
+
+### 6. Presentation Requirements
+
+Create one clean, professional environment reference sheet containing all six views, a readable local top-down map, and a compact visual consistency guide.
+
+Use realistic cinematic environmental concept art, believable tropical terrain, natural colors, detailed rock and tree textures, and consistent geography across every view.
+
+The final sheet must function as a reusable location reference for future AI-generated film scenes.

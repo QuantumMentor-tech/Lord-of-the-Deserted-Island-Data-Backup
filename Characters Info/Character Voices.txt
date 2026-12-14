@@ -1,0 +1,10 @@
+Voice ID	Character	Proposed voice direction	Status
+VOICE_01	Lin Feng	Adult male voice; controlled delivery, dry humor and credible anger under pressure	Proposed
+VOICE_02	Shen Yuxi	Adult female voice; composed, precise and authoritative	Proposed
+VOICE_03	Gu Qinglan	Adult female voice; measured, analytical and economical	Proposed
+VOICE_04	Jiang Ruoxi	Adult female voice; assertive, energetic and competitive	Proposed
+VOICE_05	Xu Mingyue	Adult female voice; clear, deliberate and restrained	Proposed
+VOICE_06	Tang Xinyi	Adult female voice; expressive, socially agile and witty	Proposed
+VOICE_07	Zhou Yiran	Adult female voice; direct, firm and action-oriented	Proposed
+VOICE_08	Qin Wanqing	Adult female voice; quiet, observant and carefully articulated	Proposed
+VOICE_09+	System voice and future recurring characters	To be defined	Open

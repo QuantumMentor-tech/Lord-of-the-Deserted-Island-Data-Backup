@@ -1,0 +1,75 @@
+# LOC_20 | EAST BAY LOOKOUT POINT
+## LOCATION REFERENCE SHEET PROMPT — VERSION 1.0
+
+Create a professional cinematic environment consistency reference sheet for **LOC_20 | East Bay Lookout Point**, a natural coastal observation area on a remote tropical island.
+
+### 1. Core Environment Design
+
+Show a naturally elevated coastal area overlooking a broad section of ocean and a nearby bay. The terrain should include weathered rocks, uneven ground, low coastal vegetation, patches of grass, and scattered tropical plants.
+
+The lookout must provide a clear view toward the open water and the bay entrance. Include a naturally open patch of ground where survivors could stand and observe distant vessels.
+
+Include one small natural area suitable for a temporary signal fire. Do not depict a permanent beacon, tower, lighthouse, or constructed lookout platform.
+
+The atmosphere should feel exposed, quiet, remote, and important for survival. The sea should be visible beyond the rocky coastline.
+
+### 2. Six Required Reference Views
+
+**VIEW 1 — Wide Establishing View**  
+Show the full natural lookout area, surrounding coastal vegetation, rocky ground, and ocean horizon.
+
+**VIEW 2 — Ocean Observation View**  
+Show the viewpoint from the lookout facing the open sea. Clearly establish the visible water area and distant horizon.
+
+**VIEW 3 — Bay Entrance View**  
+Show the visible bay and its natural entrance from the elevated observation position. Keep the coastal geography believable.
+
+**VIEW 4 — Natural Signal Area**  
+Show a small open patch of rocky ground suitable for a temporary smoke signal fire. Do not add a permanent fire pit or artificial signal equipment.
+
+**VIEW 5 — Coastal Approach Path**  
+Show the natural walking route leading toward the lookout, with uneven stones, low vegetation, and exposed coastal terrain.
+
+**VIEW 6 — Elevated Environmental Overview**  
+Show the local lookout terrain, open observation area, approach path, coastline, and visible bay. Make the local layout understandable.
+
+### 3. Local Top-Down Layout Map
+
+Include a simple top-down map of this location only. Label:
+- Main observation area
+- Open ocean viewpoint
+- Visible bay entrance
+- Natural signal area
+- Coastal approach path
+- Rocky ground
+- Low coastal vegetation
+
+Do not connect this map to other established island locations or invent exact island-wide distances and directions.
+
+### 4. Visual Consistency Guide
+
+Include small reference samples for:
+- Weathered coastal rocks
+- Low coastal vegetation
+- Open ocean horizon
+- Visible bay entrance
+- Natural observation ground
+- Temporary signal-fire area
+
+### 5. Strict Continuity Rules
+
+- Preserve the recognizable coastal outline, observation area, approach path, and visible bay across all views.
+- The lookout must remain a natural location without permanent structures.
+- Do not add a lighthouse, tower, building, dock, pier, road, or artificial platform.
+- Do not include boats, ships, people, flags, smoke, or signal equipment in the reference sheet.
+- A temporary signal fire may be introduced later as a movable story setup.
+- Keep this location distinct from LOC_13 | East-End Sheltered Cove. Do not merge their local maps.
+- Do not establish exact island-wide geography or the precise distance between the two locations.
+
+### 6. Presentation Requirements
+
+Create one clean, professional environment reference sheet with six consistent views, a readable local top-down map, and a compact visual consistency guide.
+
+Use realistic cinematic environmental concept art, natural tropical coastal colors, believable rock textures, detailed vegetation, and consistent geography across every view.
+
+The final sheet must function as a reusable location reference for future AI-generated film scenes.

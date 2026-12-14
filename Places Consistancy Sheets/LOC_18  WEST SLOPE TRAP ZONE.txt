@@ -1,0 +1,77 @@
+# LOC_18 | WEST SLOPE TRAP ZONE
+## LOCATION REFERENCE SHEET PROMPT — VERSION 1.0
+
+Create a professional cinematic environment consistency reference sheet for **LOC_18 | West Slope Trap Zone**, a rugged forested slope on a remote tropical island. This location is used for tracking dangerous wildlife, setting survival traps, and navigating hazardous rocky terrain.
+
+### 1. Core Environment Design
+
+Show a natural tropical hillside with uneven ground, exposed roots, large weathered rocks, damp soil, fallen branches, and dense vegetation.
+
+Include narrow animal trails winding through the slope. Some sections should be muddy, while others should have loose stones and exposed rock.
+
+Include one naturally formed rocky crevice between large rock formations. It should be deep and narrow enough to create a dangerous situation for someone who slips or becomes trapped, but it must remain a believable natural feature.
+
+The environment should feel isolated, difficult to navigate, and potentially dangerous. Vegetation should partly block visibility and create natural hiding places.
+
+### 2. Six Required Reference Views
+
+**VIEW 1 — Wide Establishing View**  
+Show the rugged forested hillside, uneven terrain, dense vegetation, scattered rocks, and narrow animal trails.
+
+**VIEW 2 — Animal Tracking Ground**  
+Show muddy soil with visible animal tracks, disturbed leaves, broken twigs, and exposed roots. Do not identify a specific animal through the tracks alone.
+
+**VIEW 3 — Natural Trap Placement Area**  
+Show a narrow animal trail passing between rocks and vegetation. Include natural ground features suitable for placing a small survival snare. Do not depict an elaborate mechanical trap.
+
+**VIEW 4 — Rocky Crevice**  
+Show the naturally formed crevice between large rocks. Establish its entrance, surrounding rock formations, nearby vegetation, and the uneven ground around it.
+
+**VIEW 5 — Dangerous Slope Passage**  
+Show a narrow, uneven route along the hillside, with loose stones, exposed roots, fallen branches, and dense vegetation. The terrain should look difficult to cross safely.
+
+**VIEW 6 — Elevated Environmental Overview**  
+Show the overall local slope, the main animal trail, rocky formations, crevice area, and surrounding vegetation. Keep the geography local and understandable.
+
+### 3. Local Top-Down Layout Map
+
+Include a simple top-down map of this location only. Label:
+- Main animal trail
+- Secondary narrow trail
+- Rocky crevice
+- Natural trap placement area
+- Muddy tracking ground
+- Large rock formations
+- Dense vegetation
+- Uneven slope passage
+
+Do not connect this map to other established locations or invent exact island-wide distances and directions.
+
+### 4. Visual Consistency Guide
+
+Include small visual reference samples for:
+- Soil and muddy tracking ground
+- Exposed roots and fallen branches
+- Large weathered rocks
+- Rocky crevice shape
+- Narrow animal trails
+- Dense tropical vegetation
+
+### 5. Strict Continuity Rules
+
+- Preserve the same recognizable hillside shape, rock formations, crevice, and main animal trail across all views.
+- The crevice must remain a natural geological formation.
+- Do not add buildings, fences, roads, camps, artificial structures, or permanent equipment.
+- Do not depict a specific animal species or establish herd size.
+- Do not include people or characters.
+- Do not show a finished hunting trap in the reference sheet. Small movable snares may be introduced later as separately tracked props.
+- Keep this location visually distinct from LOC_14 | Rugged Highland Pass and LOC_15 | Wild Boar Territory.
+- Do not establish exact island-wide geography.
+
+### 6. Presentation Requirements
+
+Create one clean, professional environment reference sheet with six consistent views, a readable local top-down map, and a compact visual consistency guide.
+
+Use realistic cinematic environmental concept art, believable tropical terrain, natural lighting, detailed rock and soil textures, and consistent geography across all views.
+
+The final sheet must function as a reusable location reference for future AI-generated film scenes.

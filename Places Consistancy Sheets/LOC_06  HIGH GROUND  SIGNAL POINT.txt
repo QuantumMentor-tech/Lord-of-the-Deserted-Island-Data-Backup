@@ -1,0 +1,112 @@
+# LOC_06 | HIGH GROUND / SIGNAL POINT
+## Location Reference Image and Consistency Sheet
+
+**Project:** Lord of the Deserted Island  
+**Asset ID:** LOC_06  
+**Version:** 1.0  
+**Status:** PROPOSED PROMPT, AWAITING APPROVAL  
+**Related Locations:** LOC_01 | Shipwreck Shore; LOC_02 | Initial Survival Camp; LOC_04 | Coastal Forest; LOC_05 | Fishing Point / Rocky Shore
+
+### 1. MAIN LOCATION DESIGN
+
+Create a professional cinematic location reference sheet for a naturally elevated rocky viewpoint on a remote tropical island.
+
+The location is a high rocky ridge with an open summit area overlooking the surrounding island landscape and ocean.
+
+It serves as a potential observation and visual signaling location for survivors.
+
+The environment should include:
+
+- A naturally elevated rocky ridge or hilltop.
+- A relatively open summit with exposed natural stone.
+- A distinctive large rock formation serving as the primary visual landmark.
+- A panoramic view of the surrounding ocean and distant coastline.
+- Dense tropical forest covering the lower slopes.
+- Natural vegetation growing between rocks and along the summit edges.
+- A narrow, uneven natural walking trail leading toward the summit.
+- A relatively flat natural area suitable for survivors to stand and attempt visual signaling.
+- Natural changes in elevation, rocky surfaces, and believable hillside terrain.
+- Open sky and unobstructed ocean views from the summit.
+
+The location must feel remote, exposed, naturally formed, and geographically believable.
+
+### 2. REFERENCE VIEWS
+
+Present six consistent views of the same physical high-ground location:
+
+**View 1: Wide Establishing View**
+
+Show the entire elevated ridge, rocky summit, surrounding tropical forest, and panoramic ocean background.
+
+**View 2: Main Summit Area**
+
+Show the open summit, distinctive rock formation, exposed stone ground, and surrounding landscape.
+
+**View 3: Ocean Observation View**
+
+Show the panoramic ocean and distant coastline from the established summit viewpoint.
+
+**View 4: Natural Signal Area**
+
+Show the relatively flat exposed area where survivors could stand and attempt to attract attention from distant ships or aircraft using appropriate signaling methods.
+
+Do not add actual signal equipment.
+
+**View 5: Uphill Access Trail**
+
+Show the narrow natural path approaching the summit through tropical vegetation and rocky terrain.
+
+**View 6: Elevated Forest View**
+
+Show the forest canopy and lower island terrain from the high-ground viewpoint, establishing the summit's relationship to the surrounding landscape.
+
+All six views must depict the same physical location, with consistent rock formations, summit shape, vegetation, access trail, and panoramic background.
+
+### 3. LOCATION CONSISTENCY SHEET
+
+Include a compact visual reference guide documenting:
+
+- Overall ridge and summit shape.
+- Approximate summit size and ground appearance.
+- Primary large rock formation.
+- Natural observation and signaling area.
+- Ocean horizon and visible coastline.
+- Lower forest canopy and surrounding slopes.
+- Uphill access trail.
+- Recognizable natural landmarks.
+
+Include a simple top-down location layout showing the summit, primary rock formation, observation area, uphill access trail, and surrounding terrain.
+
+### 4. VISUAL STYLE
+
+- Photorealistic cinematic environment.
+- High-detail natural rock and tropical vegetation textures.
+- Realistic elevation and landscape scale.
+- Clear panoramic ocean visibility.
+- Natural tropical daylight.
+- Realistic atmospheric depth and distant coastline.
+- Professional survival-drama production design.
+- Natural cinematic color grading.
+- Visual compatibility with LOC_01, LOC_02, LOC_03, LOC_04, and LOC_05.
+
+### 5. STRICT CONSISTENCY RULES
+
+- All reference views must depict the same physical summit.
+- Preserve the summit shape and primary rock formation.
+- Keep the observation area and uphill trail in consistent positions.
+- Maintain the same ocean-facing direction and recognizable distant coastline.
+- Preserve the surrounding forest and natural elevation.
+- Do not introduce a lighthouse, radio tower, observation building, artificial platform, or permanent structure.
+- Do not add existing radios, antennas, signal equipment, or unexplained technology.
+- Do not add characters, animals, or vehicles.
+- Do not reveal the island's central mystery.
+- Do not introduce ancient ruins or artificial structures.
+- Do not turn the location into an unnaturally flat mountain plateau.
+- Do not change the tropical island environment into another biome.
+- Do not add unnecessary text, logos, or decorative elements.
+
+### FINAL OUTPUT
+
+Create one professional location reference sheet containing the main establishing view, five supporting environmental views, a top-down location layout, and a compact visual consistency guide.
+
+The result must be suitable for recurring use in future scenes of Lord of the Deserted Island.

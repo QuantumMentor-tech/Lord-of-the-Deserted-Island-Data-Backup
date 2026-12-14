@@ -1,0 +1,97 @@
+# LOC_03 | FRESHWATER SOURCE
+## Location Reference Image and Consistency Sheet
+
+**Project:** Lord of the Deserted Island  
+**Asset ID:** LOC_03  
+**Version:** 1.0  
+**Status:** PROPOSED PROMPT, AWAITING APPROVAL  
+**Related Locations:** LOC_01 | Shipwreck Shore; LOC_02 | Initial Survival Camp
+
+### 1. MAIN LOCATION DESIGN
+
+Create a professional cinematic location reference sheet for a natural freshwater source on a remote tropical island.
+
+The proposed location is a natural freshwater spring that feeds a small flowing stream through dense tropical vegetation.
+
+The environment should include:
+
+- A clear natural freshwater pool suitable for collecting water.
+- A small, gently flowing freshwater stream leaving the pool.
+- Natural rocks and stones surrounding the spring.
+- Damp earth, exposed tree roots, moss, and fallen tropical leaves.
+- Dense green tropical vegetation surrounding the water source.
+- Large tropical trees providing partial shade.
+- Natural sunlight filtering through the forest canopy.
+- A narrow, naturally formed walking path approaching the water.
+- Enough accessible ground for survivors to collect and carry water.
+
+The freshwater source must look natural, isolated, and geographically believable.
+
+### 2. REFERENCE VIEWS
+
+Present six consistent views of the same physical location:
+
+**View 1: Wide Establishing View**
+Show the entire freshwater clearing, spring, stream, surrounding vegetation, and natural terrain.
+
+**View 2: Freshwater Pool**
+Show the main collection pool, clear water, surrounding rocks, and visible water depth.
+
+**View 3: Stream View**
+Show the small freshwater stream flowing naturally through the tropical forest.
+
+**View 4: Spring Origin**
+Show the natural point where water emerges from the ground or flows between rocks into the collection pool.
+
+**View 5: Water Collection Area**
+Show the accessible edge of the pool where survivors could safely approach and collect water.
+
+**View 6: Forest Approach**
+Show the narrow natural path connecting the surrounding forest to the freshwater source.
+
+All six views must depict the same physical location, with matching rocks, vegetation, pool shape, stream direction, and recognizable landmarks.
+
+### 3. LOCATION CONSISTENCY SHEET
+
+Include a compact visual reference guide documenting:
+
+- Overall freshwater clearing shape and approximate scale.
+- Main spring and collection pool position.
+- Water appearance and clarity.
+- Stream direction and approximate width.
+- Main surrounding rock formations.
+- Distinctive trees, roots, and vegetation.
+- Water collection access point.
+- Forest approach path.
+- Recognizable natural landmarks.
+
+Include a simple top-down location layout showing the spring, pool, stream direction, collection area, surrounding vegetation, and approach path.
+
+### 4. VISUAL STYLE
+
+- Photorealistic cinematic environment.
+- Realistic tropical freshwater and natural reflections.
+- Detailed rocks, wet soil, moss, roots, and vegetation.
+- Natural tropical daylight filtering through the canopy.
+- Realistic environmental scale.
+- Professional survival-drama production design.
+- Natural color grading consistent with LOC_01 and LOC_02.
+
+### 5. STRICT CONSISTENCY RULES
+
+- All reference views must depict the same freshwater source.
+- Keep the spring, pool, stream, rocks, and approach path in consistent positions.
+- Preserve recognizable trees and environmental landmarks.
+- Maintain the same water color, clarity, and general appearance.
+- Do not introduce modern pipes, pumps, buildings, bridges, or artificial water systems.
+- Do not add characters, animals, vehicles, or unrelated props.
+- Do not introduce unexplained technology or reveal the island's central mystery.
+- Do not turn the location into a large waterfall or an oversized river.
+- Do not change the surrounding tropical biome.
+- Do not add unnecessary text, logos, or decorative elements.
+
+### FINAL OUTPUT
+
+Create one professional location reference sheet containing the main establishing view, five supporting environmental views, a top-down layout diagram, and a compact visual consistency guide.
+
+The result must be suitable for recurring use in future scenes of Lord of the Deserted Island.

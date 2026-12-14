@@ -1,0 +1,183 @@
+# SHEN YUXI | MULTI-VIEW CHARACTER CONSISTENCY REFERENCE
+
+**Character ID:** CHAR_02  
+**Character Name:** Shen Yuxi  
+**Age:** 28  
+**Family:** Shen Family  
+**Company:** Shen Horizon Group  
+**Asset Type:** Character turnaround, facial expression sheet, costume detail board, and color palette  
+**Current Status:** PROPOSED, AWAITING APPROVAL  
+**Production Use:** Visual identity reference for AI-generated video production in Google Flow.
+
+## 1. CHARACTER IDENTITY
+
+Create a premium, photorealistic character reference board featuring Shen Yuxi, a 28-year-old adult Chinese woman from an exceptionally influential and wealthy family in a contemporary Chinese setting.
+
+She is controlled, proud, disciplined, and accustomed to authority. Her presence communicates status through composure, posture, direct eye contact, and deliberate movement rather than exaggerated expressions or excessive accessories.
+
+She has a refined oval face, naturally dark brown eyes, elegant but realistic facial proportions, neatly shaped natural eyebrows, and realistic skin texture. Her beauty should be sophisticated and believable, not artificially flawless or doll-like. Preserve subtle natural facial asymmetry and distinctive features that can remain recognizable across different camera angles.
+
+Her resting expression is composed, observant, and self-assured. She rarely appears visibly unsettled in public. Her emotional range should nevertheless support pride, irritation, restrained anger, hurt, surprise, vulnerability, determination, and quiet sadness.
+
+She must look like the same adult woman in every panel. Do not create alternative interpretations of her face, age, body, or identity.
+
+## 2. FACE AND HAIRSTYLE
+
+**Face:** Refined oval face, balanced facial proportions, natural eyebrows, dark brown eyes, a proportionate nose, elegant cheek contours, and a naturally defined jawline. Use realistic adult facial anatomy and skin texture.
+
+**Hair:** Naturally black hair styled in a sleek, elegant low bun. The hair is neatly arranged, with a clean silhouette, realistic strands, and a consistent hairline. Keep the bun's position, size, shape, and overall hairstyle consistent in every view.
+
+**Makeup:** Sophisticated, restrained makeup that enhances rather than changes her natural features. Use subtle eye definition, natural-looking complexion makeup, and an understated lip color.
+
+No exaggerated eyelashes, heavy theatrical makeup, brightly dyed hair, dramatic hairstyle changes, or artificial facial beautification between panels.
+
+## 3. BODY TYPE AND POSTURE
+
+Shen Yuxi is an adult woman with a graceful, slender build and natural human proportions.
+
+Her posture is upright and controlled. Her shoulders are relaxed but composed, her head position is deliberate, and her gestures are economical. Her silhouette should remain consistent in all full-body views.
+
+Avoid exaggerated body proportions, unrealistic anatomy, excessive retouching, or changes in height and physique between panels.
+
+## 4. APPROVED STARTING WARDROBE DIRECTION
+
+Shen Yuxi wears an elegant, fitted black dress with a tasteful neckline, refined tailoring, and a sophisticated, feminine silhouette. The outfit is attractive and sensual without appearing costume-like.
+
+The dress should fit naturally and realistically, with believable fabric tension, seams, folds, and movement. Its cut should convey expensive taste and quiet confidence.
+
+She wears elegant black heels and restrained silver accents, such as a small pair of refined earrings if visible. Keep accessories minimal and consistent.
+
+**Wardrobe color palette:**
+- Primary: Deep black.
+- Secondary: Charcoal.
+- Accent: Restrained silver.
+- Skin and makeup: Natural, realistic tones.
+
+No corporate business suit, blazer-and-trouser executive uniform, tie, visible luxury brand logos, excessive jewelry, handbag, phone, weapons, or unrelated props.
+
+This outfit establishes her current approved visual direction. It does not establish her costume for every scene. The ship celebration, other mainland scenes, and island survival stages may require separate costume references when the screenplay calls for them.
+
+## 5. REQUIRED MULTI-VIEW TURNAROUND
+
+Create five clearly separated full-body views of the exact same character:
+
+**VIEW 1: FULL-BODY FRONT**
+
+Shen Yuxi stands upright, facing directly toward the camera. Her posture is composed, her arms rest naturally, and her entire body, dress, and shoes are visible.
+
+**VIEW 2: FULL-BODY THREE-QUARTER FRONT**
+
+Her body is turned approximately 45 degrees toward the camera. Show the depth of her facial features, hairstyle, shoulder proportions, dress silhouette, and natural body proportions.
+
+**VIEW 3: FULL-BODY LEFT PROFILE**
+
+Show a true 90-degree left-facing profile. Clearly establish her forehead, nose, lips, chin, ear, hairline, low bun, neck, posture, and side silhouette of the dress.
+
+**VIEW 4: FULL-BODY RIGHT PROFILE**
+
+Show a true 90-degree right-facing profile. It must face the opposite direction from the left-profile view. Preserve her exact identity and anatomy. Do not simply duplicate or incorrectly mirror the previous panel.
+
+**VIEW 5: FULL-BODY BACK**
+
+Show Shen Yuxi standing with her back toward the camera. Clearly establish the rear hairstyle and bun, neck, shoulders, dress construction, back seams, garment fit, and heels.
+
+Maintain consistent scale, camera height, lighting, posture, and framing across all five full-body panels.
+
+## 6. REQUIRED PORTRAIT REFERENCES
+
+Add two clear close-up portraits:
+
+**VIEW 6: FRONT HEAD-AND-SHOULDERS PORTRAIT**
+
+A straight-on portrait with a neutral, composed expression. Show her facial proportions, eyes, eyebrows, nose, lips, jawline, skin texture, hairline, and makeup clearly.
+
+**VIEW 7: THREE-QUARTER HEAD-AND-SHOULDERS PORTRAIT**
+
+A matching close-up at approximately 45 degrees, establishing facial depth, cheek contours, nose shape, jawline, and hairstyle.
+
+Both portraits must depict the same woman with the same hairstyle, makeup, skin tone, and facial structure.
+
+## 7. FACIAL EXPRESSION REFERENCE PANEL
+
+Include a clearly organized expression panel featuring the same Shen Yuxi in these expressions:
+
+1. Neutral composure.
+2. Subtle, confident smile.
+3. Pride and quiet superiority.
+4. Irritation held under control.
+5. Restrained anger.
+6. Hurt and disappointment.
+7. Surprise and uncertainty.
+8. Vulnerability and sadness.
+9. Firm determination.
+
+Keep each expression believable and restrained. Her facial identity, age, hairstyle, and makeup must not change between expressions. The expressions should reflect her personality rather than becoming exaggerated cartoon emotions.
+
+## 8. COSTUME AND MATERIAL DETAIL PANEL
+
+Include clean, readable close-up references of:
+
+- The black dress neckline and upper construction.
+- Dress fabric texture, seams, stitching, and tailoring.
+- Waist and skirt construction.
+- The dress's back design.
+- Sleeve or strap construction, according to the selected design.
+- Black heel shape and material.
+- Silver accessory details.
+- The black, charcoal, and silver color palette.
+
+Keep these details consistent with the outfit shown in the full-body views. Do not invent different dress designs in the detail panel.
+
+## 9. CHARACTER INFORMATION AND COLOR PALETTE
+
+Include a neat production information panel with:
+
+**ID:** CHAR_02  
+**Name:** Shen Yuxi  
+**Age:** 28  
+**Family:** Shen Family  
+**Company:** Shen Horizon Group  
+**Personality:** Controlled, proud, accustomed to authority.  
+**Visual identity:** Sleek black low bun, refined oval face, dark brown eyes, fitted black dress, black heels, restrained silver accents.
+
+Show clean color swatches representing the primary outfit colors. Use legible, correctly spelled labels only if the image generator can render text reliably. If not, leave the information panel and swatches clean and unlabelled rather than generating distorted text.
+
+## 10. BACKGROUND, LIGHTING, AND COMPOSITION
+
+Use a plain, neutral light-gray studio background with clean white or light-gray separators between panels.
+
+Use soft, even, neutral lighting. Preserve natural skin tones, realistic hair detail, clear facial features, accurate black fabric texture, and readable dress construction. Ensure the black dress remains distinguishable from the background.
+
+Use consistent camera perspective and subject scale for the full-body views. Avoid wide-angle distortion. Keep all figures fully inside their panels, including the heels.
+
+Arrange the board in a balanced professional production-reference layout with the five full-body views as the main section, the two portraits nearby, and the expression and costume-detail panels clearly separated.
+
+The final result should look like professional photorealistic film-production documentation, not a fashion advertisement, promotional poster, dramatic movie scene, or collection of unrelated photographs.
+
+No environmental scenery, dramatic colored lighting, excessive shadows, motion blur, extra people, watermarks, logos, or unrelated text.
+
+## 11. STRICT CONSISTENCY RULES
+
+1. One identical adult Chinese woman across every panel.
+2. Preserve her age of 28, facial structure, eye shape and color, nose, jawline, skin tone, and hairline.
+3. Preserve the sleek black low bun and its exact placement and shape.
+4. Preserve her graceful, slender build and natural body proportions.
+5. Preserve the fitted black dress design, neckline, construction, fit, and fabric.
+6. Preserve the black heels, restrained silver accents, and makeup.
+7. Render correctly oriented front, three-quarter, left-profile, right-profile, and back views.
+8. Keep the expression panel consistent with the same underlying face.
+9. Do not change the dress design between full-body views and costume-detail panels.
+10. Avoid malformed hands, distorted ears, inconsistent facial features, warped clothing, duplicate figures, and unnatural anatomy.
+11. Do not add props, logos, jewelry, or costume elements that are not specified.
+12. Maintain a realistic, contemporary Chinese visual context.
+13. Do not introduce island survival clothing, injuries, wetness, dirt, or damage into this clean starting-costume reference.
+
+## 12. FINAL OUTPUT OBJECTIVE
+
+Produce a high-quality, photorealistic, multi-view visual identity reference board for CHAR_02 Shen Yuxi.
+
+The board must establish her recognizable face, hairstyle, physique, approved starting outfit, expressions, costume construction, and defining color palette for future Google Flow video generation.
+
+Identity and costume consistency take priority over decorative design.
+
+This asset defines her approved starting appearance only. Any future costume change or physical-condition change must be created as a separate, story-appropriate reference when needed.

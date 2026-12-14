@@ -1,0 +1,179 @@
+# CHAR_08 QIN WANQING
+## Character Consistency Reference Sheet Prompt
+
+**Project:** Lord of the Deserted Island  
+**Asset ID:** CHAR_08  
+**Character Name:** Qin Wanqing  
+**Age:** 27 (PROPOSED)  
+**Family:** Qin Family (ESTABLISHED)  
+**Company:** Qin Global Logistics (ESTABLISHED)  
+**Asset Status:** Prompt awaiting creator approval
+
+### 1. Character Identity and Personality
+
+Create a professional, photorealistic character consistency reference sheet for Qin Wanqing, an adult Chinese heiress from a powerful family.
+
+Her established personality is quiet, observant, and reluctant to confront others openly. She studies people's expressions, notices changes in behavior, listens carefully, and often recognizes problems before speaking about them.
+
+Her proposed character arc is to learn to turn observation into timely action, speak up when necessary, and accept responsibility for the consequences of silence.
+
+She must look like a real adult Chinese woman with believable anatomy, natural skin texture, realistic proportions, and subtle emotional depth. Do not make her look like a child, doll, cartoon, or artificial beauty-filter model.
+
+### 2. Facial Appearance
+
+PROPOSED DESIGN:
+- Age: 27.
+- Refined oval face with soft, balanced features.
+- Deep brown eyes with an observant, thoughtful gaze.
+- Natural, elegant eyebrows.
+- A delicate but realistic nose and naturally shaped lips.
+- Smooth, realistic skin texture.
+- A composed expression that suggests intelligence and restraint.
+- Adult, graceful proportions.
+
+Her beauty should feel understated and memorable. Her eyes should communicate that she is always paying attention, even when she says very little.
+
+### 3. Hairstyle
+
+PROPOSED DESIGN:
+- Long, straight black hair.
+- A neat, slightly off-center part.
+- Soft face-framing strands.
+- Hair falling naturally past her shoulders.
+- A clean, elegant silhouette without excessive styling.
+- No sudden hairstyle changes between panels.
+
+### 4. Main Outfit
+
+PROPOSED DESIGN:
+- A fitted, elegant dark-plum feminine dress.
+- Tasteful neckline and refined tailoring.
+- A graceful silhouette appropriate for an adult heiress attending a company celebration.
+- Black or deep-plum elegant heels.
+- Small silver earrings.
+- One delicate silver bracelet.
+- No standard business suit.
+- No excessive jewelry, large logos, or distracting decorations.
+
+The dress must remain identical in every turnaround view. Preserve its neckline, sleeves, seams, waistline, length, fabric, and color.
+
+Her island-survival wardrobe will be designed separately at a later approved production stage.
+
+### 5. Required Full-Body Turnaround
+
+Display five full-body views of the same character in this exact order:
+
+1. **Front View:** Facing directly toward the camera, standing naturally.
+2. **Three-Quarter Front View:** Body turned approximately 45 degrees toward the viewer's right.
+3. **True Left Profile:** Body and face facing directly toward the character's left.
+4. **True Right Profile:** Body and face facing directly toward the character's right, visibly opposite to View 3.
+5. **Back View:** Facing directly away from the camera.
+
+All five views must show the same face, hairstyle, adult body proportions, dress, shoes, jewelry, and physical features.
+
+Ensure the two profile views face opposite directions. Do not duplicate the same profile or reverse labels incorrectly.
+
+Use consistent full-body framing, neutral posture, realistic anatomy, and equal visual scale.
+
+### 6. Two Portrait References
+
+Include two large, high-quality head-and-shoulders portraits:
+
+- **Portrait A: Front Portrait.** Direct eye contact, calm expression, natural facial proportions.
+- **Portrait B: Three-Quarter Portrait.** Head turned approximately 45 degrees, thoughtful eyes, subtle natural expression.
+
+Both portraits must depict the same woman with identical facial structure, hairstyle, makeup, earrings, and skin tone.
+
+### 7. Eight Facial Expression Studies
+
+Include eight clearly labeled head-and-shoulders expressions:
+
+1. Quiet Observation
+2. Calm Concern
+3. Suspicion
+4. Hidden Disappointment
+5. Thoughtful Listening
+6. Hesitation Before Speaking
+7. Realization of a Mistake
+8. Courageous Resolve
+
+Expressions should be subtle and believable. Do not change her face, age, hairstyle, or identity between expressions.
+
+The final expression should suggest growing courage without making her suddenly aggressive or excessively dramatic.
+
+### 8. Costume and Material Detail Panels
+
+Include close-up reference panels showing:
+
+- Dress neckline and shoulder construction.
+- Plum fabric texture.
+- Waist tailoring and seams.
+- Dress fastening and back construction.
+- Hemline and fabric drape.
+- Black heels.
+- Silver earrings.
+- Silver bracelet.
+- Hair texture and parting.
+
+All details must match the main full-body design. Do not introduce accessories that are absent from the main outfit.
+
+### 9. Character Information Panel
+
+Display the following information clearly:
+
+Character ID: CHAR_08  
+Name: Qin Wanqing  
+Age: 27 (PROPOSED)  
+Family: Qin Family  
+Company: Qin Global Logistics  
+Established Personality: Quiet, observant, reluctant to confront others openly  
+Proposed Character Arc: Learning to turn observation into timely action and speak up when necessary  
+Defining Features: Long straight black hair, thoughtful dark brown eyes, refined oval face, understated elegance  
+Voice ID: VOICE_08 (PROVISIONAL)  
+Asset Status: Awaiting creator approval
+
+Do not invent a finalized voice profile. The voice will be designed and approved during the voice-development stage.
+
+### 10. Color Palette
+
+Display clearly labeled color swatches:
+
+- Dark Plum
+- Deep Plum
+- Black
+- Charcoal
+- Silver
+- Natural Skin Tone
+
+The swatches should match the outfit, accessories, and overall visual design.
+
+### 11. Sheet Layout and Image Quality
+
+Create one professional, landscape-format character reference sheet with:
+
+- A clear title header: "CHAR_08 | QIN WANQING | CHARACTER CONSISTENCY REFERENCE SHEET"
+- Five full-body turnaround views across the upper section.
+- Two large portraits beside or following the turnaround views.
+- Eight expression studies in a clearly organized grid.
+- Costume and material detail panels.
+- A readable character information panel.
+- Labeled color swatches.
+
+Use a clean, neutral light-gray studio background, soft professional lighting, sharp details, realistic materials, and consistent image scale.
+
+Keep all labels in English. Ensure the information panel is legible and avoid decorative clutter.
+
+### 12. Strict Continuity Rules
+
+- Every panel must show the same adult Chinese woman.
+- Preserve facial identity, eye shape, nose, lips, skin tone, and proportions.
+- Keep the hairstyle and hair length consistent.
+- Keep the dress, shoes, jewelry, and colors identical.
+- Show both profile views facing opposite directions.
+- Keep the anatomy natural and realistic.
+- Do not add extra characters.
+- Do not create an island-survival outfit in this sheet.
+- Do not change established family, company, or personality details.
+- Treat all proposed visual details as provisional until the creator approves the prompt and then approves the generated sheet.
+
+**Final instruction:** Generate a detailed, professional, photorealistic character consistency reference sheet suitable for use as a visual reference in an AI filmmaking workflow. Prioritize identity consistency, clear views, accurate labeling, and repeatable costume details.

@@ -1,0 +1,702 @@
+# LORD OF THE DESERTED ISLAND
+## Episode 1: THE ACCUSATION
+
+**Format:** Episodic survival drama  
+**Estimated runtime:** 13–15 minutes  
+**Genre:** Survival / Suspense / Character Drama  
+**Screenplay status:** FIRST DRAFT  
+**Canon status:** Approved story decisions preserved. Scene-level details introduced in this draft remain proposed until approved.
+
+### PRINCIPAL CAST
+
+- **CHAR_01 Lin Feng, 27:** A poor, parentless junior company employee. Quiet, observant, hardworking, and unwilling to accept an accusation he knows is false.
+- **CHAR_02 Shen Yuxi, 28:** Heiress and senior company representative. Controlled, proud, and accustomed to being obeyed.
+- **CHAR_03 Gu Qinglan, 27:** Strategic and analytical. Notices inconsistencies but avoids public confrontation.
+- **CHAR_04 Jiang Ruoxi, 26:** Bold, competitive, impatient, and quick to judge.
+- **CHAR_05 Xu Mingyue, 27:** Composed and exacting. Notices excessive force but hesitates to intervene.
+- **CHAR_06 Tang Xinyi, 18:** A young adult heiress. Shy, witty, and socially perceptive.
+- **CHAR_07 Zhou Yiran, 27:** Direct, independent, and physically confident.
+- **CHAR_08 Qin Wanqing, 27:** Quiet and observant. Notices suspicious behavior but struggles to speak up.
+- **ANT_01 He Qiming:** Senior event-security manager. Polite in public, calculating in private.
+
+---
+
+## SCENE 1
+
+### EXT. PASSENGER SHIP – MAIN EVENT DECK – EVENING
+
+**Estimated duration:** 1 minute, 30 seconds
+
+The passenger ship moves across calm evening water.
+
+Warm lights illuminate the event deck. Employees in formal clothes mingle beneath elegant decorations. A company celebration is underway.
+
+A large screen displays the company logo.
+
+Lin Feng carries a box of event documents toward the staff table. His faded pale gray-blue shirt looks noticeably simpler than the expensive clothing around him.
+
+Two employees watch him pass.
+
+**EMPLOYEE 1**  
+He is still working? Even tonight?
+
+**EMPLOYEE 2**  
+Some people are employees even when everyone else is celebrating.
+
+They laugh quietly.
+
+Lin Feng hears them but keeps walking.
+
+At the center of the deck, Shen Yuxi speaks with several senior guests. The other six women are nearby, each occupied with her own conversation.
+
+Jiang Ruoxi notices Lin Feng carrying the documents.
+
+**JIANG RUXI**  
+Isn't that the office assistant?
+
+**XU MINGYUE**  
+He was assigned to event logistics.
+
+**JIANG RUXI**  
+Then he should make himself useful.
+
+Lin Feng places the documents on the staff table and checks the inventory sheet.
+
+He pauses.
+
+One item has been recorded twice under the same security seal number.
+
+He checks the original entry again.
+
+**LIN FENG**  
+(quietly)  
+That cannot be right.
+
+A voice comes from behind him.
+
+**HE QIMING**  
+Is something wrong?
+
+Lin Feng turns. He Qiming stands with a pleasant professional smile.
+
+**LIN FENG**  
+This inventory entry is duplicated. The seal number is the same, but the recorded quantities are different.
+
+He Qiming's smile barely changes.
+
+**HE QIMING**  
+That is probably an administrative correction.
+
+**LIN FENG**  
+Maybe. But the original record hasn't been corrected.
+
+He Qiming takes the sheet.
+
+**HE QIMING**  
+Leave it with me. Enjoy the event.
+
+Lin Feng hesitates, then nods.
+
+He Qiming watches him walk away.
+
+His expression turns cold.
+
+**CUT TO:**
+
+## SCENE 2
+
+### INT. PASSENGER SHIP – STAFF SERVICE CORRIDOR – EVENING
+
+**Estimated duration:** 1 minute
+
+The corridor is quieter than the event deck.
+
+Lin Feng places his work bag beside a storage cabinet while he checks another document.
+
+At the far end, He Qiming approaches.
+
+He looks around. Nobody is nearby.
+
+He opens a small velvet pouch.
+
+Inside is an expensive necklace.
+
+He looks at Lin Feng's unattended bag, then slips the pouch into its main compartment.
+
+He closes the bag carefully.
+
+A distant announcement calls employees back to the event.
+
+He Qiming walks away.
+
+A few moments later, Lin Feng picks up his bag and returns to the deck.
+
+The camera remains on the now-empty corridor.
+
+**CUT TO:**
+
+## SCENE 3
+
+### INT. PASSENGER SHIP – VIP EVENT AREA – EVENING
+
+**Estimated duration:** 1 minute, 30 seconds
+
+The celebration continues.
+
+Shen Yuxi touches her neck, then stops.
+
+Her expression changes.
+
+**SHEN YUXI**  
+Where is my necklace?
+
+A nearby assistant searches the table.
+
+**ASSISTANT**  
+Young Lady, it was here earlier.
+
+He Qiming quickly approaches.
+
+**HE QIMING**  
+Miss Shen, I will handle it.
+
+**SHEN YUXI**  
+Find it. Immediately.
+
+He Qiming turns toward the security staff.
+
+**HE QIMING**  
+Lock down the VIP corridor. Nobody leaves until we identify what happened.
+
+Gu Qinglan watches the security team move.
+
+**GU QINGLAN**  
+When was the necklace last confirmed?
+
+**HE QIMING**  
+A few minutes before the event began.
+
+**GU QINGLAN**  
+Then why are you checking the staff corridor first?
+
+He Qiming looks at her.
+
+**HE QIMING**  
+Because someone was seen entering the restricted area.
+
+He gestures toward a security monitor.
+
+A grainy image shows a man near the VIP corridor.
+
+The timestamp is difficult to read.
+
+Tang Xinyi looks at the screen.
+
+**TANG XINYI**  
+I saw Lin Feng near that corridor earlier.
+
+He Qiming turns toward her.
+
+**HE QIMING**  
+You are certain?
+
+Tang Xinyi hesitates.
+
+**TANG XINYI**  
+I saw him walking past. I didn't see him take anything.
+
+**HE QIMING**  
+Nobody said you did. We only need the facts.
+
+Gu Qinglan studies the footage.
+
+Something about the displayed time bothers her.
+
+She looks toward another monitor, but the security operator changes the screen.
+
+Qin Wanqing notices the quick movement.
+
+She says nothing.
+
+**CUT TO:**
+
+## SCENE 4
+
+### EXT. PASSENGER SHIP – MAIN EVENT DECK – EVENING
+
+**Estimated duration:** 2 minutes
+
+The music stops.
+
+Security officers approach Lin Feng.
+
+**SECURITY OFFICER**  
+You. Come with us.
+
+**LIN FENG**  
+What happened?
+
+**HE QIMING**  
+A valuable necklace is missing. We need to search your belongings.
+
+Lin Feng looks confused.
+
+**LIN FENG**  
+Why mine?
+
+He Qiming gestures toward the VIP corridor.
+
+**HE QIMING**  
+You were seen entering a restricted area.
+
+**LIN FENG**  
+I was delivering event documents. My supervisor assigned me there.
+
+**JIANG RUXI**  
+How convenient.
+
+Lin Feng looks at her.
+
+**LIN FENG**  
+I didn't steal anything.
+
+Shen Yuxi steps forward.
+
+The surrounding employees fall silent.
+
+**SHEN YUXI**  
+Search his bag.
+
+Lin Feng looks directly at her.
+
+**LIN FENG**  
+Miss Shen, I can explain where I went. But you should check the full security records first.
+
+**SHEN YUXI**  
+If you have done nothing wrong, the search will prove it.
+
+He Qiming signals to security.
+
+They open Lin Feng's work bag.
+
+The velvet pouch is discovered.
+
+An officer opens it.
+
+The necklace glitters under the event lights.
+
+The crowd begins whispering.
+
+Lin Feng stares at it.
+
+**LIN FENG**  
+That's not mine.
+
+**JIANG RUXI**  
+You shameless thief. You still want to lie?
+
+**LIN FENG**  
+I have never seen that necklace before.
+
+Jiang Ruoxi steps closer.
+
+**JIANG RUXI**  
+Then how did it get into your bag?
+
+**LIN FENG**  
+Someone put it there.
+
+The crowd reacts.
+
+He Qiming speaks calmly, almost sympathetically.
+
+**HE QIMING**  
+Please don't make this more difficult. We have the footage and the recovered property.
+
+Gu Qinglan looks again toward the security monitor.
+
+**GU QINGLAN**  
+The timestamp on that footage doesn't match the event log.
+
+He Qiming turns toward her.
+
+**HE QIMING**  
+The system sometimes synchronizes slowly. We can review it later.
+
+Gu Qinglan looks at Lin Feng.
+
+He looks back at her.
+
+For a moment, it seems she might speak.
+
+She lowers her eyes.
+
+Xu Mingyue watches the security officers surround him.
+
+**XU MINGYUE**  
+Is all this necessary? We can wait for a proper investigation.
+
+Nobody answers her.
+
+Tang Xinyi looks uncomfortable.
+
+**TANG XINYI**  
+I only said I saw him near the corridor. I didn't say—
+
+**HE QIMING**  
+We understand, Miss Tang.
+
+His tone gently silences her.
+
+Qin Wanqing notices that the officer holding the bag has avoided touching its inner compartment with bare hands.
+
+She looks at He Qiming.
+
+He is watching Lin Feng, not the evidence.
+
+She remains silent.
+
+**CUT TO:**
+
+## SCENE 5
+
+### EXT. PASSENGER SHIP – MAIN EVENT DECK – CONTINUOUS
+
+**Estimated duration:** 2 minutes
+
+Lin Feng reaches toward his bag.
+
+**LIN FENG**  
+Let me see it. Check the zipper. Check the inside. Someone planted it.
+
+A security officer blocks him.
+
+**SECURITY OFFICER**  
+Step back.
+
+**LIN FENG**  
+I am not running away. I just want you to check properly!
+
+He tries to retrieve the bag.
+
+Zhou Yiran moves in and grabs his arm.
+
+**ZHOU YIRAN**  
+Stop struggling!
+
+**LIN FENG**  
+Let go! I haven't done anything!
+
+Jiang Ruoxi pushes him away.
+
+**JIANG RUXI**  
+Stop pretending to be innocent!
+
+Lin Feng loses his balance but stays on his feet.
+
+**LIN FENG**  
+You don't even know what happened!
+
+Jiang strikes him.
+
+A sharp silence falls over the deck.
+
+Shen Yuxi watches, visibly displeased by the disturbance, but does not stop the security response.
+
+**SHEN YUXI**  
+Hold him until the matter is settled. This company will not tolerate theft.
+
+Two security officers seize Lin Feng.
+
+He tries to pull his arm free.
+
+Zhou Yiran helps restrain him.
+
+One officer punches him in the abdomen.
+
+Lin Feng doubles over.
+
+Another strike sends him to the deck.
+
+**LIN FENG**  
+(gritting his teeth)  
+I... didn't steal it.
+
+He Qiming stands above him.
+
+**HE QIMING**  
+You should have cooperated.
+
+Lin Feng looks toward the women.
+
+He looks at Gu Qinglan.
+
+She cannot meet his eyes.
+
+He looks at Xu Mingyue.
+
+She takes a small step forward, then stops.
+
+Tang Xinyi looks frightened.
+
+Qin Wanqing turns her face away.
+
+Shen Yuxi remains still.
+
+Jiang Ruoxi folds her arms.
+
+Zhou Yiran releases him only after security has him under control.
+
+Lin Feng slowly pushes himself upright.
+
+Blood touches the corner of his mouth.
+
+He looks at Shen Yuxi.
+
+**LIN FENG**  
+You didn't even ask me what happened.
+
+Shen Yuxi's expression hardens.
+
+**SHEN YUXI**  
+You had the chance to explain.
+
+**LIN FENG**  
+I did.
+
+Nobody answers.
+
+He Qiming signals the officers to take Lin Feng away from the event area.
+
+The celebration is over.
+
+**CUT TO:**
+
+## SCENE 6
+
+### INT. PASSENGER SHIP – LOWER PASSENGER CORRIDOR – NIGHT
+
+**Estimated duration:** 1 minute
+
+Lin Feng sits alone on a bench.
+
+His lip is bleeding. His shirt is creased, and one sleeve is partly torn.
+
+His work bag rests several feet away.
+
+A distant announcement plays through the ship's speakers.
+
+**SHIP ANNOUNCEMENT (V.O.)**  
+Ladies and gentlemen, please remain in designated passenger areas. The vessel will continue its scheduled voyage.
+
+Lin Feng looks down at his bruised hands.
+
+He takes a slow breath.
+
+He notices a small cut on his palm and presses a piece of tissue against it.
+
+Footsteps approach.
+
+He looks up.
+
+Nobody is there.
+
+The ship gives a faint shudder.
+
+A metal cup rolls along the floor.
+
+Lin Feng watches it stop against the wall.
+
+He looks toward the ceiling.
+
+**LIN FENG**  
+What was that?
+
+**CUT TO:**
+
+## SCENE 7
+
+### INT. PASSENGER SHIP – ENGINEERING ACCESS CORRIDOR – NIGHT
+
+**Estimated duration:** 1 minute
+
+A narrow corridor vibrates with the ship's machinery.
+
+A gloved hand reaches toward an electrical control panel.
+
+A warning indicator flickers.
+
+The person behind the hand remains out of view.
+
+A mechanical vibration grows louder.
+
+The gloved hand withdraws.
+
+**CUT TO:**
+
+## SCENE 8
+
+### INT. PASSENGER SHIP – BRIDGE – NIGHT
+
+**Estimated duration:** 1 minute, 30 seconds
+
+The weather has changed.
+
+Rain lashes the bridge windows. Waves rise around the ship.
+
+A navigation officer studies the instruments.
+
+**NAVIGATION OFFICER**  
+Captain, the steering response is unstable.
+
+**CAPTAIN**  
+Run the system check again.
+
+**NAVIGATION OFFICER**  
+Already done. We're not getting a reliable response.
+
+A warning alarm sounds.
+
+**CAPTAIN**  
+Reduce speed. Contact the engine room.
+
+**NAVIGATION OFFICER**  
+No response from engineering.
+
+The captain grips the console.
+
+Outside, a huge wave rises.
+
+**CAPTAIN**  
+Sound the emergency alarm. Now!
+
+**CUT TO:**
+
+## SCENE 9
+
+### EXT. PASSENGER SHIP – MAIN DECK – NIGHT
+
+**Estimated duration:** 1 minute
+
+The ship tilts violently.
+
+Passengers scream.
+
+Tables slide across the deck. Glass shatters. Emergency lights flash.
+
+Lin Feng emerges from the lower corridor, holding the railing.
+
+**LIN FENG**  
+What's happening?
+
+A crew member rushes past.
+
+**CREW MEMBER**  
+Get to the emergency station! Move!
+
+Lin Feng sees an elderly passenger fall near the stairs.
+
+He moves toward her.
+
+**LIN FENG**  
+Hold on!
+
+He grabs her arm and helps her stand.
+
+A violent impact throws them both against the railing.
+
+The ship's lights go out.
+
+For one terrifying moment, everything is dark.
+
+Then the emergency lights return.
+
+A crew member shouts from the far end.
+
+**CREW MEMBER**  
+We're heading toward the rocks!
+
+The captain's voice breaks through the speakers.
+
+**CAPTAIN (V.O.)**  
+All passengers, abandon ship! Proceed to the emergency exits! This is not a drill!
+
+Lin Feng looks toward the upper deck.
+
+He sees people running in every direction.
+
+He grips the railing.
+
+**LIN FENG**  
+Where are the others?
+
+Another wave slams into the ship.
+
+**CUT TO:**
+
+## SCENE 10
+
+### EXT. OPEN SEA – NIGHT
+
+**Estimated duration:** 1 minute
+
+The passenger ship strikes submerged rocks.
+
+Metal screams.
+
+A section of the vessel tears open. Water surges through the lower deck.
+
+Emergency lights disappear beneath the waves.
+
+Passengers struggle toward lifeboats and emergency equipment.
+
+A lifeboat drops unevenly into the water.
+
+The storm tears it away from the ship.
+
+Lin Feng is thrown into the sea.
+
+He surfaces, coughing.
+
+He reaches for a floating piece of debris.
+
+A wave crashes over him.
+
+He disappears beneath the water.
+
+For several seconds, there is only darkness and the sound of rushing water.
+
+Then his hand breaks the surface again.
+
+He struggles to breathe.
+
+A second wave carries him away from the wreck.
+
+**CUT TO BLACK.**
+
+### END OF EPISODE 1
+
+**FINAL SOUND:** Waves crashing against an unseen shore.
+
+**END HOOK:** The ship has been destroyed. The survivors' locations and fates are unknown. Lin Feng's fate remains uncertain.
+
+---
+
+## SCREENPLAY NOTES
+
+**Proposed details introduced in this draft:**
+- Lin Feng is temporarily assigned to event logistics. His exact company job title remains open.
+- The inventory discrepancy is shown as a duplicated seal number with inconsistent quantities. The underlying fraud is not explained yet.
+- The sabotage is hinted at through an unidentified control-panel interaction and later steering failure. The exact technical method and saboteur's identity remain unrevealed.
+- The necklace is visibly planted for the audience, establishing He Qiming's frame-up without revealing the wider corporate rival.
+- The shipwreck occurs during a severe storm and collision with submerged rocks, as approved.
+
+**Continuity handoff:**
+- Lin Feng ends the episode in the sea, injured from the beating and shipwreck.
+- His pale gray-blue shirt and charcoal trousers are wet and damaged. His lip and hand are injured.
+- The necklace remains recovered by security aboard the ship.
+- He Qiming remains aboard unless later events establish otherwise.
+- The seven women are aboard during the emergency, but their individual survival outcomes are not yet established.
+- The marine engineer remains unidentified.
+- No system activation has occurred yet.
+- No island mystery clue has been revealed.

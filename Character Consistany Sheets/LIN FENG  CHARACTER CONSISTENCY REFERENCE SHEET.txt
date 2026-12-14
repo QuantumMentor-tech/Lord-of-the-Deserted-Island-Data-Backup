@@ -1,0 +1,119 @@
+# LIN FENG | MULTI-VIEW CHARACTER CONSISTENCY REFERENCE
+
+**Character ID:** CHAR_01  
+**Character Name:** Lin Feng  
+**Age:** 27  
+**Asset Type:** Multi-view character turnaround and identity reference sheet  
+**Current Status:** PROPOSED, AWAITING FINAL APPROVAL  
+**Production Use:** Character identity reference for image-to-video generation in Google Flow.
+
+## 1. CHARACTER IDENTITY
+
+Create a professional, photorealistic character reference sheet featuring Lin Feng, a 27-year-old Chinese man in a grounded modern survival drama.
+
+Lin Feng has a lean, wiry physique, realistic adult male proportions, and a youthful, approachable face. He looks like an ordinary employee with limited financial means, not a celebrity, fashion model, bodybuilder, soldier, or superhero.
+
+His facial design is youthful and clean-shaven, with naturally dark brown eyes, a straight nose, balanced facial proportions, natural eyebrows, and realistic skin texture. His features should be distinctive enough to remain recognizable across multiple views without appearing artificially perfect. Preserve subtle natural facial asymmetry.
+
+His resting expression is quiet, observant, approachable, and slightly reserved. He should look capable without appearing aggressive. His appearance must support a believable emotional range, including hurt, frustration, fear, determination, exhaustion, and restrained confidence.
+
+## 2. HAIRSTYLE
+
+Lin Feng has short, naturally black hair in a neat, conservative office haircut with a subtle side part.
+
+The sides are tidy, the top is modestly longer, and the hair has natural texture and realistic strand detail. The haircut is practical and understated, appropriate for an ordinary office employee.
+
+Maintain the same hairline, side-part direction, hair length, silhouette, density, and texture in every view.
+
+No dyed hair, dramatic undercut, exaggerated volume, elaborate styling, or sudden hairstyle changes.
+
+## 3. STARTING WARDROBE
+
+Lin Feng wears the following consistent outfit:
+
+- A plain, visibly worn, faded pale gray-blue cotton button-up shirt.
+- Simple, dark charcoal straight-leg trousers.
+- Inexpensive, understated dark everyday shoes.
+
+The shirt has a modest fit, natural creases, subtle fabric wear, and realistic cotton texture. It is neither fashionable nor luxurious. The trousers are unbranded and practical. The shoes are ordinary and affordable.
+
+The shirt remains faded pale gray-blue in every panel. Keep the garment's cut, collar, buttons, sleeve length, fabric appearance, and degree of wear consistent. Maintain the same trouser color, cut, and footwear across all views.
+
+No suit jacket, tie, luxury watch, jewelry, visible brand logos, decorative patterns, weapons, backpack, or survival equipment.
+
+This is Lin Feng's **starting office outfit**, not his permanent costume throughout the series. Later costume and physical-condition changes must be introduced as separately documented continuity variants when required by the story.
+
+## 4. REQUIRED CHARACTER VIEWS
+
+Create one organized, high-resolution character turnaround sheet showing the exact same person in seven clearly separated panels.
+
+**VIEW 1: FULL-BODY FRONT**
+
+Lin Feng stands upright in a relaxed neutral pose, facing directly toward the camera. His arms rest naturally at his sides, his feet are comfortably positioned, and his entire body is visible from head to shoes.
+
+**VIEW 2: FULL-BODY THREE-QUARTER FRONT**
+
+His body is turned approximately 45 degrees toward the camera. Show the depth of his face, shoulder proportions, torso shape, natural stance, and clothing fit.
+
+**VIEW 3: FULL-BODY LEFT PROFILE**
+
+Show a true 90-degree left-facing profile. Clearly establish his forehead, nose, lips, chin, ear, hairline, hairstyle silhouette, neck, posture, and side profile of the clothing.
+
+**VIEW 4: FULL-BODY RIGHT PROFILE**
+
+Show a true 90-degree right-facing profile. Preserve the same face, nose shape, jawline, ear proportions, hairstyle, physique, clothing, and footwear. This must be a correctly rendered opposite profile, not a duplicate front view or an inaccurately mirrored face.
+
+**VIEW 5: FULL-BODY BACK**
+
+Lin Feng stands with his back facing the camera. Clearly show the rear hairstyle, neck, shoulders, shirt construction, back seams, sleeve shape, trouser fit, legs, and shoes.
+
+**VIEW 6: HEAD-AND-SHOULDERS FRONT PORTRAIT**
+
+Provide a close, straight-on view of his face with a neutral expression. Show his eye shape, eyebrows, nose, lips, jawline, hairline, and realistic skin texture clearly.
+
+**VIEW 7: HEAD-AND-SHOULDERS THREE-QUARTER PORTRAIT**
+
+Provide a close three-quarter view of the same face, showing facial depth and the relationship between the nose, cheekbones, jaw, ears, and hairstyle.
+
+All seven views must depict one consistent character. Do not introduce alternative character designs, facial variations, costume changes, or different ages between panels.
+
+## 5. CAMERA AND PRESENTATION
+
+Use a plain, neutral light-gray studio background.
+
+Use soft, even, neutral lighting that reveals facial structure and clothing details without harsh shadows, dramatic color casts, or overexposure.
+
+Keep the full-body panels consistent in camera height, perspective, subject scale, and framing. Use a natural perspective without wide-angle distortion. Keep each full-body figure completely visible, including both shoes, with adequate space around the silhouette.
+
+Use a consistent visual treatment across all seven panels. Separate each view clearly, with balanced spacing and no overlapping figures.
+
+The result should resemble professional film-production character documentation: precise, clean, photorealistic, and easy to use as a visual identity reference.
+
+No cinematic scenery, dramatic action poses, environmental storytelling, motion blur, colored studio lights, poster composition, decorative typography, captions, watermarks, or logos.
+
+## 6. STRICT VISUAL CONSISTENCY RULES
+
+1. Preserve one identical character identity across all seven views.
+2. Keep his age at 27 and maintain the same youthful facial impression.
+3. Preserve his face shape, nose, jawline, eye shape, eye color, eyebrows, skin tone, and hairline.
+4. Preserve the neat short black office haircut with its subtle side part.
+5. Maintain the same lean, wiry build, height impression, shoulder width, limb proportions, and natural posture.
+6. Maintain the same faded pale gray-blue shirt, dark charcoal trousers, and inexpensive dark shoes.
+7. Render true front, three-quarter, left-profile, right-profile, and back views with correct anatomy and orientation.
+8. Avoid duplicated or extra fingers, malformed hands, distorted ears, inconsistent facial features, unnatural limbs, or warped clothing.
+9. Do not beautify, age up, age down, muscularize, or redesign the character between panels.
+10. Do not add accessories, props, injuries, dirt, water, or survival gear that are not specified.
+11. Keep the presentation realistic and grounded in a contemporary Chinese visual context.
+12. Prioritize clear identity, accurate anatomy, readable angles, and repeatable visual details over artistic embellishment.
+
+## 7. FINAL OUTPUT OBJECTIVE
+
+Produce a clean, photorealistic, multi-view character consistency sheet that establishes Lin Feng's approved visual identity for later AI-generated video production.
+
+The sheet must allow a production workflow to reference his face, hairstyle, physique, and starting costume consistently when creating different camera angles and scenes in Google Flow.
+
+Identity consistency takes priority over decorative presentation.
+
+This reference sheet establishes his starting appearance only. Any later changes to clothing, injuries, dirt, wetness, facial expression, or physical condition must follow the actual story timeline and be documented separately.
+
+Do not generate multiple unrelated interpretations. Do not turn this reference sheet into a dramatic scene or promotional poster.

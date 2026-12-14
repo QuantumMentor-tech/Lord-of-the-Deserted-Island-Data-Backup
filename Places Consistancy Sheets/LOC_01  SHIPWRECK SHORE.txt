@@ -1,0 +1,73 @@
+# LOC_01 | SHIPWRECK SHORE
+## Location Reference Image and Consistency Sheet
+**Project:** Lord of the Deserted Island  
+**Asset ID:** LOC_01  
+**Version:** 1.0  
+**Status:** PROPOSED PROMPT
+
+### IMAGE GENERATION INSTRUCTIONS
+
+Create a professional cinematic location reference sheet for LOC_01 | Shipwreck Shore, a remote tropical island coastline used in the survival drama Lord of the Deserted Island.
+
+The environment must look photorealistic, geographically believable, and suitable for a serious survival drama.
+
+### 1. MAIN LOCATION DESIGN
+
+Show a remote tropical island shoreline with:
+
+- A broad stretch of pale natural sand mixed with scattered dark coastal rocks.
+- Clear tropical seawater, with gentle waves reaching the shore.
+- Dense green tropical forest and vegetation behind the beach.
+- A naturally uneven coastline with distinctive rock formations.
+- A small, believable amount of shipwreck debris washed onto the beach, such as broken wooden fragments and damaged material.
+- A distant ocean horizon.
+- Natural environmental details such as wet sand, driftwood, coastal plants, and small scattered stones.
+
+The shoreline should feel isolated and far from modern civilization.
+
+### 2. REFERENCE VIEWS
+
+Present several consistent views of the same location:
+
+1. **Wide Establishing View:** A broad view of the beach, ocean, forest boundary, and coastline.
+2. **Waterline View:** The beach from close to the edge of the shallow water.
+3. **Forest Boundary View:** The transition between the sandy beach and dense vegetation.
+4. **Rock Formation View:** The distinctive coastal rocks and their relationship to the surrounding shoreline.
+5. **Shipwreck Debris Area:** A closer environmental view showing the limited debris washed ashore.
+
+All views must depict the same physical location. Do not create unrelated beaches or different island environments.
+
+### 3. LOCATION CONSISTENCY SHEET
+
+Include a clear visual guide identifying:
+
+- Sand appearance and color.
+- Water color and wave characteristics.
+- Main coastal rock formations.
+- Forest boundary and vegetation density.
+- Recognizable shoreline landmarks.
+- Shipwreck debris placement.
+- Natural lighting and environmental atmosphere.
+
+### 4. VISUAL STYLE
+
+- Photorealistic cinematic environment.
+- High-detail natural textures.
+- Realistic tropical vegetation and ocean water.
+- Professional survival-drama production design.
+- Natural color grading.
+- Realistic environmental scale and geography.
+- Consistent environmental appearance across all reference views.
+
+### 5. STRICT CONSISTENCY RULES
+
+- Every reference view must show the same coastline.
+- Do not randomly change the beach width, rock formations, forest boundary, or shoreline shape.
+- Do not add buildings, camps, roads, docks, modern facilities, or unexplained structures.
+- Do not add characters, animals, or vehicles.
+- Do not add fantasy elements or unexplained technology.
+- Do not reveal the island's central mystery.
+- Do not turn the location reference into a dramatic action scene.
+- Do not add unnecessary text, logos, or decorative labels.
+
+**FINAL OUTPUT:** One professional location reference sheet containing the main establishing image, supporting views, and a compact visual consistency guide for LOC_01.

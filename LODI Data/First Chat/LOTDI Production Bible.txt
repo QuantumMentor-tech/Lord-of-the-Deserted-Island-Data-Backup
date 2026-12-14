@@ -1,0 +1,613 @@
+# **LORD OF THE DESERTED ISLAND**
+
+## **Production Bible · Version 1.0**
+
+Production Bible stage
+
+Draft for review
+
+Ongoing series
+
+Project document · October 2026 · All creative material in English
+
+The Production Bible is now the focus. This document brings the approved story decisions, cast roster, system-task rules, world structure and continuity requirements into one reference. It is a **draft for your review**, not final approval of every proposed creative detail.
+
+The source of truth is your approved decisions. New material is marked **PROPOSED** or **OPEN** so that creative suggestions do not silently become canon.
+
+## **1. Project identity**
+
+| Field                  | Production decision                                                                   |
+| ---------------------- | ------------------------------------------------------------------------------------- |
+| Working title          | *Lord of the Deserted Island*                                                         |
+| Project ID             | `PROJECT_LODI_01`                                                                     |
+| Format                 | Ongoing episodic survival drama                                                       |
+| Setting                | Modern-day China and a remote island                                                  |
+| Genre                  | Survival, action, suspense, character drama, romance and comedy                       |
+| Primary protagonist    | Lin Feng                                                                              |
+| Main supporting cast   | Seven adult Chinese heiresses                                                         |
+| Primary story language | English                                                                               |
+| Cultural identity      | Chinese characters, families and social world, represented using romanized names only |
+| Episode runtime        | Open; story-dependent                                                                 |
+| Overall ending         | Undecided                                                                             |
+| Production method      | AI-generated assets and video, reviewed and assembled through an external workflow    |
+
+**Creative promise:** A socially overlooked man survives a shipwreck, builds independence under brutal conditions, and confronts a world where wealth, power, loyalty and love are not always what they first appear to be. A restricted survival system helps him, irritates him and repeatedly forces him into difficult or ridiculous situations. Meanwhile, the island holds a mystery that may be larger than the survivors understand.
+
+The story must balance serious survival stakes with romantic tension and comedy. Humor must not erase the consequences of violence, betrayal or dangerous choices.
+
+## **2. Story premise and series engine**
+
+### **Established premise**
+
+Lin Feng is a poor, parentless adult employee working for a company owned by one of China's powerful families. During a company celebration aboard a ship, he is falsely accused and beaten in a humiliating incident. A shipwreck leaves survivors stranded on a remote island with limited resources and uncertain prospects.
+
+Among the survivors are seven adult heiresses, each engaged to a different fiancé at the beginning of the story. Their true family identities remain unknown to Lin Feng during the island arc. Their earlier choices contribute to his rejection, distrust or suffering. As the group faces danger, each woman must confront her own responsibility.
+
+Lin Feng has a survival system, but it cannot replace his judgment or guarantee victory. The island contains competing camps, resource exchanges, leadership struggles, dangerous expeditions and unexplained infrastructure. Survival becomes a test of practical competence and character.
+
+The island arc is also structured around **20 main system tasks**. Each task is assigned to Lin Feng, receives its own episode, and is completed within that episode. Separate comedy tasks provide recurring humor without involving the seven women before they return home.
+
+The island arc eventually leads to the arrival of seven ships, one associated with each woman's family. Their crews address them as “Young Lady,” revealing their identities to Lin Feng. The women compete over which ship he will board, but he can board only one. His choice remains open.
+
+### **The series engine**
+
+Each episode should ideally combine several of these elements:
+
+- A concrete survival objective or main task.
+- A practical obstacle that tests Lin Feng's skills.
+- A consequence that changes resources, relationships or the island's balance of power.
+- A character beat revealing something new about Lin Feng or one of the women.
+- A clue, complication or unanswered question about the island.
+- Where appropriate, a funny side task or a comic clash between Lin Feng and the system.
+- A compelling ending beat that encourages viewers to continue.
+
+Not every episode needs all seven elements. A serious injury, major betrayal or emotionally intimate scene may need room to breathe without being interrupted by comedy.
+
+## **3. Canon, proposals and open decisions**
+
+The following labels apply throughout this Bible.
+
+ESTABLISHED
+
+A fact or rule explicitly approved by you, including decisions made in this conversation.
+
+PROPOSED
+
+A recommended creative solution that requires your approval before becoming fixed canon.
+
+OPEN
+
+A question or detail intentionally unresolved.
+
+| Element                                                              | Status          |
+| -------------------------------------------------------------------- | --------------- |
+| Lin Feng as protagonist                                              | **ESTABLISHED** |
+| Seven approved names, family names and company names                 | **ESTABLISHED** |
+| Modern setting                                                       | **ESTABLISHED** |
+| Shipwreck caused by sabotage                                         | **ESTABLISHED** |
+| Infrastructure-centered island mystery                               | **ESTABLISHED** |
+| Twenty main tasks, one completed per episode                         | **ESTABLISHED** |
+| Tasks 1–5 easy; Tasks 6–20 difficult                                 | **ESTABLISHED** |
+| Separate comedy tasks for Lin Feng only before the women return home | **ESTABLISHED** |
+| Specific accusation and saboteur                                     | **OPEN**        |
+| System mechanics, costs and rewards                                  | **OPEN**        |
+| Detailed episode order and task objectives                           | **OPEN**        |
+| Final character appearances and voices                               | **OPEN**        |
+| Exact link between sabotage and infrastructure                       | **OPEN**        |
+| The ship Lin Feng chooses                                            | **OPEN**        |
+| Final series ending                                                  | **OPEN**        |
+
+## **4. Character registry**
+
+The following IDs should remain stable across scripts, reference assets and video prompts.
+
+### **Main protagonist**
+
+# **Lin Feng**
+
+ID: `CHAR_01` · Role: Protagonist
+
+Voice ID: `VOICE_01`
+
+Name confirmed
+
+**ESTABLISHED BACKGROUND**
+
+- Adult Chinese man.
+- Poor and parentless.
+- An ordinary employee of Shen Horizon Group.
+- Publicly humiliated and beaten following a false accusation.
+- Survives the shipwreck and receives access to a limited survival system.
+- Initially does not know the seven women's powerful family identities.
+
+**PROPOSED CHARACTER DIRECTION**
+
+Lin Feng should be resourceful, observant, resilient and capable of dry humor. His dignity matters deeply because people have repeatedly treated him as disposable. He can become guarded, angry and unwilling to help people who exploit him, but his survival success should come from learning, preparation and hard decisions rather than effortless superiority.
+
+**Emotional trajectory:** overlooked employee → betrayed survivor → independent problem-solver → strategic participant in island society → man forced to reassess trust and affection → survivor facing the seven-ship revelation.
+
+**OPEN:** Exact age, face, hairstyle, physique, wardrobe, childhood history, specific skills, fears, moral limits and voice profile.
+
+### **The seven heiresses**
+
+The names and family/company assignments below are established. The personality foundations are approved as the starting concepts, while the complete biographies, visual designs and individual betrayal actions remain to be developed.
+
+## **CHAR_02 · Shen Yuxi**
+
+Family: Shen Family · Company: Shen Horizon Group
+
+**Foundation:** Controlled, proud, accustomed to authority.
+
+**Proposed arc:** Learns that leadership requires accountability, not merely the power to issue orders.
+
+**Story connection:** Her family owns the company employing Lin Feng.
+
+## **CHAR_03 · Gu Qinglan**
+
+Family: Gu Family · Company: Gu Meridian Capital
+
+**Foundation:** Analytical, calculating, strategically minded.
+
+**Proposed arc:** Learns the difference between genuine cooperation and controlling other people.
+
+## **CHAR_04 · Jiang Ruoxi**
+
+Family: Jiang Family · Company: Jiang Dynamics
+
+**Foundation:** Competitive, bold, impatient with weakness.
+
+**Proposed arc:** Learns when to compete, when to cooperate and when to admit she cannot do everything alone.
+
+## **CHAR_05 · Xu Mingyue**
+
+Family: Xu Family · Company: Xu Life Sciences
+
+**Foundation:** Composed, exacting, perfectionistic.
+
+**Proposed arc:** Learns to make responsible decisions under uncertainty and accept imperfection without evading consequences.
+
+## **CHAR_06 · Tang Xinyi**
+
+Family: Tang Family · Company: Tang Media Group
+
+**Foundation:** Charming, witty, socially perceptive.
+
+**Proposed arc:** Learns that charm and clever words cannot substitute for courage, honesty or meaningful action.
+
+## **CHAR_07 · Zhou Yiran**
+
+Family: Zhou Family · Company: Zhou Energy and Infrastructure
+
+**Foundation:** Direct, independent, action-oriented.
+
+**Proposed arc:** Learns that strength without listening can endanger the very people she intends to lead.
+
+## **CHAR_08 · Qin Wanqing**
+
+Family: Qin Family · Company: Qin Global Logistics
+
+**Foundation:** Quiet, observant, reluctant to confront openly.
+
+**Proposed arc:** Learns to turn private observations into timely action and face conflict rather than retreat from it.
+
+### **Relationship rules**
+
+**ESTABLISHED**
+
+- All seven women are adults and each has a fiancé at the beginning.
+- Their responsibility for Lin Feng's suffering must be distinct.
+- Their remorse develops through hardship, choices and meaningful actions, not instant apologies.
+- Lin Feng initially resents their behavior and does not immediately reciprocate their feelings.
+- The women eventually agree to pursue a shared relationship.
+- Engagements end only after the characters return to the mainland.
+- All intimacy must be consensual and emotionally credible.
+
+**PROPOSED relationship progression**
+
+1. Distrust and defensiveness.
+2. Practical cooperation under pressure.
+3. Respect earned through repeated actions.
+4. Individual accountability and emotional honesty.
+5. Romantic tension, rivalry and difficult conversations.
+6. A deliberate, consensual agreement about the shared relationship.
+
+The women should not all fall in love for the same reason. Each needs her own emotional logic and a distinct relationship with Lin Feng.
+
+**OPEN:** The seven fiancés' names, their personalities, their involvement in the initial conflict, and their eventual reactions are deferred to the later mainland phase.
+
+## **5. World bible: modern China and the island**
+
+### **Mainland world**
+
+**ESTABLISHED:** The story is set in a modern Chinese social and business environment. The seven families possess major economic influence, and their companies represent different business sectors.
+
+**PROPOSED world rules**
+
+- Wealth influences access, reputation and corporate power, but it does not make every member of a powerful family competent or cruel.
+- Corporate status affects how employees are treated, making Lin Feng's humiliation a meaningful social injury rather than a random insult.
+- The seven families should have distinct corporate cultures, public reputations and private pressures.
+- Mainland family politics should not overwhelm the initial island survival story. It becomes more prominent after the survivors return.
+- Use believable modern technology, communication and shipping details once the plot requires them. The exact date, ship design and company event arrangements remain open.
+
+### **Island world**
+
+The island must support both physical survival and social conflict.
+
+| World element                      | Function in the story                                | Status                  |
+| ---------------------------------- | ---------------------------------------------------- | ----------------------- |
+| Water and food scarcity            | Creates urgent survival choices                      | Established requirement |
+| Shelter and weather exposure       | Forces cooperation and resource planning             | Established requirement |
+| Competing survivor camps           | Creates shifting alliances and leadership disputes   | Established requirement |
+| Resource exchange                  | Makes trust, fairness and bargaining consequential   | Established requirement |
+| Dangerous expeditions              | Creates action, risk and opportunities for discovery | Established requirement |
+| Unexplained infrastructure         | Drives the island mystery                            | Established direction   |
+| Exact island geography and climate | Determines travel, hazards and visual continuity     | Open                    |
+| Other survivors and camp leaders   | Expands the social conflict                          | Open                    |
+| Origin of the infrastructure       | Central mystery question                             | Open                    |
+
+**Proposed geography:** Design the island as a connected, navigable environment with a limited number of recognizable zones rather than an endless succession of unrelated landscapes. Potential zones include a wreck shoreline, a freshwater area, a defensible camp region, an interior route, and a restricted infrastructure site. These are planning candidates, not locked locations.
+
+The island should have consistent travel relationships. If a cliff lies north of the camp in one scene, it must not appear conveniently beside a distant beach in the next without an established route.
+
+## **6. The survival system**
+
+## **System registry**
+
+ID: `SYS_01` · Working label: Survival System
+
+Mechanics open for design
+
+**ESTABLISHED RULES**
+
+- The system assigns Lin Feng exactly 20 main tasks across 20 episodes.
+- Each task must be completed in its assigned episode.
+- Tasks 1–5 are easy.
+- Tasks 6–20 are difficult.
+- Separate comedy tasks can be assigned outside the 20 main tasks.
+- Comedy tasks target Lin Feng alone and must not involve the seven women before they return home.
+- The system eventually informs Lin Feng that seven ships are coming.
+- The system cannot eliminate all danger, provide unlimited resources or answer every mystery.
+
+### **Proposed system design principles**
+
+**1. Clear task instructions**
+
+Every main task should have a specific, observable completion condition. “Become stronger” is too vague; an objective should have an outcome the audience can understand and verify.
+
+**2. Limited rewards**
+
+Rewards may improve Lin Feng's options, but should not erase scarcity or make every future problem trivial. The reward system itself remains open for approval.
+
+**3. Real costs and failure cases**
+
+Possible costs include time, fatigue, lost opportunities, resource expenditure or incomplete information. These are design options, not final mechanics. Failure must sometimes create consequences rather than triggering an effortless reset.
+
+**4. Human skill remains essential**
+
+The system may provide guidance, structure or limited assistance. Lin Feng must still observe, plan, act and make decisions. A system alert should not replace an earned solution to every conflict.
+
+**5. Mystery boundaries**
+
+The system must not automatically identify the saboteur, explain the infrastructure or reveal the full island truth. Its eventual warning about the seven ships is a required event, but the mechanism and timing of that warning remain open.
+
+### **Comedy-task rules**
+
+The comedy tasks should contrast with the main survival objectives. The system may demand something harmless but humiliating, absurdly precise or inconvenient, prompting Lin Feng to protest, bargain or deliver a sarcastic response.
+
+These examples illustrate the tone only and are **not approved task assignments**:
+
+- Complete an absurdly specific routine while trying to preserve his dignity.
+- Perform a pointless-seeming action at the worst possible moment.
+- Follow an irritating instruction whose literal wording is much stranger than its apparent purpose.
+
+Comedy must not turn the system into an unlimited wish-granting machine. It also must not trivialize serious danger, undermine Lin Feng's competence or involve the seven women before they return home.
+
+### **The 20-task episode structure**
+
+The following table establishes the task progression without prematurely inventing the actual task list.
+
+| Task episode                | Difficulty band | Planning requirement                                         |
+| --------------------------- | --------------- | ------------------------------------------------------------ |
+| Episode 1: Task 1           | Easy            | Clear objective and accessible introduction                  |
+| Episode 2: Task 2           | Easy            | Slight increase in demands                                   |
+| Episode 3: Task 3           | Easy            | Reinforce the system's rules                                 |
+| Episode 4: Task 4           | Easy            | Introduce a meaningful trade-off                             |
+| Episode 5: Task 5           | Easy            | Complete the introductory task phase                         |
+| Episode 6: Task 6           | Difficult       | Mark the clear difficulty escalation                         |
+| Episodes 7–10: Tasks 7–10   | Difficult       | Increase complexity, cost or risk                            |
+| Episodes 11–15: Tasks 11–15 | Difficult       | Demand planning and accumulated skill                        |
+| Episodes 16–19: Tasks 16–19 | Difficult       | Intensify pressure and consequences                          |
+| Episode 20: Task 20         | Difficult       | Complete the final main task and pay off earlier development |
+
+**Important sequencing question:** Whether the shipwreck and initial survival occur within Episode 1 before Task 1, or whether a separate opening episode precedes the 20 task episodes, is **OPEN**. The requirement for 20 task episodes is fixed; the overall episode count and placement of the opening catastrophe still need your approval.
+
+The seven-ship arrival is a separate mandatory story milestone. It may follow the twentieth task, but its exact placement relative to Task 20 is not locked yet.
+
+## **7. Island mystery and sabotage**
+
+### **The sabotage**
+
+**ESTABLISHED:** The shipwreck is caused by sabotage.
+
+**OPEN:** Who sabotages the ship, why they do it, how they accomplish it, who is targeted, and whether any survivor knowingly assists them.
+
+**PROPOSED mystery structure**
+
+- The shipboard incident establishes Lin Feng's vulnerability to people who exploit his social position.
+- The wreck leaves evidence, unanswered questions or inconsistencies that may be noticed later.
+- Evidence should emerge gradually through observation and consequences, not a single convenient explanation.
+- Suspicions may change as survivors reveal conflicting information.
+- The mystery should not automatically make any one of the seven families guilty. Their involvement must be established through the story rather than assumed from their wealth or business sectors.
+
+### **The infrastructure mystery**
+
+**ESTABLISHED:** Unexplained infrastructure is the central island-mystery direction.
+
+**PROPOSED clue progression**
+
+1. **Anomaly:** Survivors encounter a feature or structure that seems inconsistent with their understanding of the island.
+2. **Practical consequence:** The discovery affects a route, resource, shelter, safety decision or camp conflict.
+3. **Pattern:** Separate observations suggest the infrastructure is connected rather than random.
+4. **Competing explanations:** Survivors disagree about its purpose or origin.
+5. **Deeper access:** An expedition uncovers evidence that changes the question but does not provide the whole answer.
+6. **Unresolved transition:** The seven ships arrive while important questions remain unanswered.
+
+These are structural principles, not a finalized clue sequence. The infrastructure must remain meaningful to the story without being resolved simply because rescue arrives.
+
+### **Mystery protection rules**
+
+- Do not reveal the saboteur before the narrative has earned the reveal.
+- Do not silently connect the sabotage and infrastructure.
+- Do not give the system unrestricted access to hidden facts.
+- Do not use the seven ships as a substitute for the island mystery.
+- Do not conclude the series during the seven-ship transition.
+
+## **8. Master timeline and story milestones**
+
+The following is the **proposed master sequence**. The key events are established, but exact dates, elapsed days, episode placement and causal connections remain open.
+
+**Phase A: The company celebration**
+
+Establish Lin Feng's social position, the company and the seven women. The false accusation and beating lead into a shipwreck caused by sabotage.
+
+Accusation details and sabotage mechanics remain open.
+
+**Phase B: Shipwreck and immediate survival**
+
+Survivors face exposure, injury, water, shelter and food needs. The group must decide how to cooperate and distribute responsibility.
+
+Exact island arrival conditions remain open.
+
+**Phase C: Rejection and self-reliance**
+
+The women initially betray Lin Feng, contribute to his rejection or fail to defend him. He begins to establish independence rather than repeatedly serving people who mistreat him.
+
+Each woman's responsibility must be distinct.
+
+**Phase D: The main-task arc**
+
+Lin Feng receives the system's 20 main tasks, one per episode, with the first five easy and the remaining fifteen difficult. Comedy tasks recur separately under their restrictions.
+
+Individual objectives and rewards remain open.
+
+**Phase E: Island society and changing loyalties**
+
+Camps, trading, leadership disputes and competing survival strategies develop. The women face the consequences of their choices and gradually demonstrate meaningful change.
+
+Specific camp leaders and alliances remain open.
+
+**Phase F: Escalation and discovery**
+
+Harder tasks, physical threats, resource pressures and infrastructure clues complicate survival. Relationships deepen while the sabotage and island mysteries remain active.
+
+The story should preserve unresolved threads.
+
+**Phase G: Seven-ship transition**
+
+The system warns Lin Feng that seven ships are coming. All seven family-associated ships arrive, crews address the women as “Young Lady,” and their identities are revealed. The women compete over which ship Lin Feng boards.
+
+His choice and the exact placement after Task 20 remain open.
+
+**Phase H: Mainland story, later**
+
+After returning home, the women end their engagements and face family, social and relationship consequences. Mainland cities, new characters and company conflicts will be planned later.
+
+Do not develop those locations yet.
+
+## **9. Location registry**
+
+These IDs establish a consistent naming scheme. Detailed geography and visual descriptions remain provisional until approved.
+
+| ID       | Location                        | Story function                                           | Status                                  |
+| -------- | ------------------------------- | -------------------------------------------------------- | --------------------------------------- |
+| `LOC_01` | Shen Horizon Group headquarters | Lin Feng's ordinary working life and corporate hierarchy | Required; design open                   |
+| `LOC_02` | Celebration ship                | Establishes the social setting, accusation and beating   | Required; design open                   |
+| `LOC_03` | Shipwreck shoreline             | Initial arrival and urgent survival                      | Required; design open                   |
+| `LOC_04` | First survival camp             | Shelter, group dynamics and early leadership             | Proposed                                |
+| `LOC_05` | Freshwater zone                 | Essential survival resource and possible conflict        | Proposed                                |
+| `LOC_06` | Resource-trading area           | Exchanges, negotiation and competing interests           | Proposed                                |
+| `LOC_07` | Rival camp                      | Alternative leadership and survival strategy             | Proposed                                |
+| `LOC_08` | Interior expedition route       | Travel, hazards and discovery                            | Proposed                                |
+| `LOC_09` | Infrastructure site             | Core mystery location                                    | Established function; exact design open |
+| `LOC_10` | Seven-ship landing area         | Identity reveal and island-to-mainland transition        | Required; design open                   |
+
+**Location continuity rule:** Once a location is approved, record its orientation, entrances, exits, stable landmarks, terrain, lighting patterns and connections to neighboring locations. Changes caused by weather, damage or story events must be recorded explicitly.
+
+No mainland city has been selected or locked in this Bible.
+
+## **10. Visual style lock**
+
+The exact visual style is not yet approved. The following is a **PROPOSED visual direction** for your review.
+
+[two asian businesspeople talking chatting standing by the window talking chatting in office](https://images.openai.com/static-rsc-4/lJQHLrGBwXrUNK1GppJzUW26piZGy7vVmmlkHSJ3xQ3mg7uoFkIrLU6YI2NVMQ05hucNJIYYAaGwStn8OInJEyuAzGLdPfarvpKCncidnv4vJBB1z0zc3_DCxilqdEYThB0SXEbXF4o2IgLqZhmws38sT2jeI6UBFreEXYzoNXp_PcSaidF2hQEQdtkDP_ca?purpose=inline)
+
+**Mainland and corporate scenes**
+
+Photorealistic contemporary drama, controlled compositions, clean architecture and restrained color grading. Corporate spaces should communicate wealth, hierarchy and social distance without making every powerful character look identical.
+
+[Elya Ruen - Character Life Simulation by Jabali AI](https://images.openai.com/static-rsc-4/SK1a2eziWWB4GT7nfOuE2OGH8txiIsZo_1vnhbd-WDSYPT-2uJMEDuGXQYgBeUGAZwbxhnHFLv82M_BfzXtbPORaVe9atvxV5bXCtChBP7Stugp7reIn4zZPBG2nGuR6XkqD0GZ2DAA0WuwWHeUB5ka-JKdqBhhnEfV2IhVeJsQ?purpose=inline)
+
+**Island survival scenes**
+
+Naturalistic light, tactile materials, visible weather and environmental wear. Wet clothing, dirt, fatigue, injuries and damaged supplies should accumulate logically instead of disappearing between shots.
+
+[Top 5 Abandoned Places in Brazil (Best Urbex Spots) – Carte Urbex](https://images.openai.com/static-rsc-4/GvP2JO345BPtZ9cXh6E37vI_y6PSxreB9uwxvQcSFofSMiZ-tb6uc9IqCXdhfiRJvgDNXnqgSGPy4cDu3y1zAqzqMpaA5PUpmZoJZQ9SRNfVIvZf4z1JCCpPzbc9ojFZd-_jK0VPNtOrSAC0shzAT7W3FAQVph8omzpUOnd81fo?purpose=inline)
+
+**Infrastructure mystery**
+
+Grounded physical details, controlled reveals, distinctive geometry and atmospheric restraint. The site should feel discoverable and physically coherent, not like an unrelated fantasy environment suddenly inserted into a survival drama.
+
+### **Proposed visual rules**
+
+- **Realism:** Photorealistic live-action appearance.
+- **Camera language:** Clear geography, motivated movement and readable action. Favor close-ups for emotional decisions and wider shots for survival geography.
+- **Lighting:** Naturalistic and motivated by the environment or practical sources.
+- **Color:** Corporate scenes remain relatively controlled; island scenes reflect actual weather and terrain. Mystery locations may use a distinct palette only if it is justified by their physical environment.
+- **Continuity:** Faces, hair, body proportions, costumes, injuries, props and location layouts must remain consistent.
+- **Comedy:** Favor readable reactions, timing and framing over cartoonish changes in visual style.
+- **Aspect ratio:** **OPEN.** Choose after confirming the target platform and production workflow.
+- **Episode runtime and clip duration:** **OPEN.** Determine these after the screenplay structure and chosen generation tool's current limits are known.
+
+This is a style proposal, not a claim that any reference images have been generated or approved as character assets.
+
+## **11. Asset Registry**
+
+The registry will track stable IDs and the approval state of every recurring asset. The entries below establish the registry structure and key story objects, not finalized designs.
+
+### **Principal objects and vehicles**
+
+| ID       | Asset                                   | Story function                                              | Status                                   |
+| -------- | --------------------------------------- | ----------------------------------------------------------- | ---------------------------------------- |
+| `OBJ_01` | Celebration ship                        | Setting for the opening corporate event                     | Required; design open                    |
+| `OBJ_02` | Survival-system interface               | Communicates tasks and system information                   | Required; design open                    |
+| `OBJ_03` | Task record or notification element     | Tracks the 20 main tasks if the approved interface uses one | Proposed                                 |
+| `OBJ_04` | Survivor supplies                       | Supports survival, scarcity and trading                     | Required category; individual props open |
+| `OBJ_05` | Infrastructure evidence                 | Objects or physical features discovered during the mystery  | Required category; exact items open      |
+| `VEH_01` | Family ship associated with Shen Yuxi   | Seven-ship turning point                                    | Required; design open                    |
+| `VEH_02` | Family ship associated with Gu Qinglan  | Seven-ship turning point                                    | Required; design open                    |
+| `VEH_03` | Family ship associated with Jiang Ruoxi | Seven-ship turning point                                    | Required; design open                    |
+| `VEH_04` | Family ship associated with Xu Mingyue  | Seven-ship turning point                                    | Required; design open                    |
+| `VEH_05` | Family ship associated with Tang Xinyi  | Seven-ship turning point                                    | Required; design open                    |
+| `VEH_06` | Family ship associated with Zhou Yiran  | Seven-ship turning point                                    | Required; design open                    |
+| `VEH_07` | Family ship associated with Qin Wanqing | Seven-ship turning point                                    | Required; design open                    |
+
+The seven ships must remain seven distinct family-associated vessels. Their exact designs, names, crews, arrival order and relative appearances are open.
+
+### **Asset status vocabulary**
+
+- **PROPOSED:** A concept has been suggested.
+- **GENERATED:** The user has generated the asset externally.
+- **REVIEWED:** The generated asset has been checked against the brief.
+- **APPROVED:** The user has accepted the asset as a reference.
+- **SUPERSEDED:** An approved replacement exists, but the old version is retained for traceability.
+
+A written prompt alone does not make an image approved. Once reference images are created later, their filenames and version details should be recorded here.
+
+## **12. Voice registry**
+
+The voice IDs are reserved now, but no exact voices have been finalized.
+
+| Voice ID    | Character                                    | Proposed voice direction                                                           | Status   |
+| ----------- | -------------------------------------------- | ---------------------------------------------------------------------------------- | -------- |
+| `VOICE_01`  | Lin Feng                                     | Adult male voice; controlled delivery, dry humor and credible anger under pressure | Proposed |
+| `VOICE_02`  | Shen Yuxi                                    | Adult female voice; composed, precise and authoritative                            | Proposed |
+| `VOICE_03`  | Gu Qinglan                                   | Adult female voice; measured, analytical and economical                            | Proposed |
+| `VOICE_04`  | Jiang Ruoxi                                  | Adult female voice; assertive, energetic and competitive                           | Proposed |
+| `VOICE_05`  | Xu Mingyue                                   | Adult female voice; clear, deliberate and restrained                               | Proposed |
+| `VOICE_06`  | Tang Xinyi                                   | Adult female voice; expressive, socially agile and witty                           | Proposed |
+| `VOICE_07`  | Zhou Yiran                                   | Adult female voice; direct, firm and action-oriented                               | Proposed |
+| `VOICE_08`  | Qin Wanqing                                  | Adult female voice; quiet, observant and carefully articulated                     | Proposed |
+| `VOICE_09+` | System voice and future recurring characters | To be defined                                                                      | Open     |
+
+**Language rule:** All dialogue is in English. Voice profiles may specify an appropriate English accent, but the final accent choices remain open. Consistent voice reproduction must not be assumed unless the selected workflow supports it.
+
+## **13. Continuity Ledger rules**
+
+The Continuity Ledger records what is actually true at each point in the production. It becomes especially important when AI-generated clips introduce accidental changes.
+
+### **Required tracking**
+
+| Category        | Information to record                                                                  |
+| --------------- | -------------------------------------------------------------------------------------- |
+| Timeline        | Episode, scene, elapsed time, time of day and weather                                  |
+| Character state | Costume, injuries, dirt, wetness, fatigue, emotion and position                        |
+| Props           | Current holder, hand, location, condition and damage                                   |
+| Locations       | Geography, camera position, entrances, exits and lighting                              |
+| Relationships   | Trust, resentment, promises, unresolved conflicts and changes in behavior              |
+| System          | Current task number, completion status, rewards, costs and any active comedy task      |
+| Mystery         | Discovered clues, who knows each clue, competing explanations and unresolved questions |
+| Episode handoff | Actual ending frame, character positions and state needed for the next clip            |
+
+### **Ledger entry template**
+
+CONTINUITY RECORD
+
+Template for later episodes, not a record of an already produced scene.
+
+- Project / episode / script version:
+- Timeline and location ID:
+- Weather, lighting and screen direction:
+- Character IDs, costumes, injuries and emotional states:
+- Prop IDs, owners, holders and conditions:
+- Current main task and completion state:
+- Comedy task, if active:
+- Relationship changes:
+- Mystery clues discovered and who knows them:
+- Actual generated final frame reviewed:
+- Open threads and continuity risks:
+- Approved changes:
+
+**Core rule:** The actual generated final frame takes precedence over an imagined ending frame. If a generated clip changes a character's position, costume or prop state, the next clip must account for what actually happened rather than pretending the planned continuity was preserved.
+
+## **14. Story safeguards and unresolved threads**
+
+The following rules protect the story's identity throughout production.
+
+1. **Original storytelling:** Use the supplied drama transcript only for broad inspiration. Do not recreate its scenes, dialogue or plot sequence.
+2. **No premature forgiveness:** The women must demonstrate meaningful change, and Lin Feng's resentment must remain credible.
+3. **No effortless system victories:** System assistance must preserve meaningful obstacles and consequences.
+4. **No interchangeable characters:** Each heiress needs a distinct role in the betrayal, survival and relationship development.
+5. **No early identity reveal:** Lin Feng must not know the women's true family identities during the island arc before the seven-ship reveal.
+6. **No replacement of the seven ships:** The seven family-associated ships remain a mandatory turning point.
+7. **No premature mainland storyline:** The engagements end after the characters return home, with the mainland phase planned separately.
+8. **No premature series finale:** The island mystery and overall series ending remain unresolved until you authorize their development.
+9. **No comedy involving the women in side tasks before they return home:** The separate comedy-task system targets Lin Feng alone during this period.
+10. **No unapproved canon:** New character histories, task rewards, sabotage links and mystery explanations must be marked as proposals until approved.
+
+## **15. Approval record**
+
+## **Established and approved**
+
+Confirmed
+
+- Project title and ongoing episodic format.
+- Modern setting and English-language production rule.
+- Lin Feng as the confirmed protagonist.
+- The seven approved heiresses, families, companies and foundational personality concepts.
+- The false accusation, beating and sabotage-caused shipwreck.
+- Infrastructure as the central island-mystery direction.
+- Twenty main tasks, each completed within its own episode.
+- First five tasks easy; remaining fifteen difficult.
+- Separate comedy tasks assigned to Lin Feng alone before the women return home.
+- Seven family ships, the “Young Lady” reveal and the one-ship choice.
+- The series ending remains undecided.
+  ## **Proposed, awaiting approval**
+- Photorealistic visual direction and color treatment.
+- The detailed emotional arcs and supporting character foundations.
+- Island geography, camp layout and location concepts.
+- The survival system's operating principles and specific mechanics.
+- The proposed mystery clue progression and episode structure.
+  ## **Still open**
+- Exact accusation, saboteur and motive.
+- The connection, if any, between sabotage and infrastructure.
+- Character appearances, ages, wardrobe and final voice profiles.
+- All 20 individual task objectives, rewards and penalties.
+- Overall episode count, episode runtime and platform format.
+- Timing of the seven-ship arrival relative to Task 20.
+- The protagonist's ship choice and the final series ending.
+
+## **Your next step**
+
+Please review this Production Bible. Once you approve it, we can move to **reference-asset preparation**, starting with the protagonist and seven heiresses, then the most important locations and objects. You will generate and review those assets externally; we will register each approved reference before writing the screenplay.
+
+You can approve the Bible as a whole or request specific revisions. No screenplay, final character designs or image/motion prompt package has been created in this stage.
